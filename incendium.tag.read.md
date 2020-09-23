@@ -13,11 +13,9 @@ Returns:
 ## Code Examples
 ```python
 # Imports.
-import incendium.tag
-
+from incendium import (gui as _gui, tag as _tag)
 
 # This example would read a value and display it in a message box.
-  
-qv = incendium.tag.read("[default]EastSection/ValveG/HOA_bit")
-system.gui.messageBox("The value is %d" % qv.value)
+qv = _tag.read("[default]EastSection/ValveG/HOA_bit")
+_system._gui.info("The value is {}".format(qv.value))
 ```

@@ -1,0 +1,26 @@
+# Description
+Compares two dates.
+
+## Syntax
+**compare(date_1, date_2)**
+
+Args:
+* date_1(Date): The first date. Optional.
+* date_2(Date): The second date. Optional.
+
+Returns:
+* int: `0` if `date_1` and `date_2` are equal, `-1` If `date_2` is greater than `date_1`, `1` If `date_1` is greater than `date_2`.
+
+## Recommendations
+None.
+
+## Code Examples
+```python
+# Imports
+import incendium.date
+
+date_1 = system.date.now()
+date_2 = systemd.date.addDays(date_1, date_2)
+
+print incendium.date.compare(date_1, date_2) # Output: -1
+```

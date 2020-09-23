@@ -1,0 +1,29 @@
+# Description
+Looks up the logged-in User in a User Source.
+
+## Syntax
+**get_user(user_source[, failover])**
+
+Args:
+* user_source (str): The name of the User Source.
+* failover (str): The name of the Failover Source. Optional.
+
+Returns:
+* _User: A User object.
+
+## Recommendations
+None.
+
+## Code Examples
+Client Startup Script
+```python
+# Imports
+from incendium import (user as _user, util as _util)
+
+# Set Locale
+current_user = _user.get_user(
+    'User Source',
+    'Failover Source'
+)
+_util.set_locale(current_user)
+```

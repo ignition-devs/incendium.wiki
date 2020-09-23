@@ -1,5 +1,5 @@
 # Description
-Incendium Exceptions module.
+incendium Exceptions module.
 
 ## Classes
 * [ApplicationError](https://github.com/thecesrom/incendium/wiki/incendium.exceptions.ApplicationError)

@@ -1,5 +1,5 @@
 # Description
-Incendium User module.
+incendium User module.
 
 ## Internal Classes
 * [_User](https://github.com/thecesrom/incendium/wiki/incendium.user._User)

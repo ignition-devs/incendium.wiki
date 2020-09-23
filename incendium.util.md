@@ -1,5 +1,5 @@
 # Description
-Incendium Utility module.
+incendium Utility module.
 
 ## Functions
 * [incendium.util.get_function_name](https://github.com/thecesrom/incendium/wiki/incendium.util.get_function_name)

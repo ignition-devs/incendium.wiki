@@ -1,5 +1,5 @@
 # Description
-Incendium Navigation module.
+incendium Navigation module.
 
 ## Functions
 * [incendium.nav.swap_to](https://github.com/thecesrom/incendium/wiki/incendium.nav.swap_to)

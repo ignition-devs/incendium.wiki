@@ -1,5 +1,5 @@
 # Description
-Incendium Net Module.
+incendium Net Module.
 
 ## Functions
 * [incendium.net.send_high_priority_email](https://github.com/thecesrom/incendium/wiki/incendium.net.send_high_priority_email)

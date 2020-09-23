@@ -1,5 +1,5 @@
 # Description
-Incendium GUI module.
+incendium GUI module.
 
 ## Functions
 * [incendium.gui.confirm](https://github.com/thecesrom/incendium/wiki/incendium.gui.confirm)

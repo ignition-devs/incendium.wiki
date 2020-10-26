@@ -30,7 +30,7 @@ def get(int_param):
     try:
         params = {'int_param': [system.db.INTEGER, int_param]}
         data = db.get_data('schema.stored_procedure', params)
-    except JException, e: # system.db functions throw java.lang.Exception
+    except JException as e: # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print `e`
     finally:
@@ -50,7 +50,7 @@ def get_all():
 
     try:
         data = db.get_data('schema.stored_procedure')
-    except JException, e: # system.db functions throw java.lang.Exception
+    except JException as e: # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print `e`
     finally:

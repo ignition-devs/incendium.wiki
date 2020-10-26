@@ -27,11 +27,11 @@ def can_edit(id):
     try:
         params = {'id': [system.db.INTEGER, id]}
         return db.check('schema.stored_procedure', params)
-    except JException, e:
+    except JException as e:
         # system.db functions throw java.lang.Exception
         # Display error message using incendium.util.error.
         util.error(
-            constants.UNEXPECTED_ERROR_CAUSED_BY % (
+            constants.UNEXPECTED_ERROR_CAUSED_BY.format(
                 util.get_function_name(), # Function's name.
                 '\n'.join(traceback.format_exc().splitlines()), # Preserved traceback.
                 e.cause

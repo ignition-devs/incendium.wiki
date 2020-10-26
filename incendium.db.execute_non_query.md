@@ -45,12 +45,12 @@ def insert():
         update_count = db.execute_non_query('schema.stored_procedure', params, transaction_id)
         # Commit transaction.
         system.db.commitTransaction(transaction_id)
-    except JException, e:
+    except JException as e:
         # system.db functions throw java.lang.Exception
         # Rollback transaction.
         system.db.rollbackTransaction(transaction_id)
         # Get error message to raise ApplicationError.
-        message = constants.UNEXPECTED_ERROR_CAUSED_BY % (
+        message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
             util.get_function_name(), # Function's name.
             '\n'.join(traceback.format_exc().splitlines()), # Preserved traceback.
             e.cause

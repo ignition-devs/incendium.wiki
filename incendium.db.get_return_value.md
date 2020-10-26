@@ -42,7 +42,7 @@ def check_state():
         return db.get_return_value('dbo.checkstate',
                                    return_type_code=system.db.INTEGER,
                                    params=params)
-    except JException, e: # system.db functions throw java.lang.Exception
+    except JException as e: # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print `e`
 ```

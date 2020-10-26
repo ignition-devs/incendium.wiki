@@ -31,12 +31,12 @@ def some_function():
         with DisposableConnection('Some Connection', retries=10) as conn:
             params = {'param1': [system.db.INTEGER, 1]}
             incendium.db.execute_non_query('[schema].[procedure]', conn.db, params)
-    except IOError, e:
+    except IOError as e:
         message = constants.UNEXPECTED_ERROR.format(
             util.get_function_name(),
             '\n'.join(traceback.format_exc().splitlines()))
         raise ApplicationError(message, e)
-    except JException, e:
+    except JException as e:
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
             util.get_function_name(),
             '\n'.join(traceback.format_exc().splitlines()), e.cause)

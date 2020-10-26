@@ -21,7 +21,7 @@ from incendium.exceptions import ApplicationError
 def failed_function():
     try:
         # TODO: Do something important
-    except (IOError, KeyError), e:
+    except (IOError, KeyError) as e:
         # An error occured.
         message = "An unexpected error occurred in {}. \n{}".format(
                 _util.get_function_name(),

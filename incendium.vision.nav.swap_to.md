@@ -15,7 +15,7 @@ None.
 This function allows you to swap between two windows by using relative paths, but it also works with full paths.
 ```python
 # Imports.
-from incendium import nav
+from incendium.vision import nav
 
 # Windows:
 # Current main screen (a.k.a. "Maximized window"): 'Path/To/From/Window'

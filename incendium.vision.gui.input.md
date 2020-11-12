@@ -17,9 +17,9 @@ None.
 ## Code Examples
 ```python
 # Imports
-import incendium.gui
+from incendium.vision import gui
 
-comments = incendium.gui.input("Comments", "Input")
+comments = gui.input("Comments")
 
 print comments
 ```

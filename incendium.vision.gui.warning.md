@@ -15,7 +15,7 @@ None.
 ## Code Examples
 ```python
 # Imports
-import incendium.gui
+from incendium.vision import gui
 
-incendium.gui.warning("This one is a warning.", "Warning")
+gui.warning("This one is a warning.", "Warning")
 ```

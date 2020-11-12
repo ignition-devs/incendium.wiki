@@ -2,7 +2,7 @@
 Performs a form validation.
 
 ## Syntax
-**validate_form([strings, ][numbers, ][collections])**
+**validate_form(strings, numbers, collections)**
 
 Args:
 * strings (dict): A dictionary containing all strings which must not be empty. Optional.

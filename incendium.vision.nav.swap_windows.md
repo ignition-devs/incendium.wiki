@@ -2,7 +2,7 @@
 Performs a window swap.
 
 ## Syntax
-**swap_windows(from_path, to_path, params)**
+**swap_windows(from_path, to_path[, params])**
 
 Args:
 * from_path (str): The path of the window to swap from.

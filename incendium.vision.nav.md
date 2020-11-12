@@ -2,5 +2,5 @@
 incendium Navigation module.
 
 ## Functions
-* [incendium.nav.swap_to](https://github.com/thecesrom/incendium/wiki/incendium.vision.nav.swap_to)
-* [incendium.nav.swap_windows](https://github.com/thecesrom/incendium/wiki/incendium.vision.nav.swap_windows)
+* [incendium.vision.nav.swap_to](https://github.com/thecesrom/incendium/wiki/incendium.vision.nav.swap_to)
+* [incendium.vision.nav.swap_windows](https://github.com/thecesrom/incendium/wiki/incendium.vision.nav.swap_windows)

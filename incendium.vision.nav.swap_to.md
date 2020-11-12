@@ -2,7 +2,7 @@
 Performs a window swap from the current main screen window to the window specified.
 
 ## Syntax
-**swap_to(path, params)**
+**swap_to(path[, params])**
 
 Args:
 * path (str): The full path or relative path of the window to swap to.

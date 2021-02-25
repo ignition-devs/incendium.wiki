@@ -2,7 +2,7 @@
 Returns a string JSON representation of the Dataset.
 
 ## Syntax
-**to_xml(dataset[, root])**
+**to_json(dataset[, root])**
 
 Args:
 * dataset (Dataset): The input dataset.

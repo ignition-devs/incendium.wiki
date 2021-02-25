@@ -2,12 +2,12 @@
 Returns a string XML representation of the Dataset.
 
 ## Syntax
-**to_xml(dataset, root, element)**
+**to_xml(dataset[, root, element])**
 
 Args:
 * dataset (Dataset): The input dataset.
-* root (str): The value of the root. If not provided, it defaults to "root".
-* element (str): The value of the row. If not provided, it defaults to "row".
+* root (str): The value of the root. If not provided, it defaults to "root". Optional.
+* element (str): The value of the row. If not provided, it defaults to "row". Optional.
 
 Returns:
 * str: The string XML representation of the dataset.

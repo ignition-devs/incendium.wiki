@@ -1,5 +1,5 @@
 # Description
-Executes a stored procedure against the connection and returns the number of rows affected.
+Execute a stored procedure against the connection.
 
 Used for UPDATE, INSERT, and DELETE statements.
 
@@ -21,28 +21,31 @@ modifying more than one database table at a time.
 
 ## Code Examples
 ```python
-# Imports.
 import traceback
 
-from incendium import (constants, db, exceptions, util)
+from incendium import constants, db, exceptions, util
 from java.lang import Exception as JException
+
 
 def insert():
     # Initialize variables.
     transaction_id = system.db.beginTransaction(timeout=30000)
-    
+
     try:
         # Build params.
         params = {
-            'int_param': [system.db.INTEGER, 1],
-            'decimal_param': [system.db.DECIMAL, 1.0000],
-            'varchar_param': [system.db.VARCHAR, 'VARCHAR value'],
-            'nvarchar_param': [system.db.NVARCHAR, 'NVARCHAR value'],
-            'datetime_param': [system.db.TIMESTAMP, system.date.now()]
+            "int_param": [system.db.INTEGER, 1],
+            "decimal_param": [system.db.DECIMAL, 1.0000],
+            "varchar_param": [system.db.VARCHAR, "VARCHAR value"],
+            "nvarchar_param": [system.db.NVARCHAR, "NVARCHAR value"],
+            "datetime_param": [system.db.TIMESTAMP, system.date.now()],
         }
         # Call stored procedure.
-        # TODO: Do something with the update_count value returned by execute_non_query
-        update_count = db.execute_non_query('schema.stored_procedure', params, transaction_id)
+        # TODO: Do something with the update_count value returned by
+        # execute_non_query
+        update_count = db.execute_non_query(
+            "schema.stored_procedure", params, transaction_id
+        )
         # Commit transaction.
         system.db.commitTransaction(transaction_id)
     except JException as e:
@@ -51,13 +54,18 @@ def insert():
         system.db.rollbackTransaction(transaction_id)
         # Get error message to raise ApplicationError.
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
-            util.get_function_name(), # Function's name.
-            '\n'.join(traceback.format_exc().splitlines()), # Preserved traceback.
-            e.cause
+            util.get_function_name(),  # Function's name.
+            "\n".join(
+                traceback.format_exc().splitlines()
+            ),  # Preserved traceback.
+            e.cause,
         )
         # Raise ApplicationError.
-        raise exceptions.ApplicationError(message, e, e.cause) # Handle this at the event calling this function.
+        raise exceptions.ApplicationError(
+            message, e, e.cause
+        )  # Handle this at the event calling this function.
     finally:
         # Close transaction.
         system.db.closeTransaction(transaction_id)
+
 ```

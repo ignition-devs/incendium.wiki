@@ -1,5 +1,5 @@
 # Description
-Returns a string JSON representation of the Dataset.
+Return a string JSON representation of the Dataset.
 
 ## Syntax
 **to_json(dataset[, root])**
@@ -16,27 +16,35 @@ In order to properly output non-ASCII characters, prepend your strings with a `u
 
 ## Code Examples
 ```python
-# Import
+from __future__ import print_function
+
 import incendium.dataset
 
 # First create a list that contains the headers, in this case there are five headers.
 headers = ["City", "Population", "Timezone", "GMTOffset", "Dataset"]
 
 # Then create an empty list, this will house our data.
-data = []
- 
-# Then add each row to the list. Note that each row is also a list object.
-data.append([u"北京市", 21542000, "CST", +8, system.dataset.toDataSet(["id", "value"], [[1, "one"], [2, "two"]])]) 
-data.append([u"Černá Hora", 2100, "CET", +1, None])
-data.append([u"Jundiaí", 423006, "BRT", -3, None])
-data.append(["New York", 8336817, "EST", -5, None])
-data.append([u"Mazatlán", 502547, "MST", -7, None])
+data = [
+    [
+        u"北京市",
+        21542000,
+        "CST",
+        +8,
+        system.dataset.toDataSet(["id", "value"], [[1, "one"], [2, "two"]]),
+    ],
+    [u"Černá Hora", 2100, "CET", +1, None],
+    [u"Jundiaí", 423006, "BRT", -3, None],
+    ["New York", 8336817, "EST", -5, None],
+    [u"Mazatlán", 502547, "MST", -7, None],
+]
+
 
 # Finally, both the headers and data lists are used in the function to create a Dataset object.
 cities = system.dataset.toDataSet(headers, data)
 
 # Print result
-print incendium.dataset.to_json(cities, "cities")
+print(incendium.dataset.to_json(cities, "cities"))
+
 ```
 Output:
 ```JSON

@@ -1,5 +1,7 @@
 # Description
-Reads the value of the Tags at the given paths. Will block until the read operation is complete or times out.
+Read the value of the Tags at the given paths.
+
+Note that this function will block until the read operation is complete or times out.
 
 ## Syntax
 **incendium.tag.read(tag_path)**
@@ -12,10 +14,11 @@ Returns:
 
 ## Code Examples
 ```python
-# Imports.
-from incendium import (gui as _gui, tag as _tag)
+from incendium import gui as _gui
+from incendium import tag as _tag
 
 # This example would read a value and display it in a message box.
 qv = _tag.read("[default]EastSection/ValveG/HOA_bit")
 _gui.info("The value is {}".format(qv.value))
+
 ```

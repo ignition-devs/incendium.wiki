@@ -1,5 +1,7 @@
 # Description
-Sends a High Priority email.  Internally it calls [`incendium.net.send_html_email`](https://github.com/thecesrom/incendium/wiki/incendium.net.send_html_email) with the `priority` parameter set to `"1"`.
+Send a High Priority email.
+
+Internally it calls [`incendium.net.send_html_email`](https://github.com/thecesrom/incendium/wiki/incendium.net.send_html_email) with the `priority` parameter set to `"1"`.
 
 ## Syntax
 **send_high_priority_email(subject, body, to)**
@@ -11,15 +13,17 @@ Args:
 
 ## Code Examples
 ```python
-# Imports.
 from incendium import util
+
 
 def send_important_email():
     util.send_high_priority_email(
-        'This is the subject',
-        body, # HTML message.
-        to=['john@mycompany.com', 'bob@mycompany.com']
+        "This is the subject",
+        "Body",  # HTML message.
+        to=["john@mycompany.com", "bob@mycompany.com"],
     )
 
+
 system.util.invokeAsynchronous(send_important_email)
+
 ```

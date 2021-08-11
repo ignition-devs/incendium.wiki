@@ -1,5 +1,7 @@
 # Description
-Writes a value to a tag. Note that this function will block until the write operation is complete or times out.
+Write a value to a tag.
+
+Note that this function will block until the write operation is complete or times out.
 
 ## Syntax
 **incendium.tag.write(tag_path, value)**
@@ -13,12 +15,13 @@ Returns:
 
 ## Code Examples
 ```python
-# Imports.
 import incendium.tag
 
-# This code would go on a property change event for a numeric text field to calculate and write a value to a tag.
-  
+# This code would go on a property change event for a numeric text
+# field to calculate and write a value to a tag.
+
 if event.propertyName == intValue:
     calcValue = event.newValue * 2.5
     incendium.tag.write("Tanks/tankHiSP", calcValue)
+
 ```

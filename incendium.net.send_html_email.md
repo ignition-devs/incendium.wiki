@@ -1,5 +1,5 @@
 # Description
-Sends an email in HTML format.
+Send an email in HTML format.
 
 ## Syntax
 **send_html_email(subject, body, to, priority)**
@@ -12,12 +12,12 @@ Args:
 
 ## Code Examples
 ```python
-# Imports.
 from incendium import util
 
 util.send_html_email(
-    'This is the subject',
-    body, # HTML message.
-    to=['john@mycompany.com', 'bob@mycompany.com']
+    "This is the subject",
+    "Body",  # HTML message.
+    to=["john@mycompany.com", "bob@mycompany.com"],
 )
+
 ```

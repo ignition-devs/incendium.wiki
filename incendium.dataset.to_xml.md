@@ -1,5 +1,5 @@
 # Description
-Returns a string XML representation of the Dataset.
+Return a string XML representation of the Dataset.
 
 ## Syntax
 **to_xml(dataset[, root, element])**
@@ -17,24 +17,28 @@ None.
 
 ## Code Examples
 ```python
-# Imports.
+from __future__ import print_function
+
 import incendium.dataset
+
 
 def get_dataset():
     # Generate the Rows
     rows = []
     for x in range(10):
-        row = ['row {}'.format(x), x + 15]
+        row = ["row {}".format(x), x + 15]
         rows.append(row)
 
     # Generate the DataSet
-    headers = ['row_id', 'value']
+    headers = ["row_id", "value"]
     return system.dataset.toDataSet(headers, rows)
+
 
 # Get the Dataset
 ds = get_dataset()
 
-print incendium.dataset.to_xml(ds)
+print(incendium.dataset.to_xml(ds))
+
 ```
 Output:
 ```xml

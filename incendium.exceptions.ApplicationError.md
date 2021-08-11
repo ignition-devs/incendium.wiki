@@ -32,7 +32,6 @@ Args:
 ## Code Examples
 Call from the UI; from a button's actionPerformed code.
 ```python
-# Imports.
 from incendium import gui
 from incendium.exceptions import ApplicationError
 
@@ -40,33 +39,35 @@ try:
     # Call some function.
     app.some_important_function()
 except ApplicationError as e:
-    gui.error(e.message, 'Error')
+    gui.error(e.message, "Error")
+
 ```
 And the `some_important_function` would look like this:
 ```python
-# Path: project.package
-# Imports.
 import traceback
 
-from incendium import (constants, util)
+from incendium import constants, util
 from incendium.exceptions import ApplicationError
 from java.lang import Exception as JException
 
+
 def some_important_function():
+    """Very important function."""
     try:
         # TODO: Do something very important.
         pass
     except JException as e:
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
             util.get_function_name(),
-            '\n'.join(traceback.format_exc().splitlines()),
-            e.cause
+            "\n".join(traceback.format_exc().splitlines()),
+            e.cause,
         )
         raise ApplicationError(message, e, e.cause)
     except (IndexError, KeyError) as e:
         message = constants.UNEXPECTED_ERROR.format(
             util.get_function_name(),
-            '\n'.join(traceback.format_exc().splitlines())
+            "\n".join(traceback.format_exc().splitlines()),
         )
         raise ApplicationError(message, e)
+
 ```

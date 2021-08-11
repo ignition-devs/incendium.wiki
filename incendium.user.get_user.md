@@ -17,13 +17,11 @@ None.
 ## Code Examples
 Client Startup Script
 ```python
-# Imports
-from incendium import (user as _user, util as _util)
+from incendium import user as _user
+from incendium import util as _util
 
 # Set Locale
-current_user = _user.get_user(
-    'User Source',
-    'Failover Source'
-)
+current_user = _user.get_user("User Source", "Failover Source")
 _util.set_locale(current_user)
+
 ```

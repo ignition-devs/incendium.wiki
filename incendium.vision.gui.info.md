@@ -1,5 +1,5 @@
 # Description
-Displays an informational-style message popup box to the user.
+Display an informational-style message popup box to the user.
 
 ## Syntax
 **info(message[, title, detail])**
@@ -14,8 +14,8 @@ None.
 
 ## Code Examples
 ```python
-# Imports
 from incendium.vision from gui
 
 gui.info("Important information.")
+
 ```

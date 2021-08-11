@@ -1,5 +1,7 @@
 # Description
-Performs a window swap from the current main screen window to the window specified.
+Perform a window swap.
+
+This will swap from the current main screen window to the window specified.
 
 ## Syntax
 **swap_to(path[, params])**
@@ -14,12 +16,11 @@ None.
 ## Code Examples
 This function allows you to swap between two windows by using relative paths, but it also works with full paths.
 ```python
-# Imports.
 from incendium.vision import nav
 
 # Windows:
 # Current main screen (a.k.a. "Maximized window"): 'Path/To/From/Window'
-# To: 'Path/To/Window'
+# To: "Path/To/Window"
 
-nav.swap_to('../Window')
+nav.swap_to("../Window")
 ```

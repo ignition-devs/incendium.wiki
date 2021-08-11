@@ -1,5 +1,5 @@
 # Description
-Performs a window swap.
+Perform a window swap.
 
 ## Syntax
 **swap_windows(from_path, to_path[, params])**
@@ -15,12 +15,12 @@ None.
 ## Code Examples
 This function allows you to swap between two windows by using relative paths, but it also works with full paths.
 ```python
-# Imports.
 from incendium.vision import nav
 
 # Windows:
-# From: 'Path/To/From/Window'
-# To: 'Path/To/Window'
+# From: "Path/To/From/Window"
+# To: "Path/To/Window"
 
-nav.swap_windows('Path/To/From/Window', '../Window')
+nav.swap_windows("sPath/To/From/Window", "../Window")
+
 ```

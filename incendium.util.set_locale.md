@@ -1,5 +1,7 @@
 # Description
-Sets the Locale to the user's default Language. If none is configured, the default will be English (US).
+Set the Locale to the user's default Language.
+
+If none is configured, the default will be English (US).
 
 ## Syntax
 **set_locale(user)**
@@ -13,10 +15,11 @@ None.
 ## Code Examples
 Client Startup Script.
 ```python
-# Imports.
-from incendium import (user, util)
+from incendium import user, util
+
 # Get user.
-_user = user.get_user(user_source='AD-Internal_Auth', failover='DB_Auth')
+_user = user.get_user(user_source="AD-Internal_Auth", failover="DB_Auth")
 # Set locale.
-incendium.util.set_locale(_user)
+util.set_locale(_user)
+
 ```

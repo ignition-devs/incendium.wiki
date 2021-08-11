@@ -1,5 +1,7 @@
 # Description
-Returns a timer with the time elapsed from value until now in the form of hh:mm:ss.
+Get a timer with the time elapsed from value until now.
+
+This will be in the following format: hh:mm:ss.
 
 # Syntax
 **get_timer(date)**

@@ -1,5 +1,7 @@
 # Description
-Displays a confirmation dialog box to the user with "Yes" and "No" options, and a custom message.
+Display a confirmation dialog box to the user.
+
+This will present the user with "Yes", "No" and "Cancel" options, and a custom message.
 
 ## Syntax
 **confirm(message[, title, show_cancel])**
@@ -14,12 +16,11 @@ Returns:
 
 ## Code Examples
 ```python
-# Imports
 from incendium.vision import gui
 
 message = "Would you like to continue without saving your changes?"
-title = "Confirm"
 
-if gui.confirm(message, title, True):
+if gui.confirm(message, show_cancel=True):
     # TODO: Handle the response.
+
 ```

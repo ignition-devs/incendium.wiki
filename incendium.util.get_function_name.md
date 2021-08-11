@@ -1,5 +1,5 @@
 # Description
-Returns the name of the function last called.
+Get the name of the function last called.
 
 ## Syntax
 **get_function_name()**

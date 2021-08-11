@@ -1,5 +1,5 @@
 # Description
-Displays an error-style message box to the user.
+Display an error-style message box to the user.
 
 ## Syntax
 **error(message[, title, detail])**
@@ -11,13 +11,13 @@ Args:
 
 ## Code Examples
 ```python
-# Imports
+import system.util
 from incendium.vision import gui
 
 gui.error("An error occurred!")
 
 # Change Locale to es_MX
-system.util.setLocale('es_MX')
+system.util.setLocale("es_MX")
 
 gui.error("An error occurred!")
 
@@ -25,4 +25,5 @@ gui.error("An error occurred!")
 # this would procude an Error message reading the following:
 # Title: Error
 # Message: ¡Ha ocurrido un error!
+
 ```

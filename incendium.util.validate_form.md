@@ -22,46 +22,46 @@ If you happen to have a [Table](https://docs.inductiveautomation.com/display/DOC
 
 ## Code Examples
 ```python
-# Imports.
 from incendium import util
 
 # Constants.
-ERROR_WINDOW_TITLE = 'Error'
-FORM_ERROR = 'Please provide information in the following fields:'
+ERROR_WINDOW_TITLE = "Error"
+FORM_ERROR = "Please provide information in the following fields:"
 
 # Initialize variables.
 rootContainer = event.source.parent
 # Labels, Text Boxes, and Spinners.
-lblName = rootContainer.getComponent('lblName')
-txtName = rootContainer.getComponent('txtName')
-lblDescription = rootContainer.getComponent('lblDescription')
-txtDescription = rootContainer.getComponent('txtDescription')
-lblQuantity = rootContainer.getComponent('lblQuantity')
-sprQuantity = rootContainer.getComponent('sprQuantity')
+lblName = rootContainer.getComponent("lblName")
+txtName = rootContainer.getComponent("txtName")
+lblDescription = rootContainer.getComponent("lblDescription")
+txtDescription = rootContainer.getComponent("txtDescription")
+lblQuantity = rootContainer.getComponent("lblQuantity")
+sprQuantity = rootContainer.getComponent("sprQuantity")
 # Containers.
-ctrContainer = rootContainer.getComponent('ctrContainer')
-tblPowerTable = ctrContainer .getComponent('tblPowerTable')
+ctrContainer = rootContainer.getComponent("ctrContainer")
+tblPowerTable = ctrContainer.getComponent("tblPowerTable")
 
 # Required Strings.
 strings = {
     lblName.text: txtName.text,
-    lblDescription.text: txtDescription.text
+    lblDescription.text: txtDescription.text,
 }
 
 # Required Numbers.
-numbers = {
-    lblQuantity.text: sprQuantity.intValue
-}
+numbers = {lblQuantity.text: sprQuantity.intValue}
 
 # Required Collections.
 collections = {
-    ctrContainer.getBorder().getTitle(): len(system.dataset.toPyDataSet(tblPowerTable.data))
+    ctrContainer.getBorder().getTitle(): len(
+        system.dataset.toPyDataSet(tblPowerTable.data)
+    )
 }
 
 is_valid, error_message = util.validate_form(strings, numbers, collections)
 
 if is_valid:
-    # Do something.
+    # TODO: Do something.
 else:
     util.info(FORM_ERROR, ERROR_WINDOW_TITLE, error_message)
+
 ```

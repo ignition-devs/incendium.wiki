@@ -1,5 +1,7 @@
 # Description
-Opens up a popup input dialog box. This dialog box will show a prompt message, and allow the user to type in a string. When the user is done, they can press "OK" or "Cancel". If OK is pressed, this function will return with the value that they typed in. If Cancel is pressed, this function will return the value None.
+Open up a popup input dialog box. 
+
+This dialog box will show a prompt message, and allow the user to type in a string. When the user is done, they can press "OK" or "Cancel". If OK is pressed, this function will return with the value that they typed in. If Cancel is pressed, this function will return the value None.
 
 ## Syntax
 **input(message[, title])**
@@ -16,10 +18,12 @@ None.
 
 ## Code Examples
 ```python
-# Imports
+from __future__ import print_function
+
 from incendium.vision import gui
 
 comments = gui.input("Comments")
 
-print comments
+print(comments)
+
 ```

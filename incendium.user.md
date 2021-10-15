@@ -2,7 +2,7 @@
 
 incendium User module.
 
-## Internal Classes
+## Classes
 
 * [IncendiumUser](https://github.com/thecesrom/incendium/wiki/incendium.user.IncendiumUser)
 

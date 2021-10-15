@@ -1,19 +1,24 @@
 # Description
+
 Write a value to a tag.
 
 Note that this function will block until the write operation is complete or times out.
 
 ## Syntax
+
 **incendium.tag.write(tag_path, value)**
 
 Args:
+
 * tag_path (str): The path of the tag to write to.
 * value (object): The value to write.
 
 Returns:
+
 * int: 0 if the write failed immediately, 1 if it succeeded immediately, and 2 if it is pending.
 
 ## Code Examples
+
 ```python
 import incendium.tag
 

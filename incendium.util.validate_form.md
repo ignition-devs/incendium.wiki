@@ -1,26 +1,33 @@
 # Description
+
 Performs a form validation.
 
 ## Syntax
+
 **validate_form(strings, numbers, collections)**
 
 Args:
+
 * strings (dict): A dictionary containing all strings which must not be empty. Optional.
 * numbers (dict): A dictionary containing all numbers which must be greater than zero. Optional.
 * collections (dict): A dictionary containing all collections which must at least contain an element. Optional.
 
 Returns:
-* tuple: A tuple containing: 
+
+* tuple[bool, str]: A tuple containing:
     is_valid (bool): True if all validation tests have passed, False otherwise.
     error_message (str): Error message in case any validation test has failed.
 
 ## Recommendations
-If you happen to have a [Table](https://docs.inductiveautomation.com/display/DOC80/Vision+-+Table) or [Power Table](https://docs.inductiveautomation.com/display/DOC80/Vision+-+Power+Table) inside a [Container](https://docs.inductiveautomation.com/display/DOC80/Vision+-+Container), you may retrieve the title of the Container programmatically by doing the following:
+
+If you happen to have a [Table](https://docs.inductiveautomation.com/display/DOC81/Vision+-+Table) or [Power Table](https://docs.inductiveautomation.com/display/DOC81/Vision+-+Power+Table) inside a [Container](https://docs.inductiveautomation.com/display/DOC81/Vision+-+Container), you may retrieve the title of the Container programmatically by doing the following:
+
 ```python
 <container>.getBorder().getTitle()
 ```
 
 ## Code Examples
+
 ```python
 from incendium import util
 

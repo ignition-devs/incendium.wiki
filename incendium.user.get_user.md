@@ -1,21 +1,28 @@
 # Description
+
 Looks up the logged-in User in a User Source.
 
 ## Syntax
+
 **get_user(user_source[, failover])**
 
 Args:
+
 * user_source (str): The name of the User Source.
 * failover (str): The name of the Failover Source. Optional.
 
 Returns:
-* _User: A User object.
+
+* [IncendiumUser](https://github.com/thecesrom/incendium/wiki/incendium.user.IncendiumUser): An IncendiumUser object.
 
 ## Recommendations
+
 None.
 
 ## Code Examples
+
 Client Startup Script
+
 ```python
 from incendium import user as _user
 from incendium import util as _util

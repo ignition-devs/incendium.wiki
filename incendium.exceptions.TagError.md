@@ -1,7 +1,9 @@
 # Description
+
 TagError inherits from Exception.  This type of exception is to be raised whenever a read or write operation upon a tag fails.
 
 ## Code Examples
+
 ```python
 import incendium.tag
 from incendium.exceptions import TagError

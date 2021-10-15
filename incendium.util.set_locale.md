@@ -1,19 +1,25 @@
 # Description
+
 Set the Locale to the user's default Language.
 
 If none is configured, the default will be English (US).
 
 ## Syntax
+
 **set_locale(user)**
 
 Args:
-* user ([_User](https://github.com/thecesrom/incendium/wiki/incendium.user._User)): The User.
+
+* user ([IncendiumUser](https://github.com/thecesrom/incendium/wiki/incendium.user.IncendiumUser)): The User.
 
 ## Recommendations
+
 None.
 
 ## Code Examples
+
 Client Startup Script.
+
 ```python
 from incendium import user, util
 

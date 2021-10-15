@@ -1,18 +1,23 @@
 # Description
+
 Read the value of the Tags at the given paths.
 
 Note that this function will block until the read operation is complete or times out.
 
 ## Syntax
+
 **incendium.tag.read(tag_path)**
 
 Args:
+
 * tag_path (str): Reads from the given tag path. If no property is specified in the path, the Value property is assumed.
 
 Returns:
-* QualifiedValue: A qualified value. This object has three sub-members: value, quality, and timestamp.
+
+* [BasicQualifiedValue](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.10/com/inductiveautomation/ignition/common/model/values/BasicQualifiedValue.html): A qualified value. This object has three sub-members: value, quality, and timestamp.
 
 ## Code Examples
+
 ```python
 from incendium import gui as _gui
 from incendium import tag as _tag

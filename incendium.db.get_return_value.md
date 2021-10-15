@@ -1,10 +1,13 @@
 # Description
+
 Get the Return Value from the Stored Procedure.
 
 ## Syntax
+
 **get_return_value(stored_procedure, return_type_code, database, transaction, params)**
 
 Args:
+
 * stored_procedure (str): The name of the stored procedure to execute.
 * return_type_code (int): The Type Code of the Return Value.
 * database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
@@ -12,12 +15,15 @@ Args:
 * params (dict): A Dictionary containing all parameters. Optional.
 
 Returns:
+
 * int: The return value.
 
 ## Recommendations
+
 For Microsoft SQL Server, the return type is `INT`. See: [Return Types](https://docs.microsoft.com/en-us/sql/t-sql/language-elements/return-transact-sql?view=sql-server-2017#return-types), and [Returning status codes](https://docs.microsoft.com/en-us/sql/t-sql/language-elements/return-transact-sql?view=sql-server-2017#b-returning-status-codes).
 
 ## Code Examples
+
 ```python
 from __future__ import print_function
 

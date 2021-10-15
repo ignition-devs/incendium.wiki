@@ -1,21 +1,28 @@
 # Description
+
 A disposable connection enables a database connection in Ignition and disables it once the operation is completed to release resources.
 
 ## Syntax
+
 **DisposableConnection(db[, retries])**
 
 Args:
+
 * db (str): The name of the database connection in Ignition.
 * retries (int): The number of additional times to retry enabling the connection. Optional.
 
 Returns:
+
 * DisposableConnection: A DisposableConnection instance.
 
 ## Recommendations
+
 DisposableConnection is intended when a Database connection must be disabled immediately after usage.
 
 ## Code Examples
+
 Passing parameters.
+
 ```python
 import traceback
 

@@ -1,22 +1,29 @@
 # Description
+
 Get data by executing a stored procedure.
 
 ## Syntax
+
 **get_data(stored_procedure, database, params)**
 
 Args:
+
 * stored_procedure (str): The name of the stored procedure to call.
 * database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
 * params (dict): A Dictionary containing all parameters. Optional.
 
 Returns:
+
 * Dataset: A Dataset that is the resulting data of the stored procedure call, if any.
 
 ## Recommendations
+
 None.
 
 ## Code Examples
+
 Passing parameters.
+
 ```python
 from __future__ import print_function
 
@@ -40,6 +47,7 @@ def get(int_param):
 ```
 
 Passing no parameters.
+
 ```python
 from __future__ import print_function
 

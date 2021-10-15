@@ -1,7 +1,9 @@
 # Description
+
 incendium Utility module.
 
 ## Functions
+
 * [incendium.util.get_function_name](https://github.com/thecesrom/incendium/wiki/incendium.util.get_function_name)
 * [incendium.util.get_timer](https://github.com/thecesrom/incendium/wiki/incendium.util.get_timer)
 * [incendium.util.set_locale](https://github.com/thecesrom/incendium/wiki/incendium.util.set_locale)

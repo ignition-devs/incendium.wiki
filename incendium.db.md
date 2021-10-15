@@ -1,7 +1,9 @@
 # Description
-This module's main purpose is for executing stored procedures; for running queries, and prepared statements, please refer to Ignition's `system.db.run*`  functions. [Click here for details](https://docs.inductiveautomation.com/display/DOC80/system.db)
 
-## Functions
+This module's main purpose is for executing stored procedures; for running queries, and prepared statements, please refer to Ignition's `system.db.run*` functions. [Click here for details](https://docs.inductiveautomation.com/display/DOC81/system.db)
+
+## Classes and Functions
+
 * [incendium.db.DisposableConnection](https://github.com/thecesrom/incendium/wiki/incendium.db.DisposableConnection)
 * [incendium.db.check](https://github.com/thecesrom/incendium/wiki/incendium.db.check)
 * [incendium.db.execute_non_query](https://github.com/thecesrom/incendium/wiki/incendium.db.execute_non_query)

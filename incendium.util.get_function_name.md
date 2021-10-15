@@ -1,16 +1,21 @@
 # Description
+
 Get the name of the function last called.
 
 ## Syntax
+
 **get_function_name()**
 
 Returns:
+
 * str: Function's name.
 
 ## Recommendations
+
 None.
 
 ## Code Examples
+
 ```python
 import traceback
 

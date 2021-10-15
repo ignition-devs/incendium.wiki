@@ -1,10 +1,13 @@
 # Description
+
 Get the `OUT[PUT]` parameters from the Stored Procedure.
 
 ## Syntax
+
 **get_output_params(stored_procedure, output, database, transaction, params)**
 
 Args:
+
 * stored_procedure (str): The name of the stored procedure to execute.
 * output (dict): A Dictionary containing all output parameters.
 * database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
@@ -12,13 +15,17 @@ Args:
 * params (dict): A Dictionary containing all parameters. Optional.
 
 Returns:
+
 * dict: Result's output_params.
 
 ## Recommendations
+
 None.
 
 ## Code Examples
+
 The [`incendium.db.check`](https://github.com/thecesrom/incendium/wiki/incendium.db.check) function is the best example of usage.
+
 ```python
 import system.db
 from incendium import db
@@ -44,6 +51,7 @@ def check(stored_procedure, params=None):
 ```
 
 Another option would be to retrieve a newly inserted identity.
+
 ```python
 from incendium import db
 

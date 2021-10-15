@@ -1,25 +1,31 @@
 # Description
+
 Execute a stored procedure against the connection.
 
 Used for UPDATE, INSERT, and DELETE statements.
 
 ## Syntax
+
 **incendium.db.execute_non_query(stored_procedure, database, params, transaction)**
 
 Args:
+
 * stored_procedure (str): The name of the stored procedure to execute.
 * database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
 * params (dict): A Dictionary containing all parameters. Optional.
 * transaction (str): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
 
 Returns:
+
 * int: The number of rows modified by the stored procedure, or -1 if not applicable.
 
 ## Recommendations
+
 We recommend using transactions for all DELETE, INSERT, and UPDATE statements, since in some situations you may be
 modifying more than one database table at a time.
 
 ## Code Examples
+
 ```python
 import traceback
 

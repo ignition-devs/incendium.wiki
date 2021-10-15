@@ -1,17 +1,21 @@
 # Description
+
 Send a High Priority email.
 
 Internally it calls [`incendium.net.send_html_email`](https://github.com/thecesrom/incendium/wiki/incendium.net.send_html_email) with the `priority` parameter set to `"1"`.
 
 ## Syntax
+
 **send_high_priority_email(subject, body, to)**
 
 Args:
+
 * subject (str): The subject line for the email.
 * body (str): The body text of the email.
 * to (list[str]): A list of email addresses to send to.
 
 ## Code Examples
+
 ```python
 from incendium import util
 

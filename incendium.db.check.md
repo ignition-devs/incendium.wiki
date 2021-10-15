@@ -1,20 +1,25 @@
 # Description
+
 Execute a stored procedure against the connection.
 
 This will return a flag set to TRUE or FALSE.
 
 ## Syntax
+
 **incendium.db.check(stored_procedure, database, params)**
 
 Args:
+
 * stored_procedure (str): The name of the stored procedure to execute.
 * database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
 * params (dict): A Dictionary containing all parameters. Optional.
 
 Returns:
+
 * bool: The flag.
 
 ## Code Examples
+
 ```python
 import traceback
 

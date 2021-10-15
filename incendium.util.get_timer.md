@@ -1,21 +1,27 @@
 # Description
+
 Get a timer with the time elapsed from value until now.
 
 This will be in the following format: hh:mm:ss.
 
 # Syntax
+
 **get_timer(date)**
 
 Args:
-* date (object): A date or a date represented in milliseconds.
+
+* date (long): A date or a date represented in milliseconds.
 
 Returns:
+
 * str: Time elapsed.
 
 ## Recommendations
+
 This can be called from a `runScript` Expression Function to display the elapsed time.
 
 ## Code Examples
+
 ```python
 # Expression
 runScript("incendium.util.get_timer", 1000, {Starting Date})

@@ -1,15 +1,19 @@
 # Description
+
 ApplicationError inherits from Exception.  This type of exception is to be raised whenever an exception must be wrapped.
 
 ## Syntax
+
 **ApplicationError(message, inner_exception, cause)**
 
 Args:
+
 * message (str): The error message.
 * inner_exception (object): The inner Exception.
 * cause (str): The cause of the Exception. Optional. Defaults to None.
 
 ## Recommendations
+
 [PEP8](https://www.python.org/dev/peps/pep-0008/#programming-recommendations) recommends the following:
 
 > When catching exceptions, mention specific exceptions whenever possible instead of using a bare except: clause.
@@ -22,6 +26,7 @@ Args:
 > except ImportError:
 >     platform_specific_module = None
 > ```
+>
 > A bare except: clause will catch SystemExit and KeyboardInterrupt exceptions, making it harder to interrupt a program with Control-C, and can disguise other problems. If you want to catch all exceptions that signal program errors, use except Exception: (bare except is equivalent to except BaseException:).
 >
 > A good rule of thumb is to limit use of bare 'except' clauses to two cases:
@@ -30,7 +35,9 @@ Args:
 > If the code needs to do some cleanup work, but then lets the exception propagate upwards with raise. try...finally can be a better way to handle this case.
 
 ## Code Examples
+
 Call from the UI; from a button's actionPerformed code.
+
 ```python
 from incendium import gui
 from incendium.exceptions import ApplicationError
@@ -42,7 +49,9 @@ except ApplicationError as e:
     gui.error(e.message, "Error")
 
 ```
+
 And the `some_important_function` would look like this:
+
 ```python
 import traceback
 

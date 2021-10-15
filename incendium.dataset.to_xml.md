@@ -5,7 +5,7 @@ Return a string XML representation of the Dataset.
 **to_xml(dataset[, root, element])**
 
 Args:
-* dataset (Dataset): The input dataset.
+* dataset (BasicDataset): The input dataset.
 * root (str): The value of the root. If not provided, it defaults to "root". Optional.
 * element (str): The value of the row. If not provided, it defaults to "row". Optional.
 

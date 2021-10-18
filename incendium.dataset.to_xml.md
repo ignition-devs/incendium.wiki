@@ -1,21 +1,27 @@
 # Description
+
 Return a string XML representation of the Dataset.
 
 ## Syntax
+
 **to_xml(dataset[, root, element])**
 
 Args:
+
 * dataset (BasicDataset): The input dataset.
 * root (str): The value of the root. If not provided, it defaults to "root". Optional.
 * element (str): The value of the row. If not provided, it defaults to "row". Optional.
 
 Returns:
+
 * str: The string XML representation of the dataset.
 
 ## Recommendations
+
 None.
 
 ## Code Examples
+
 ```python
 from __future__ import print_function
 
@@ -40,7 +46,9 @@ ds = get_dataset()
 print(incendium.dataset.to_xml(ds))
 
 ```
+
 Output:
+
 ```xml
 <root>
     <row>

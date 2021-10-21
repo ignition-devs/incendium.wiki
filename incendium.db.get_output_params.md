@@ -69,7 +69,8 @@ def save(transaction_id=None):
         InParam("id", system.db.INTEGER, 1),
         InParam("name", system.db.VARCHAR, "Name"),
         InParam("created_date", system.db.TIMESTAMP, system.date.now()),
-        InParam("created_t_stamp", 
+        InParam(
+            "created_t_stamp",
             system.db.BIGINT,
             system.date.toMillis(system.date.now()),
         ),

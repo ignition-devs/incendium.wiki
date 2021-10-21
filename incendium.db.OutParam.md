@@ -17,4 +17,4 @@ Create a `list` of `OutParam` when calling `incendium.db` functions.
 
 ## Code Examples
 
-See [`incendium.db.execute_non_query`](https://github.com/thecesrom/incendium/wiki/incendium.db.get_output_params).
+See [`incendium.db.get_output_params`](https://github.com/thecesrom/incendium/wiki/incendium.db.get_output_params).

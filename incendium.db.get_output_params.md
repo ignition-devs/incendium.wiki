@@ -9,10 +9,10 @@ Get the `OUT[PUT]` parameters from the Stored Procedure.
 Args:
 
 * stored_procedure (str): The name of the stored procedure to execute.
-* output (dict): A Dictionary containing all output parameters.
+* output (list[[OutParam](https://github.com/thecesrom/incendium/wiki/incendium.db.OutParam)]): A Dictionary containing all `OUTPUT` parameters.
 * database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
 * transaction (str): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
-* params (dict): A Dictionary containing all parameters. Optional.
+* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A Dictionary containing all `INPUT` parameters. Optional.
 
 Returns:
 

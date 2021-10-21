@@ -12,7 +12,7 @@ Args:
 * return_type_code (int): The Type Code of the Return Value.
 * database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
 * transaction (str): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
-* params (dict): A Dictionary containing all parameters. Optional.
+* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A Dictionary containing all `INPUT` parameters. Optional.
 
 Returns:
 

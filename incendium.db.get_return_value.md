@@ -28,6 +28,7 @@ For Microsoft SQL Server, the return type is `INT`. See: [Return Types](https://
 from __future__ import print_function
 
 from incendium import db
+from incendium.db import InParam
 from java.lang import Exception as JException
 
 
@@ -44,7 +45,7 @@ from java.lang import Exception as JException
 def check_state():
     try:
         # Initialize INPUT parameters.
-        params = {"param": [system.db.VARCHAR, "WA"]}
+        params = [InParam("param", system.db.VARCHAR, "WA")]
         return db.get_return_value(
             "dbo.checkstate", return_type_code=system.db.INTEGER, params=params
         )

@@ -29,6 +29,7 @@ The [`incendium.db.check`](https://github.com/thecesrom/incendium/wiki/incendium
 ```python
 import system.db
 from incendium import db
+from incendium.db import OutParam
 
 
 def check(stored_procedure, params=None):
@@ -41,7 +42,7 @@ def check(stored_procedure, params=None):
     Returns:
         bool: The flag.
     """
-    output = {"flag": system.db.BIT}
+    output = [OutParam("flag", system.db.BIT)]
     output_params = db.get_output_params(
         stored_procedure, output=output, params=params
     )
@@ -54,6 +55,7 @@ Another option would be to retrieve a newly inserted identity.
 
 ```python
 from incendium import db
+from incendium.db import InParam, OutParam
 
 
 def save(transaction_id=None):
@@ -63,20 +65,20 @@ def save(transaction_id=None):
         transaction_id (str): A transaction identifier.
     """
     # Initialize INPUT parameters.
-    params = {
-        "id": [system.db.INTEGER, 1],
-        "name": [system.db.VARCHAR, "Name"],
-        "created_date": [system.db.TIMESTAMP, system.date.now()],
-        "created_t_stamp": [
+    params = [
+        InParam("id", system.db.INTEGER, 1),
+        InParam("name", system.db.VARCHAR, "Name"),
+        InParam("created_date", system.db.TIMESTAMP, system.date.now()),
+        InParam("created_t_stamp", 
             system.db.BIGINT,
             system.date.toMillis(system.date.now()),
-        ],
-    }
+        ),
+    ]
     # Stored procedure includes the following parameter:
     # @new_id INT OUTPUT
     # To set @new_id, run this statement:
     # SET @new_id = SCOPE_IDENTITY();
-    output = {"new_id": system.db.INTEGER}
+    output = [OutParam("new_id", system.db.INTEGER)]
 
     output_params = db.get_output_params(
         "schema.stored_procedure",

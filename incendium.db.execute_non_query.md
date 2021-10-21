@@ -30,6 +30,7 @@ modifying more than one database table at a time.
 import traceback
 
 from incendium import constants, db, exceptions, util
+from incendium.db import InParam
 from java.lang import Exception as JException
 
 
@@ -39,13 +40,13 @@ def insert():
 
     try:
         # Build params.
-        params = {
-            "int_param": [system.db.INTEGER, 1],
-            "decimal_param": [system.db.DECIMAL, 1.0000],
-            "varchar_param": [system.db.VARCHAR, "VARCHAR value"],
-            "nvarchar_param": [system.db.NVARCHAR, "NVARCHAR value"],
-            "datetime_param": [system.db.TIMESTAMP, system.date.now()],
-        }
+        params = [
+            InParam("int_param", system.db.INTEGER, 1),
+            InParam("decimal_param", system.db.DECIMAL, 1.0000),
+            InParam("varchar_param", system.db.VARCHAR, "VARCHAR value"),
+            InParam("nvarchar_param", system.db.NVARCHAR, "NVARCHAR value"),
+            InParam("datetime_param", system.db.TIMESTAMP, system.date.now()),
+        ]
         # Call stored procedure.
         # TODO: Do something with the update_count value returned by
         # execute_non_query

@@ -24,6 +24,7 @@ Returns:
 import traceback
 
 from incendium import constants, db, util
+from incendium.db import InParam
 from java.lang import Exception as JException
 
 
@@ -31,7 +32,7 @@ def can_edit(id):
     flag = False
 
     try:
-        params = {"id": [system.db.INTEGER, id]}
+        params = [InParam("id", system.db.INTEGER, id]
         flag = db.check("schema.stored_procedure", params)
     except JException as e:
         # system.db functions throw java.lang.Exception

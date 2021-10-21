@@ -28,6 +28,7 @@ Passing parameters.
 from __future__ import print_function
 
 from incendium import db
+from incendium.db import InParam
 from java.lang import Exception as JException
 
 
@@ -36,7 +37,7 @@ def get(int_param):
     data = None
 
     try:
-        params = {"int_param": [system.db.INTEGER, int_param]}
+        params = [InParam("int_param", system.db.INTEGER, int_param)]
         data = db.get_data("schema.stored_procedure", params)
     except JException as e:  # system.db functions throw java.lang.Exception
         # TODO: Handle exception.

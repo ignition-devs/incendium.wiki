@@ -6,5 +6,6 @@ incendium Utility module.
 
 * [incendium.util.get_function_name](https://github.com/thecesrom/incendium/wiki/incendium.util.get_function_name)
 * [incendium.util.get_timer](https://github.com/thecesrom/incendium/wiki/incendium.util.get_timer)
+* [incendium.util.get_timestamp](https://github.com/thecesrom/incendium/wiki/incendium.util.get_timestamp)
 * [incendium.util.set_locale](https://github.com/thecesrom/incendium/wiki/incendium.util.set_locale)
 * [incendium.util.validate_form](https://github.com/thecesrom/incendium/wiki/incendium.util.validate_form)

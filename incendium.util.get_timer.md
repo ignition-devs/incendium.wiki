@@ -4,13 +4,13 @@ Get a timer with the time elapsed from value until now.
 
 This will be in the following format: hh:mm:ss.
 
-# Syntax
+## Syntax
 
-**get_timer(date)**
+### get_timer(date)
 
 Args:
 
-* date (long): A date or a date represented in milliseconds.
+* date (Date|long): A Date or a date represented in milliseconds.
 
 Returns:
 

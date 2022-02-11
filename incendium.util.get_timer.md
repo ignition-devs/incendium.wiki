@@ -6,11 +6,11 @@ This will be in the following format: hh:mm:ss.
 
 ## Syntax
 
-### get_timer(date)
+### incendium.util.get_timer(date)
 
 Args:
 
-* date (Date|long): A Date or a date represented in milliseconds.
+* date ([Date](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Date.html)|long): A Date or a date represented in milliseconds.
 
 Returns:
 

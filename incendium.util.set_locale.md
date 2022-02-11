@@ -6,7 +6,7 @@ If none is configured, the default will be English (US).
 
 ## Syntax
 
-**set_locale(user)**
+### incendium.util.set_locale(user)
 
 Args:
 

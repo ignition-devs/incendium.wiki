@@ -4,7 +4,7 @@ Get the `OUT[PUT]` parameters from the Stored Procedure.
 
 ## Syntax
 
-**get_output_params(stored_procedure, output, database, transaction, params)**
+### incendium.db.get_output_params(stored_procedure, output, [database], [transaction], [params])
 
 Args:
 

@@ -6,7 +6,7 @@ This will swap from the current main screen window to the window specified.
 
 ## Syntax
 
-**swap_to(path[, params])**
+### incendium.vision.nav.swap_to(path, [params])
 
 Args:
 

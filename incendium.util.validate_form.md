@@ -4,7 +4,7 @@ Performs a form validation.
 
 ## Syntax
 
-**validate_form(strings, numbers, collections)**
+### incendium.util.validate_form([strings], [numbers], [collections])
 
 Args:
 

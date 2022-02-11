@@ -4,12 +4,12 @@ Display an error-style message box to the user.
 
 ## Syntax
 
-**error(message[, title, detail])**
+### incendium.vision.gui.error(message, [title], [detail])
 
 Args:
 
 * message (str): The message to display in an error box. This will be translated to the selected Locale.
-* title (str): A title for the error box. This will be translated to the selected Locale. Optional.
+* title (str): A title for the error box. This will be translated to the selected Locale. Defaults to "Error". Optional.
 * detail (str): Additional text to display. This will be translated to the selected Locale. Optional.
 
 ## Code Examples

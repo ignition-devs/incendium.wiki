@@ -4,7 +4,7 @@ Send an email in HTML format.
 
 ## Syntax
 
-**send_html_email(subject, body, to, priority)**
+### incendium.net.send_html_email(subject, body, to, [priority])
 
 Args:
 

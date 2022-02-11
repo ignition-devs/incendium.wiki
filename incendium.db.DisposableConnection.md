@@ -4,7 +4,7 @@ A disposable connection enables a database connection in Ignition and disables i
 
 ## Syntax
 
-**DisposableConnection(db[, retries])**
+### DisposableConnection(db, [retries])
 
 Args:
 

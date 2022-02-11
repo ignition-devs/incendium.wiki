@@ -4,7 +4,7 @@ Get timestamp in "hh:mm:ss" format.
 
 ## Syntax
 
-### get_timestamp(value)
+### incendium.util.get_timestamp(value)
 
 Args:
 

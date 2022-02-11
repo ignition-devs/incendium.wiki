@@ -4,7 +4,7 @@ Get data by executing a stored procedure.
 
 ## Syntax
 
-**get_data(stored_procedure, database, params)**
+### incendium.db.get_data(stored_procedure, [database], [params])
 
 Args:
 

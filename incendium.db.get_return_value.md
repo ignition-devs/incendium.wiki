@@ -4,7 +4,7 @@ Get the Return Value from the Stored Procedure.
 
 ## Syntax
 
-**get_return_value(stored_procedure, return_type_code, database, transaction, params)**
+### incendium.db.get_return_value(stored_procedure, return_type_code, [database], [transaction], [params])
 
 Args:
 

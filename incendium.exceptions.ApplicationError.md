@@ -4,7 +4,7 @@ ApplicationError inherits from Exception.  This type of exception is to be raise
 
 ## Syntax
 
-**ApplicationError(message, inner_exception, cause)**
+### ApplicationError(message, inner_exception, [cause])
 
 Args:
 

@@ -6,7 +6,7 @@ Note that this function will block until the write operation is complete or time
 
 ## Syntax
 
-**incendium.tag.write(tag_path, value)**
+### incendium.tag.write(tag_path, value)
 
 Args:
 

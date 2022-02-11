@@ -4,7 +4,7 @@ Perform a window swap.
 
 ## Syntax
 
-**swap_windows(from_path, to_path[, params])**
+### incendium.vision.nav.swap_windows(from_path, to_path, [params])
 
 Args:
 

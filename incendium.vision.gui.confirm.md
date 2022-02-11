@@ -6,12 +6,12 @@ This will present the user with "Yes", "No" and "Cancel" options, and a custom m
 
 ## Syntax
 
-**confirm(message[, title, show_cancel])**
+### incendium.vision.gui.confirm(message, [title], [show_cancel])
 
 Args:
 
 * message (str): The message to display. This will be translated to the selected Locale.
-* title (str): A title for the message box. This will be translated to the selected Locale. Optional.
+* title (str): A title for the message box. This will be translated to the selected Locale. Defaults to "Confirm". Optional.
 * show_cancel (bool): Show a cancel button in the dialog. Defaults to False. Optional.
 
 Returns:

@@ -4,7 +4,7 @@ Base class used for defining [In|Out]put parameters.
 
 ## Syntax
 
-**Param([name_or_index], [type_code], [value])**
+### Param([name_or_index], [type_code], [value])
 
 Args:
 

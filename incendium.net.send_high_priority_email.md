@@ -6,7 +6,7 @@ Internally it calls [`incendium.net.send_html_email`](https://github.com/thecesr
 
 ## Syntax
 
-**send_high_priority_email(subject, body, to)**
+### incendium.net.send_high_priority_email(subject, body, to)
 
 Args:
 

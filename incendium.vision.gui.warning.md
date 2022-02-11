@@ -4,12 +4,12 @@ Display a message to the user in a warning style popup dialog.
 
 ## Syntax
 
-**warning(message[, title, detail])**
+### incendium.vision.gui.warning(message, [title], [detail])
 
 Args:
 
 * message (str): The message to display in an warning box. This will be translated to the selected Locale.
-* title (str): A title for the warning box. This will be translated to the selected Locale.
+* title (str): A title for the warning box. This will be translated to the selected Locale. Defaults to "Warning". Optional.
 * detail (str): Additional text to display. This will be translated to the selected Locale. Optional.
 
 ## Recommendations

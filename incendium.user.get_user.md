@@ -4,7 +4,7 @@ Looks up the logged-in User in a User Source.
 
 ## Syntax
 
-**get_user(user_source[, failover])**
+### incendium.user.get_user(user_source, [failover])
 
 Args:
 

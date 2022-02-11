@@ -6,12 +6,12 @@ This dialog box will show a prompt message, and allow the user to type in a stri
 
 ## Syntax
 
-**input(message[, title])**
+### incendium.vision.gui.input(message, [title])
 
 Args:
 
 * message (str): The message to display. This will be translated to the selected Locale. Will accept html formatting.
-* title (str): A title for the input box. This will be translated to the selected Locale. Optional.
+* title (str): A title for the input box. This will be translated to the selected Locale. Defaults to "Input". Optional.
 
 Returns:
 

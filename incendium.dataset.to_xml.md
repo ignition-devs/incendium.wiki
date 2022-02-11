@@ -4,7 +4,7 @@ Return a string XML representation of the Dataset.
 
 ## Syntax
 
-**to_xml(dataset[, root, element])**
+### incendium.dataset.to_xml(dataset, [root], [element])
 
 Args:
 

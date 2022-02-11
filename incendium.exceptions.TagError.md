@@ -2,6 +2,14 @@
 
 TagError inherits from Exception.  This type of exception is to be raised whenever a read or write operation upon a tag fails.
 
+## Syntax
+
+### TagError(message)
+
+Args:
+
+* message (str): The error message.
+
 ## Code Examples
 
 ```python

@@ -4,7 +4,7 @@ Get the name of the function last called.
 
 ## Syntax
 
-**get_function_name()**
+### incendium.util.get_function_name()
 
 Returns:
 

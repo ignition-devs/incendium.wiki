@@ -6,7 +6,7 @@ This will return a flag set to TRUE or FALSE.
 
 ## Syntax
 
-**incendium.db.check(stored_procedure, database, params)**
+### incendium.db.check(stored_procedure, [database], [params])
 
 Args:
 

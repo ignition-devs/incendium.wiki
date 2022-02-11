@@ -6,7 +6,7 @@ Used for UPDATE, INSERT, and DELETE statements.
 
 ## Syntax
 
-**incendium.db.execute_non_query(stored_procedure, database, params, transaction)**
+### incendium.db.execute_non_query(stored_procedure, [database], [params], [transaction])
 
 Args:
 

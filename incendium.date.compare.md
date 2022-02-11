@@ -4,7 +4,7 @@ Compare two dates.
 
 ## Syntax
 
-**compare(date_1, date_2)**
+### incendium.date.compare(date_1, date_2)
 
 Args:
 

@@ -4,7 +4,7 @@ Class used for declaring INPUT parameters.
 
 ## Syntax
 
-**InParam(name_or_index, type_code, value)**
+### InParam(name_or_index, type_code, value)
 
 Args:
 

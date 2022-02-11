@@ -4,7 +4,7 @@ Class used for declaring OUTPUT parameters.
 
 ## Syntax
 
-**OutParam(name_or_index, type_code)**
+### OutParam(name_or_index, type_code)
 
 Args:
 

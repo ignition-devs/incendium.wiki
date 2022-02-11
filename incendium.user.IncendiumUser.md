@@ -1,18 +1,18 @@
 # Description
 
-Wrapper class for Ignition's [PyUser](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.10/com/inductiveautomation/ignition/common/user/PyUser.html) object.
+Wrapper class for Ignition's [PyUser](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.14/com/inductiveautomation/ignition/common/user/PyUser.html) object.
 
 ## Constructor summary
 
-**Incendium(user)**
+### Incendium(user)
 
 Args:
 
-* user ([PyUser](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.10/com/inductiveautomation/ignition/common/user/PyUser.html)): Ignition's user object.
+* user ([PyUser](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.14/com/inductiveautomation/ignition/common/user/PyUser.html)): Ignition's user object.
 
 ## Properties
 
-* contact_info (list[[ContactInfo](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.10/com/inductiveautomation/ignition/common/user/ContactInfo.html)]): A sequence of ContactInfo objects.
+* contact_info (list[[ContactInfo](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.14/com/inductiveautomation/ignition/common/user/ContactInfo.html)]): A sequence of ContactInfo objects.
 * email (list[str]): User's email address(es).
 * first_name (str): User's first name.
 * full_name (str): User's full name.

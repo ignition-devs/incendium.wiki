@@ -14,7 +14,7 @@ Args:
 
 Returns:
 
-* Dataset: A Dataset that is the resulting data of the stored procedure call, if any.
+* [BasicDataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.14/com/inductiveautomation/ignition/common/BasicDataset.html): A Dataset that is the resulting data of the stored procedure call, if any.
 
 ## Recommendations
 
@@ -38,7 +38,7 @@ def get(int_param):
 
     try:
         params = [InParam("int_param", system.db.INTEGER, int_param)]
-        data = db.get_data("schema.stored_procedure", params)
+        data = db.get_data("schema.stored_procedure", params=params)
     except JException as e:  # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(e))
@@ -65,7 +65,7 @@ def get_all():
     except JException as e:  # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(e))
-    finally:
-        return data
+
+    return data
 
 ```

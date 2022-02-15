@@ -33,7 +33,7 @@ def can_edit(id):
 
     try:
         params = [InParam("id", system.db.INTEGER, id]
-        flag = db.check("schema.stored_procedure", params)
+        flag = db.check("schema.stored_procedure", params=params)
     except JException as e:
         # system.db functions throw java.lang.Exception
         # Display error message using incendium.util.error.
@@ -46,7 +46,7 @@ def can_edit(id):
                 e.cause,
             )
         )
-    finally:
-        return flag
+
+    return flag
 
 ```

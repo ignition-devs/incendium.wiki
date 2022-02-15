@@ -6,14 +6,14 @@ Used for UPDATE, INSERT, and DELETE statements.
 
 ## Syntax
 
-### incendium.db.execute_non_query(stored_procedure, [database], [params], [transaction])
+### incendium.db.execute_non_query(stored_procedure, [database], [transaction], [params])
 
 Args:
 
 * stored_procedure (str): The name of the stored procedure to execute.
 * database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
-* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A Dictionary containing all `INPUT` parameters. Optional.
 * transaction (str): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
+* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A Dictionary containing all `INPUT` parameters. Optional.
 
 Returns:
 
@@ -51,7 +51,9 @@ def insert():
         # TODO: Do something with the update_count value returned by
         # execute_non_query
         update_count = db.execute_non_query(
-            "schema.stored_procedure", params, transaction_id
+            "schema.stored_procedure",
+            transaction=transaction_id,
+            params=params,
         )
         # Commit transaction.
         system.db.commitTransaction(transaction_id)

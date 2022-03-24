@@ -29,5 +29,4 @@ gui.error("An error occurred!")
 # this would procude an Error message reading the following:
 # Title: Error
 # Message: ¡Ha ocurrido un error!
-
 ```

@@ -19,8 +19,5 @@ None.
 ## Code Examples
 
 ```python
-from incendium.vision from gui
-
-gui.info("Important information.")
-
+incendium.vision.gui.info("Important information.")
 ```

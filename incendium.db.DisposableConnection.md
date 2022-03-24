@@ -28,7 +28,7 @@ import traceback
 
 import incendium.db
 from incendium import constants, util
-from incendium.db import DisposableConnection
+from incendium.db import DisposableConnection, InParam
 from incendium.exceptions import ApplicationError
 from java.lang import Exception as JException
 
@@ -36,9 +36,9 @@ from java.lang import Exception as JException
 def some_function():
     try:
         with DisposableConnection("Some Connection", retries=10) as conn:
-            params = {"param1": [system.db.INTEGER, 1]}
+            params = [InParam("param1", system.db.INTEGER, 1)]
             incendium.db.execute_non_query(
-                "[schema].[procedure]", conn.db, params
+                "[schema].[procedure]", database=conn.db, params=params
             )
     except IOError as e:
         message = constants.UNEXPECTED_ERROR.format(
@@ -53,5 +53,4 @@ def some_function():
             e.cause,
         )
         raise ApplicationError(message, e, e.cause)
-
 ```

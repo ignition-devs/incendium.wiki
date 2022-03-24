@@ -22,7 +22,7 @@ This can be called from a `runScript` Expression Function to display the elapsed
 
 ## Code Examples
 
-```python
+```text
 # Expression
 runScript("incendium.util.get_timer", 1000, {Starting Date})
 ```

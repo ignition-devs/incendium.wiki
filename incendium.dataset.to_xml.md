@@ -44,7 +44,6 @@ def get_dataset():
 ds = get_dataset()
 
 print(incendium.dataset.to_xml(ds))
-
 ```
 
 Output:

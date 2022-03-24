@@ -47,7 +47,6 @@ try:
     app.some_important_function()
 except ApplicationError as e:
     gui.error(e.message, "Error")
-
 ```
 
 And the `some_important_function` would look like this:
@@ -78,5 +77,4 @@ def some_important_function():
             "\n".join(traceback.format_exc().splitlines()),
         )
         raise ApplicationError(message, e)
-
 ```

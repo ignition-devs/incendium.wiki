@@ -31,5 +31,4 @@ from incendium.vision import gui
 comments = gui.input("Comments")
 
 print(comments)
-
 ```

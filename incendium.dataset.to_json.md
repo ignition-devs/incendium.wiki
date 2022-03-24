@@ -50,7 +50,6 @@ cities = system.dataset.toDataSet(headers, data)
 
 # Print result
 print(incendium.dataset.to_json(cities, "cities"))
-
 ```
 
 Output:

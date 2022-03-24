@@ -22,7 +22,7 @@ Returns:
 
 If you happen to have a [Table](https://docs.inductiveautomation.com/display/DOC81/Vision+-+Table) or [Power Table](https://docs.inductiveautomation.com/display/DOC81/Vision+-+Power+Table) inside a [Container](https://docs.inductiveautomation.com/display/DOC81/Vision+-+Container), you may retrieve the title of the Container programmatically by doing the following:
 
-```python
+```text
 <container>.getBorder().getTitle()
 ```
 
@@ -68,7 +68,7 @@ is_valid, error_message = util.validate_form(strings, numbers, collections)
 
 if is_valid:
     # TODO: Do something.
+    return 0
 else:
     util.info(FORM_ERROR, ERROR_WINDOW_TITLE, error_message)
-
 ```

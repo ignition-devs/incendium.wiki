@@ -27,5 +27,4 @@ from incendium import user, util
 _user = user.get_user(user_source="AD-Internal_Auth", failover="DB_Auth")
 # Set locale.
 util.set_locale(_user)
-
 ```

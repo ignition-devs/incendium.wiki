@@ -29,5 +29,4 @@ def send_important_email():
 
 
 system.util.invokeAsynchronous(send_important_email)
-
 ```

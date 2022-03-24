@@ -22,5 +22,4 @@ None.
 from incendium.vision import gui
 
 gui.warning("This one is a warning.")
-
 ```

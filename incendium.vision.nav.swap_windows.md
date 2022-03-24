@@ -28,5 +28,4 @@ from incendium.vision import nav
 # To: "Path/To/Window"
 
 nav.swap_windows("sPath/To/From/Window", "../Window")
-
 ```

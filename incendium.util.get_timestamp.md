@@ -21,8 +21,10 @@ None.
 ## Code Examples
 
 ```python
+from __future__ import print_function
+
 import incendium.util
 
-print incendium.util.get_timestamp(10942)
+print(incendium.util.get_timestamp(10942))
 # This prints "03:02:22"
 ```

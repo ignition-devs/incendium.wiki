@@ -48,7 +48,6 @@ def check(stored_procedure, params=None):
     )
 
     return output_params["flag"]
-
 ```
 
 Another option would be to retrieve a newly inserted identity.
@@ -89,5 +88,4 @@ def save(transaction_id=None):
     )
 
     return output_params["new_id"]
-
 ```

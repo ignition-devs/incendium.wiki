@@ -32,7 +32,7 @@ def can_edit(id):
     flag = False
 
     try:
-        params = [InParam("id", system.db.INTEGER, id]
+        params = [InParam("id", system.db.INTEGER, id)]
         flag = db.check("schema.stored_procedure", params=params)
     except JException as e:
         # system.db functions throw java.lang.Exception
@@ -48,5 +48,4 @@ def can_edit(id):
         )
 
     return flag
-
 ```

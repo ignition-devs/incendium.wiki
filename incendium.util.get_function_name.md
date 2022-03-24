@@ -26,6 +26,7 @@ from incendium.exceptions import ApplicationError
 def failed_function():
     try:
         # TODO: Do something important
+        return 0
     except (IOError, KeyError) as e:
         # An error occured.
         message = "An unexpected error occurred in {}. \n{}".format(
@@ -33,5 +34,4 @@ def failed_function():
             "\n".join(traceback.format_exc().splitlines()),
         )
         raise ApplicationError(message, e)
-
 ```

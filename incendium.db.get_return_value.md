@@ -52,5 +52,4 @@ def check_state():
     except JException as e:  # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(e))
-
 ```

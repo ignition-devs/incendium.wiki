@@ -76,5 +76,4 @@ def insert():
     finally:
         # Close transaction.
         system.db.closeTransaction(transaction_id)
-
 ```

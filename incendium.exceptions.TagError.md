@@ -30,5 +30,4 @@ def write_tags():
     ret = incendium.tag.write(tags, values)
     if 0 in ret:
         raise TagError("Error writing to one or more tags.")
-
 ```

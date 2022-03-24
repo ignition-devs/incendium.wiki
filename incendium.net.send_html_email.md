@@ -23,5 +23,4 @@ util.send_html_email(
     "Body",  # HTML message.
     to=["john@mycompany.com", "bob@mycompany.com"],
 )
-
 ```

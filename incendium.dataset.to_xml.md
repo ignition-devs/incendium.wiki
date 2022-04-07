@@ -8,9 +8,13 @@ Return a string XML representation of the Dataset.
 
 Args:
 
-* dataset ([BasicDataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.14/com/inductiveautomation/ignition/common/BasicDataset.html)): The input dataset.
+* dataset ([BasicDataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.16/com/inductiveautomation/ignition/common/BasicDataset.html)): The input dataset.
 * root (str): The value of the root. If not provided, it defaults to "root". Optional.
 * element (str): The value of the row. If not provided, it defaults to "row". Optional.
+
+> **New in 2022.3.2**
+
+* indent (str): Current indentation. If not provided, it defaults to "\t". Optional.
 
 Returns:
 
@@ -43,7 +47,7 @@ def get_dataset():
 # Get the Dataset
 ds = get_dataset()
 
-print(incendium.dataset.to_xml(ds))
+print(incendium.dataset.to_xml(ds, indent="    "))
 ```
 
 Output:

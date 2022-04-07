@@ -14,7 +14,7 @@ Args:
 
 Returns:
 
-* [BasicQualifiedValue](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.14/com/inductiveautomation/ignition/common/model/values/BasicQualifiedValue.html): A qualified value. This object has three sub-members: value, quality, and timestamp.
+* [BasicQualifiedValue](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.16/com/inductiveautomation/ignition/common/model/values/BasicQualifiedValue.html): A qualified value. This object has three sub-members: value, quality, and timestamp.
 
 ## Code Examples
 

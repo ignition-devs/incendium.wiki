@@ -14,7 +14,7 @@ Args:
 
 Returns:
 
-* [BasicDataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.16/com/inductiveautomation/ignition/common/BasicDataset.html): A Dataset that is the resulting data of the stored procedure call, if any.
+* [Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.19/com/inductiveautomation/ignition/common/Dataset.html): A Dataset that is the resulting data of the stored procedure call, if any.
 
 ## Recommendations
 

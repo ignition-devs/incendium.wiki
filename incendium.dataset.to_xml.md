@@ -8,7 +8,7 @@ Return a string XML representation of the Dataset.
 
 Args:
 
-* dataset ([BasicDataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.16/com/inductiveautomation/ignition/common/BasicDataset.html)): The input dataset.
+* dataset ([Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.19/com/inductiveautomation/ignition/common/Dataset.html)): The input dataset.
 * root (str): The value of the root. If not provided, it defaults to "root". Optional.
 * element (str): The value of the row. If not provided, it defaults to "row". Optional.
 

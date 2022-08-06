@@ -4,7 +4,7 @@ Convert a Dataset into a Python list of dictionaries.
 
 ## Syntax
 
-### incendium.dataset.to_json(dataset, [root])
+### incendium.dataset.to_json(dataset)
 
 Args:
 
@@ -12,7 +12,7 @@ Args:
 
 Returns:
 
-* list[dict]: The Dataset as a Python object..
+* list[dict]: The Dataset as a Python object.
 
 ## Note
 

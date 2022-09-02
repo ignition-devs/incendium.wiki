@@ -1,0 +1,72 @@
+# Description
+
+Get data and OUTPUT parameters by executing a stored procedure.
+
+## Syntax
+
+### incendium.db.get_data(stored_procedure, out_params, [database], [in_params])
+
+Args:
+
+* stored_procedure (str): The name of the stored procedure to call.
+* out_params (list[[OutParam](https://github.com/thecesrom/incendium/wiki/incendium.db.OutParam)]): A Dictionary containing all OUTPUT parameters.
+* database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
+* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A Dictionary containing all INPUT parameters. Optional.
+
+Returns:
+
+* tuple: A tuple containing a [Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.20/com/inductiveautomation/ignition/common/Dataset.html) that is the resulting data of the stored procedure call, if any, and the OUTPUT parameters.
+
+## Recommendations
+
+None.
+
+## Code Examples
+
+Passing parameters.
+
+```python
+from __future__ import print_function
+
+from incendium import db
+from incendium.db import InParam
+from java.lang import Exception as JException
+
+
+def get(int_param):
+    """Get a row from the database."""
+    data = None
+
+    try:
+        in_params = [InParam("int_param", system.db.INTEGER, int_param)]
+        out_params = [OutParam("out_int_param", system.db.INTEGER)]
+        data, output = db.get_data("schema.stored_procedure", out_params, in_params=in_params)
+    except JException as exc:  # system.db functions throw java.lang.Exception
+        # TODO: Handle exception.
+        print(repr(exc))
+    finally:
+        return data, output
+```
+
+Passing no `INPUT` parameters.
+
+```python
+from __future__ import print_function
+
+from incendium import db
+from java.lang import Exception as JException
+
+
+def get_all():
+    """Get multiple rows of data from the database."""
+    data = None
+
+    try:
+        out_params = [OutParam("out_int_param", system.db.INTEGER)]
+        data = db.get_data("schema.stored_procedure", out_params)
+    except JException as exc:  # system.db functions throw java.lang.Exception
+        # TODO: Handle exception.
+        print(repr(exc))
+
+    return data
+```

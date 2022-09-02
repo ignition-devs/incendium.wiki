@@ -4,11 +4,11 @@ A disposable connection enables a database connection in Ignition and disables i
 
 ## Syntax
 
-### DisposableConnection(db, [retries])
+### DisposableConnection(database, [retries])
 
 Args:
 
-* db (str): The name of the database connection in Ignition.
+* database (str): The name of the database connection in Ignition.
 * retries (int): The number of additional times to retry enabling the connection. Optional.
 
 Returns:
@@ -38,19 +38,19 @@ def some_function():
         with DisposableConnection("Some Connection", retries=10) as conn:
             params = [InParam("param1", system.db.INTEGER, 1)]
             incendium.db.execute_non_query(
-                "[schema].[procedure]", database=conn.db, params=params
+                "[schema].[procedure]", database=conn.database, params=params
             )
-    except IOError as e:
+    except IOError as exc:
         message = constants.UNEXPECTED_ERROR.format(
             util.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
         )
-        raise ApplicationError(message, e)
-    except JException as e:
+        raise ApplicationError(message, exc)
+    except JException as exc:
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
             util.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
-            e.cause,
+            exc.cause,
         )
-        raise ApplicationError(message, e, e.cause)
+        raise ApplicationError(message, exc, exc.cause)
 ```

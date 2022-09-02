@@ -16,3 +16,5 @@ This module's main purpose is for executing stored procedures; for running queri
 * [incendium.db.get_data](https://github.com/thecesrom/incendium/wiki/incendium.db.get_data)
 * [incendium.db.get_output_params](https://github.com/thecesrom/incendium/wiki/incendium.db.get_output_params)
 * [incendium.db.get_return_value](https://github.com/thecesrom/incendium/wiki/incendium.db.get_return_value)
+* [incendium.db.o_execute_non_query](https://github.com/thecesrom/incendium/wiki/incendium.db.o_execute_non_query)
+* [incendium.db.o_get_data](https://github.com/thecesrom/incendium/wiki/incendium.db.o_get_data)

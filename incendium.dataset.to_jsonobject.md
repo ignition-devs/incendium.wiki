@@ -8,7 +8,7 @@ Convert a Dataset into a Python list of dictionaries.
 
 Args:
 
-* dataset ([Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.19/com/inductiveautomation/ignition/common/Dataset.html)): The input dataset.
+* dataset ([Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.20/com/inductiveautomation/ignition/common/Dataset.html)): The input dataset.
 
 Returns:
 

@@ -13,7 +13,7 @@ Args:
 
 Returns:
 
-* list[[PyUser](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.19/com/inductiveautomation/ignition/common/user/PyUser.html)]: A list of PyUser objects..
+* list[[PyUser](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.20/com/inductiveautomation/ignition/common/user/PyUser.html)]: A list of PyUser objects..
 
 ## Recommendations
 

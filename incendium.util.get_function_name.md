@@ -27,11 +27,11 @@ def failed_function():
     try:
         # TODO: Do something important
         return 0
-    except (IOError, KeyError) as e:
+    except (IOError, KeyError) as exc:
         # An error occured.
         message = "An unexpected error occurred in {}. \n{}".format(
             _util.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
         )
-        raise ApplicationError(message, e)
+        raise ApplicationError(message, exc)
 ```

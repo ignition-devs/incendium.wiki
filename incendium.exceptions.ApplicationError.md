@@ -45,8 +45,8 @@ from incendium.exceptions import ApplicationError
 try:
     # Call some function.
     app.some_important_function()
-except ApplicationError as e:
-    gui.error(e.message, "Error")
+except ApplicationError as exc:
+    gui.error(exc.message, "Error")
 ```
 
 And the `some_important_function` would look like this:
@@ -64,17 +64,17 @@ def some_important_function():
     try:
         # TODO: Do something very important.
         pass
-    except JException as e:
+    except JException as exc:
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
             util.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
-            e.cause,
+            exc.cause,
         )
-        raise ApplicationError(message, e, e.cause)
-    except (IndexError, KeyError) as e:
+        raise ApplicationError(message, exc, exc.cause)
+    except (IndexError, KeyError) as exc:
         message = constants.UNEXPECTED_ERROR.format(
             util.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
         )
-        raise ApplicationError(message, e)
+        raise ApplicationError(message, exc)
 ```

@@ -12,7 +12,7 @@ Args:
 * return_type_code (int): The Type Code of the Return Value.
 * database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
 * transaction (str): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
-* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A Dictionary containing all `INPUT` parameters. Optional.
+* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
 
 Returns:
 
@@ -49,7 +49,7 @@ def check_state():
         return db.get_return_value(
             "dbo.checkstate", return_type_code=system.db.INTEGER, params=params
         )
-    except JException as e:  # system.db functions throw java.lang.Exception
+    except JException as exc:  # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
-        print(repr(e))
+        print(repr(exc))
 ```

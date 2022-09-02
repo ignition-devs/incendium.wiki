@@ -1,6 +1,6 @@
 # Description
 
-Base class used for defining [In|Out]put parameters.
+Base class used for defining [IN|OUT]PUT parameters.
 
 ## Syntax
 

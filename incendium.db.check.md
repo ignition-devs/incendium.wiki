@@ -12,7 +12,7 @@ Args:
 
 * stored_procedure (str): The name of the stored procedure to execute.
 * database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
-* params (dict): A Dictionary containing all parameters. Optional.
+* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
 
 Returns:
 
@@ -34,7 +34,7 @@ def can_edit(id):
     try:
         params = [InParam("id", system.db.INTEGER, id)]
         flag = db.check("schema.stored_procedure", params=params)
-    except JException as e:
+    except JException as exc:
         # system.db functions throw java.lang.Exception
         # Display error message using incendium.util.error.
         util.error(
@@ -43,7 +43,7 @@ def can_edit(id):
                 "\n".join(
                     traceback.format_exc().splitlines()
                 ),  # Preserved traceback.
-                e.cause,
+                exc.cause,
             )
         )
 

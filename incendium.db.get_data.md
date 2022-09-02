@@ -10,11 +10,11 @@ Args:
 
 * stored_procedure (str): The name of the stored procedure to call.
 * database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
-* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A Dictionary containing all INPUT parameters. Optional.
+* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
 
 Returns:
 
-* [Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.19/com/inductiveautomation/ignition/common/Dataset.html): A Dataset that is the resulting data of the stored procedure call, if any.
+* [Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.20/com/inductiveautomation/ignition/common/Dataset.html): A Dataset that is the resulting data of the stored procedure call, if any.
 
 ## Recommendations
 
@@ -39,9 +39,9 @@ def get(int_param):
     try:
         params = [InParam("int_param", system.db.INTEGER, int_param)]
         data = db.get_data("schema.stored_procedure", params=params)
-    except JException as e:  # system.db functions throw java.lang.Exception
+    except JException as exc:  # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
-        print(repr(e))
+        print(repr(exc))
     finally:
         return data
 ```
@@ -61,9 +61,9 @@ def get_all():
 
     try:
         data = db.get_data("schema.stored_procedure")
-    except JException as e:  # system.db functions throw java.lang.Exception
+    except JException as exc:  # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
-        print(repr(e))
+        print(repr(exc))
 
     return data
 ```

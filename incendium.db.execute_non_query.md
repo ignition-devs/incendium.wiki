@@ -55,6 +55,7 @@ def insert():
             transaction=transaction_id,
             params=params,
         )
+        return update_count
     except JException as exc:
         # system.db functions throw java.lang.Exception
         # Rollback transaction.

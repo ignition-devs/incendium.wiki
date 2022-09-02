@@ -16,7 +16,7 @@ Args:
 
 Returns:
 
-* dict: Result's output_params.
+* dict: Result's output_params as a Python dictionary.
 
 ## Recommendations
 

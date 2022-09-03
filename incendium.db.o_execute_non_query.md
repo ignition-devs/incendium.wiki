@@ -6,7 +6,7 @@ Used for UPDATE, INSERT, and DELETE statements.
 
 ## Syntax
 
-### incendium.db.execute_non_query(stored_procedure, out_params, [database], [transaction], [in_params])
+### incendium.db.o_execute_non_query(stored_procedure, out_params, [database], [transaction], [in_params])
 
 Args:
 
@@ -18,7 +18,7 @@ Args:
 
 Returns:
 
-* int: The number of rows modified by the stored procedure, or -1 if not applicable.
+* tuple: A tuple containing the number of rows modified by the stored procedure, or -1 if not applicable, and the OUTPUT parameters.
 
 ## Recommendations
 
@@ -49,9 +49,9 @@ def insert():
             InParam("datetime_param", system.db.TIMESTAMP, system.date.now()),
         ]
         # Call stored procedure.
-        # TODO: Do something with the update_count value returned by
-        # execute_non_query
-        update_count = db.execute_non_query(
+        # TODO: Do something with the update_count and output_params
+        # returned by o_execute_non_query
+        return db.o_execute_non_query(
             "schema.stored_procedure",
             transaction=transaction_id,
             params=params,

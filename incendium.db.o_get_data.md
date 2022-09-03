@@ -15,7 +15,7 @@ Args:
 
 Returns:
 
-* tuple: A tuple containing a [Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.20/com/inductiveautomation/ignition/common/Dataset.html) that is the resulting data of the stored procedure call, if any, and the OUTPUT parameters.
+* tuple: A tuple containing a [Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.20/com/inductiveautomation/ignition/common/Dataset.html) that is the resulting data of the stored procedure call, if any, and a Python dictionary of OUTPUT parameters.
 
 ## Recommendations
 
@@ -40,12 +40,12 @@ def get(int_param):
     try:
         in_params = [InParam("int_param", system.db.INTEGER, int_param)]
         out_params = [OutParam("out_int_param", system.db.INTEGER)]
-        data, output = db.get_data("schema.stored_procedure", out_params, in_params=in_params)
+        # TODO: Do something with the result_set and output_params
+        # returned by o_get_data
+        return db.o_get_data("schema.stored_procedure", out_params, in_params=in_params)
     except JException as exc:  # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(exc))
-    finally:
-        return data, output
 ```
 
 Passing no `INPUT` parameters.
@@ -63,6 +63,8 @@ def get_all():
 
     try:
         out_params = [OutParam("out_int_param", system.db.INTEGER)]
+        # TODO: Do something with the result_set and output_params
+        # returned by o_execute_non_query
         data = db.get_data("schema.stored_procedure", out_params)
     except JException as exc:  # system.db functions throw java.lang.Exception
         # TODO: Handle exception.

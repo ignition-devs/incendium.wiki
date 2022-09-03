@@ -18,7 +18,7 @@ Args:
 
 Returns:
 
-* tuple: A tuple containing the number of rows modified by the stored procedure, or -1 if not applicable, and the OUTPUT parameters.
+* tuple: A tuple containing the number of rows modified by the stored procedure, or -1 if not applicable, and a Python dictionary of OUTPUT parameters.
 
 ## Recommendations
 

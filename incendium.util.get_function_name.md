@@ -19,19 +19,20 @@ None.
 ```python
 import traceback
 
+from incendium import constants as _constants
 from incendium import util as _util
 from incendium.exceptions import ApplicationError
 
 
 def failed_function():
     try:
-        # TODO: Do something important
-        return 0
-    except (IOError, KeyError) as exc:
-        # An error occured.
-        message = "An unexpected error occurred in {}. \n{}".format(
+        raise ValueError("Value Error.")
+    except ValueError as exc:
+        # An error occurred.
+        message = _constants.UNEXPECTED_ERROR.format(
             _util.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
         )
         raise ApplicationError(message, exc)
+
 ```

@@ -24,6 +24,7 @@ None.
 ```python
 from incendium import user as _user
 
+
 def get_supervisors_emails():
     """Get a list of email addresses for all Supervisors.
 
@@ -32,4 +33,5 @@ def get_supervisors_emails():
             addresses for Supervisors.
     """
     return _user.get_emails(filter_role="Supervisor")
+
 ```

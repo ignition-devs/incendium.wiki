@@ -25,9 +25,11 @@ None.
 from __future__ import print_function
 
 import incendium.date
+import system.date
 
 date_1 = system.date.now()
 date_2 = system.date.addDays(date_1, 7)
 
 print(incendium.date.compare(date_1, date_2))  # Output: -1
+
 ```

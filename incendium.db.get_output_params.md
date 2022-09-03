@@ -29,7 +29,7 @@ The [`incendium.db.check`](https://github.com/thecesrom/incendium/wiki/incendium
 ```python
 import system.db
 from incendium import db
-from incendium.db import OutParam
+from incendium.db import InParam, OutParam
 
 
 def check(stored_procedure, params=None):
@@ -37,7 +37,8 @@ def check(stored_procedure, params=None):
 
     Args:
         stored_procedure (str): The name of the stored procedure
-        params (dict): A Dictionary containing all parameters. Optional.
+        params (list[InParam]): A list containing all INPUT parameters
+            as InParam objects. Optional.
 
     Returns:
         bool: The flag.
@@ -48,11 +49,14 @@ def check(stored_procedure, params=None):
     )
 
     return output_params["flag"]
+
 ```
 
 Another option would be to retrieve a newly inserted identity where we don't care about the number of rows that were updated. For the latter, please check [`o_execute_non_query`](https://github.com/thecesrom/incendium/wiki/incendium.db.o_execute_non_query).
 
 ```python
+import system.date
+import system.db
 from incendium import db
 from incendium.db import InParam, OutParam
 
@@ -88,4 +92,5 @@ def save(transaction_id=None):
     )
 
     return output_params["new_id"]
+
 ```

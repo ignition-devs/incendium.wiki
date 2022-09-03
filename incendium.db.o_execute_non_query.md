@@ -29,9 +29,11 @@ We recommend using transactions for all DELETE, INSERT, and UPDATE statements, s
 ```python
 import traceback
 
+import system.date
+import system.db
 from incendium import constants, db, exceptions, util
-from incendium.db import InParam
-from java.lang import Exception as JException
+from incendium.db import InParam, OutParam
+from java.lang import Exception as JavaException
 
 
 def insert():
@@ -40,22 +42,24 @@ def insert():
 
     try:
         # Build params.
-        params = [
+        in_params = [
             InParam("int_param", system.db.INTEGER, 1),
             InParam("decimal_param", system.db.DECIMAL, 1.2345),
             InParam("varchar_param", system.db.VARCHAR, "VARCHAR value"),
             InParam("nvarchar_param", system.db.NVARCHAR, "NVARCHAR value"),
             InParam("datetime_param", system.db.TIMESTAMP, system.date.now()),
         ]
+        out_params = [OutParam("out_int_param", system.db.INTEGER)]
         # Call stored procedure.
         # TODO: Do something with the update_count and output_params
         # returned by o_execute_non_query
-        return db.o_execute_non_query(
+        update_count, output_params = db.o_execute_non_query(
             "schema.stored_procedure",
+            out_params=out_params,
             transaction=transaction_id,
-            params=params,
+            in_params=in_params,
         )
-    except JException as exc:
+    except JavaException as exc:
         # system.db functions throw java.lang.Exception
         # Rollback transaction.
         system.db.rollbackTransaction(transaction_id)
@@ -77,4 +81,7 @@ def insert():
     finally:
         # Close transaction.
         system.db.closeTransaction(transaction_id)
+
+    return update_count, output_params
+
 ```

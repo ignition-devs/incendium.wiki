@@ -16,11 +16,12 @@ Args:
 ## Code Examples
 
 ```python
-from incendium import util
+from incendium import net
 
-util.send_html_email(
+net.send_html_email(
     "This is the subject",
     "Body",  # HTML message.
     to=["john@mycompany.com", "bob@mycompany.com"],
 )
+
 ```

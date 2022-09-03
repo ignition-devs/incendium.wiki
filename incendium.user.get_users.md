@@ -24,10 +24,14 @@ None.
 Client Startup Script
 
 ```python
-from incendium import user as _user
-from incendium import util as _util
+from __future__ import print_function
 
-# Set Locale
-current_user = _user.get_users("User Source", "Failover Source")
-_util.set_locale(current_user)
+from incendium import user as _user
+
+# Print all users
+users = _user.get_users("User Source", "Failover Source")
+
+for user in users:
+    print(user.Username)
+
 ```

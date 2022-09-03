@@ -24,6 +24,7 @@ None.
 ```python
 from incendium import user as _user
 
+
 def get_user_emails():
     """Get a list of email addresses for the current user.
 
@@ -32,4 +33,5 @@ def get_user_emails():
             addresses for the current user.
     """
     return _user.get_user_email_address()
+
 ```

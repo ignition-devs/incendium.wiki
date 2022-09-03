@@ -27,9 +27,10 @@ For Microsoft SQL Server, the return type is `INT`. See: [Return Types](https://
 ```python
 from __future__ import print_function
 
+import system.db
 from incendium import db
 from incendium.db import InParam
-from java.lang import Exception as JException
+from java.lang import Exception as JavaException
 
 
 # Stored procedure:
@@ -37,7 +38,11 @@ from java.lang import Exception as JException
 # GO
 # CREATE PROCEDURE dbo.checkstate @param varchar(11)
 # AS
-# IF (SELECT StateProvince FROM Person.vAdditionalContactInfo WHERE ContactID = @param) = 'WA'
+# IF (
+#       SELECT StateProvince
+#       FROM Person.vAdditionalContactInfo
+#       WHERE ContactID = @param
+# ) = 'WA'
 #     RETURN 1
 # ELSE
 #    RETURN 2;
@@ -49,7 +54,9 @@ def check_state():
         return db.get_return_value(
             "dbo.checkstate", return_type_code=system.db.INTEGER, params=params
         )
-    except JException as exc:  # system.db functions throw java.lang.Exception
+    except JavaException as exc:
+        # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(exc))
+
 ```

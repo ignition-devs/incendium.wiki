@@ -23,21 +23,23 @@ Returns:
 ```python
 import traceback
 
+import system.db
 from incendium import constants, db, util
 from incendium.db import InParam
+from incendium.vision import gui
 from java.lang import Exception as JException
 
 
-def can_edit(id):
+def can_edit(id_):
     flag = False
 
     try:
-        params = [InParam("id", system.db.INTEGER, id)]
+        params = [InParam("id", system.db.INTEGER, id_)]
         flag = db.check("schema.stored_procedure", params=params)
     except JException as exc:
         # system.db functions throw java.lang.Exception
         # Display error message using incendium.util.error.
-        util.error(
+        gui.error(
             constants.UNEXPECTED_ERROR_CAUSED_BY.format(
                 util.get_function_name(),  # Function's name.
                 "\n".join(
@@ -48,4 +50,5 @@ def can_edit(id):
         )
 
     return flag
+
 ```

@@ -19,5 +19,8 @@ None.
 ## Code Examples
 
 ```python
+import incendium.vision.gui
+
 incendium.vision.gui.info("Important information.")
+
 ```

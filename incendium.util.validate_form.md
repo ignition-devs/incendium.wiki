@@ -29,7 +29,11 @@ If you happen to have a [Table](https://docs.inductiveautomation.com/display/DOC
 ## Code Examples
 
 ```python
+from __future__ import print_function
+
+import system.dataset
 from incendium import util
+from incendium.vision import gui
 
 # Constants.
 ERROR_WINDOW_TITLE = "Error"
@@ -68,7 +72,8 @@ is_valid, error_message = util.validate_form(strings, numbers, collections)
 
 if is_valid:
     # TODO: Do something.
-    return 0
+    print(1)
 else:
-    util.info(FORM_ERROR, ERROR_WINDOW_TITLE, error_message)
+    gui.info(FORM_ERROR, ERROR_WINDOW_TITLE, error_message)
+
 ```

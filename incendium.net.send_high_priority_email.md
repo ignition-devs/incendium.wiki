@@ -17,11 +17,12 @@ Args:
 ## Code Examples
 
 ```python
-from incendium import util
+import system.util
+from incendium import net
 
 
 def send_important_email():
-    util.send_high_priority_email(
+    net.send_high_priority_email(
         "This is the subject",
         "Body",  # HTML message.
         to=["john@mycompany.com", "bob@mycompany.com"],
@@ -29,4 +30,5 @@ def send_important_email():
 
 
 system.util.invokeAsynchronous(send_important_email)
+
 ```

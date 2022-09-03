@@ -27,9 +27,10 @@ Passing parameters.
 ```python
 from __future__ import print_function
 
+import system.db
 from incendium import db
 from incendium.db import InParam
-from java.lang import Exception as JException
+from java.lang import Exception as JavaException
 
 
 def get(int_param):
@@ -39,11 +40,13 @@ def get(int_param):
     try:
         params = [InParam("int_param", system.db.INTEGER, int_param)]
         data = db.get_data("schema.stored_procedure", params=params)
-    except JException as exc:  # system.db functions throw java.lang.Exception
+    except JavaException as exc:
+        # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(exc))
     finally:
         return data
+
 ```
 
 Passing no parameters.
@@ -52,7 +55,7 @@ Passing no parameters.
 from __future__ import print_function
 
 from incendium import db
-from java.lang import Exception as JException
+from java.lang import Exception as JavaException
 
 
 def get_all():
@@ -61,9 +64,11 @@ def get_all():
 
     try:
         data = db.get_data("schema.stored_procedure")
-    except JException as exc:  # system.db functions throw java.lang.Exception
+    except JavaException as exc:
+        # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(exc))
 
     return data
+
 ```

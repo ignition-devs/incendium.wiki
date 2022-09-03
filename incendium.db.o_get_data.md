@@ -28,24 +28,27 @@ Passing parameters.
 ```python
 from __future__ import print_function
 
+import system.db
 from incendium import db
-from incendium.db import InParam
-from java.lang import Exception as JException
+from incendium.db import InParam, OutParam
+from java.lang import Exception as JavaException
 
 
 def get(int_param):
     """Get a row from the database."""
-    data = None
-
     try:
         in_params = [InParam("int_param", system.db.INTEGER, int_param)]
         out_params = [OutParam("out_int_param", system.db.INTEGER)]
         # TODO: Do something with the result_set and output_params
         # returned by o_get_data
-        return db.o_get_data("schema.stored_procedure", out_params, in_params=in_params)
-    except JException as exc:  # system.db functions throw java.lang.Exception
+        return db.o_get_data(
+            "schema.stored_procedure", out_params, in_params=in_params
+        )
+    except JavaException as exc:
+        # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(exc))
+
 ```
 
 Passing no `INPUT` parameters.
@@ -53,7 +56,9 @@ Passing no `INPUT` parameters.
 ```python
 from __future__ import print_function
 
+import system.db
 from incendium import db
+from incendium.db import OutParam
 from java.lang import Exception as JException
 
 
@@ -65,10 +70,11 @@ def get_all():
         out_params = [OutParam("out_int_param", system.db.INTEGER)]
         # TODO: Do something with the result_set and output_params
         # returned by o_execute_non_query
-        data = db.get_data("schema.stored_procedure", out_params)
+        data = db.o_get_data("schema.stored_procedure", out_params)
     except JException as exc:  # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(exc))
 
     return data
+
 ```

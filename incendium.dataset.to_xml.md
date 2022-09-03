@@ -30,6 +30,7 @@ None.
 from __future__ import print_function
 
 import incendium.dataset
+import system.dataset
 
 
 def get_dataset():
@@ -48,6 +49,7 @@ def get_dataset():
 ds = get_dataset()
 
 print(incendium.dataset.to_xml(ds, indent="    "))
+
 ```
 
 Output:

@@ -27,16 +27,17 @@ Passing parameters.
 import traceback
 
 import incendium.db
+import system.db
 from incendium import constants, util
 from incendium.db import DisposableConnection, InParam
 from incendium.exceptions import ApplicationError
-from java.lang import Exception as JException
+from java.lang import Exception as JavaException
 
 
 def some_function():
     try:
         with DisposableConnection("Some Connection", retries=10) as conn:
-            params = [InParam("param1", system.db.INTEGER, 1)]
+            params = [InParam("int_param", system.db.INTEGER, 1)]
             incendium.db.execute_non_query(
                 "[schema].[procedure]", database=conn.database, params=params
             )
@@ -46,11 +47,12 @@ def some_function():
             "\n".join(traceback.format_exc().splitlines()),
         )
         raise ApplicationError(message, exc)
-    except JException as exc:
+    except JavaException as exc:
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
             util.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
             exc.cause,
         )
         raise ApplicationError(message, exc, exc.cause)
+
 ```

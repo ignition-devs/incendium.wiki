@@ -25,8 +25,10 @@ In order to properly output non-ASCII characters, prepend your strings with a `u
 from __future__ import print_function, unicode_literals
 
 import incendium.dataset
+import system.dataset
 
-# First create a list that contains the headers, in this case there are five headers.
+# First create a list that contains the headers, in this case there are
+# five headers.
 headers = ["City", "Population", "Timezone", "GMTOffset", "Dataset"]
 
 # Then create an empty list, this will house our data.
@@ -36,7 +38,7 @@ data = [
         21542000,
         "CST",
         +8,
-        system.dataset.toDataSet(["id", "value"], [[1, "one"], [2, "two"]]),
+        system.dataset.toDataSet(["id_", "value"], [[1, "one"], [2, "two"]]),
     ],
     ["Černá Hora", 2100, "CET", +1, None],
     ["Jundiaí", 423006, "BRT", -3, None],
@@ -44,12 +46,13 @@ data = [
     ["Mazatlán", 502547, "MST", -7, None],
 ]
 
-
-# Finally, both the headers and data lists are used in the function to create a Dataset object.
+# Finally, both the headers and data lists are used in the function to
+# create a Dataset object.
 cities = system.dataset.toDataSet(headers, data)
 
 # Print result
 print(incendium.dataset.to_json(cities, "cities"))
+
 ```
 
 Output:

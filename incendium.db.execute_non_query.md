@@ -29,9 +29,11 @@ modifying more than one database table at a time.
 ```python
 import traceback
 
+import system.date
+import system.db
 from incendium import constants, db, exceptions, util
 from incendium.db import InParam
-from java.lang import Exception as JException
+from java.lang import Exception as JavaException
 
 
 def insert():
@@ -50,13 +52,12 @@ def insert():
         # Call stored procedure.
         # TODO: Do something with the update_count value returned by
         # execute_non_query
-        return db.execute_non_query(
+        update_count = db.execute_non_query(
             "schema.stored_procedure",
             transaction=transaction_id,
             params=params,
         )
-        return update_count
-    except JException as exc:
+    except JavaException as exc:
         # system.db functions throw java.lang.Exception
         # Rollback transaction.
         system.db.rollbackTransaction(transaction_id)
@@ -78,4 +79,7 @@ def insert():
     finally:
         # Close transaction.
         system.db.closeTransaction(transaction_id)
+
+    return update_count
+
 ```

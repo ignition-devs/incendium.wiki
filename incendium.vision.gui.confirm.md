@@ -21,11 +21,14 @@ Returns:
 ## Code Examples
 
 ```python
+from __future__ import print_function
+
 from incendium.vision import gui
 
 message = "Would you like to continue without saving your changes?"
 
 if gui.confirm(message, show_cancel=True):
     # TODO: Handle the response.
-    return 0
+    print(1)
+
 ```

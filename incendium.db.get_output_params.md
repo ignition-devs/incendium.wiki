@@ -16,7 +16,7 @@ Args:
 
 Returns:
 
-* dict: Result's output_params.
+* dict: A Python dictionary of OUTPUT parameters.
 
 ## Recommendations
 
@@ -50,7 +50,7 @@ def check(stored_procedure, params=None):
     return output_params["flag"]
 ```
 
-Another option would be to retrieve a newly inserted identity.
+Another option would be to retrieve a newly inserted identity where we don't care about the number of rows that were updated. For the latter, please check [`o_execute_non_query`](https://github.com/thecesrom/incendium/wiki/incendium.db.o_execute_non_query).
 
 ```python
 from incendium import db

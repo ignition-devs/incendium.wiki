@@ -50,11 +50,12 @@ def insert():
         # Call stored procedure.
         # TODO: Do something with the update_count value returned by
         # execute_non_query
-        update_count = db.execute_non_query(
+        return db.execute_non_query(
             "schema.stored_procedure",
             transaction=transaction_id,
             params=params,
         )
+        return update_count
     except JException as exc:
         # system.db functions throw java.lang.Exception
         # Rollback transaction.

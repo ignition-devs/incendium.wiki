@@ -1,6 +1,6 @@
 # Description
 
-Get the User's first name.
+Get the User's full name.
 
 ## Syntax
 
@@ -13,7 +13,7 @@ Args:
 
 Returns:
 
-* str: User's first name.
+* str: User's full name.
 
 ## Recommendations
 

@@ -4,7 +4,7 @@ Get data and OUTPUT parameters by executing a stored procedure.
 
 ## Syntax
 
-### incendium.db.get_data(stored_procedure, out_params, [database], [in_params])
+### incendium.db.o_get_data(stored_procedure, out_params, [database], [in_params])
 
 Args:
 

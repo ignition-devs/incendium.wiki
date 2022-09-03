@@ -22,8 +22,7 @@ Returns:
 
 ## Recommendations
 
-We recommend using transactions for all DELETE, INSERT, and UPDATE statements, since in some situations you may be
-modifying more than one database table at a time.
+We recommend using transactions for all DELETE, INSERT, and UPDATE statements, since in some situations you may be modifying more than one database table at a time.
 
 ## Code Examples
 

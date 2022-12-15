@@ -25,5 +25,4 @@ from incendium.vision import gui as _gui
 # This example would read a value and display it in a message box.
 qv = _tag.read("[default]EastSection/ValveG/HOA_bit")
 _gui.info("The value is {}".format(qv.value))
-
 ```

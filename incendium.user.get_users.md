@@ -33,5 +33,4 @@ users = _user.get_users("User Source", "Failover Source")
 
 for user in users:
     print(user.Username)
-
 ```

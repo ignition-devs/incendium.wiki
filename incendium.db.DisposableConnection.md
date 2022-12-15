@@ -54,5 +54,4 @@ def some_function():
             exc.cause,
         )
         raise ApplicationError(message, exc, exc.cause)
-
 ```

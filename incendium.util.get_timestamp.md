@@ -27,5 +27,4 @@ import incendium.util
 
 print(incendium.util.get_timestamp(10942))
 # This prints "03:02:22"
-
 ```

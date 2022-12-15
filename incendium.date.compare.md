@@ -31,5 +31,4 @@ date_1 = system.date.now()
 date_2 = system.date.addDays(date_1, 7)
 
 print(incendium.date.compare(date_1, date_2))  # Output: -1
-
 ```

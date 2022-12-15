@@ -83,5 +83,4 @@ def insert():
         system.db.closeTransaction(transaction_id)
 
     return update_count, output_params
-
 ```

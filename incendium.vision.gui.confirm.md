@@ -30,5 +30,4 @@ message = "Would you like to continue without saving your changes?"
 if gui.confirm(message, show_cancel=True):
     # TODO: Handle the response.
     print(1)
-
 ```

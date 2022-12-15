@@ -46,7 +46,6 @@ def get(int_param):
         print(repr(exc))
     finally:
         return data
-
 ```
 
 Passing no parameters.
@@ -70,5 +69,4 @@ def get_all():
         print(repr(exc))
 
     return data
-
 ```

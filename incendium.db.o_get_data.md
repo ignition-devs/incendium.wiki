@@ -48,7 +48,6 @@ def get(int_param):
         # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(exc))
-
 ```
 
 Passing no `INPUT` parameters.
@@ -76,5 +75,4 @@ def get_all():
         print(repr(exc))
 
     return data
-
 ```

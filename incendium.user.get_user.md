@@ -30,5 +30,4 @@ from incendium import util as _util
 # Set Locale
 current_user = _user.get_user("User Source", "Failover Source")
 _util.set_locale(current_user)
-
 ```

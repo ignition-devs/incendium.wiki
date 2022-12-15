@@ -33,5 +33,4 @@ def get_user_emails():
             addresses for the current user.
     """
     return _user.get_user_email_address()
-
 ```

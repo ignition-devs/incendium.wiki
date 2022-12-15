@@ -34,5 +34,4 @@ def failed_function():
             "\n".join(traceback.format_exc().splitlines()),
         )
         raise ApplicationError(message, exc)
-
 ```

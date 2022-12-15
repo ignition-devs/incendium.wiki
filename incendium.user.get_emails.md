@@ -33,5 +33,4 @@ def get_supervisors_emails():
             addresses for Supervisors.
     """
     return _user.get_emails(filter_role="Supervisor")
-
 ```

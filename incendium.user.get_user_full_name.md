@@ -28,5 +28,4 @@ from incendium import user as _user
 
 # Get current user's full name
 print(_user.get_user_full_name("User Source", "Failover Source"))
-
 ```

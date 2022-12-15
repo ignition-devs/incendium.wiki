@@ -75,5 +75,4 @@ if is_valid:
     print(1)
 else:
     gui.info(FORM_ERROR, ERROR_WINDOW_TITLE, error_message)
-
 ```

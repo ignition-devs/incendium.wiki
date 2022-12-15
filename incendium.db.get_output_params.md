@@ -49,7 +49,6 @@ def check(stored_procedure, params=None):
     )
 
     return output_params["flag"]
-
 ```
 
 Another option would be to retrieve a newly inserted identity where we don't care about the number of rows that were updated. For the latter, please check [`o_execute_non_query`](https://github.com/thecesrom/incendium/wiki/incendium.db.o_execute_non_query).
@@ -92,5 +91,4 @@ def save(transaction_id=None):
     )
 
     return output_params["new_id"]
-
 ```

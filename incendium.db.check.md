@@ -50,5 +50,4 @@ def can_edit(id_):
         )
 
     return flag
-
 ```

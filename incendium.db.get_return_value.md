@@ -58,5 +58,4 @@ def check_state():
         # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(exc))
-
 ```

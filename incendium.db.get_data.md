@@ -44,7 +44,7 @@ def get(int_param):
         # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(exc))
-    finally:
+    else:
         return data
 ```
 

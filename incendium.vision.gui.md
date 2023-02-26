@@ -21,6 +21,8 @@ incendium GUI module.
 
 ## Functions
 
+* [incendium.vision.gui.authentication](https://github.com/thecesrom/incendium/wiki/incendium.vision.gui.authentication)
+* [incendium.vision.gui.authorization](https://github.com/thecesrom/incendium/wiki/incendium.vision.gui.authorization)
 * [incendium.vision.gui.confirm](https://github.com/thecesrom/incendium/wiki/incendium.vision.gui.confirm)
 * [incendium.vision.gui.error](https://github.com/thecesrom/incendium/wiki/incendium.vision.gui.error)
 * [incendium.vision.gui.info](https://github.com/thecesrom/incendium/wiki/incendium.vision.gui.info)

@@ -8,7 +8,7 @@ Class used for declaring INPUT parameters.
 
 Args:
 
-* name_or_index (object): Index (int starting at 1, not 0), or name (str).
+* name_or_index (object): Index (int starting at 1, not 0), or name (`str`).
 * type_code (int): Type code constant from `system.db`.
 * value (object): Value of type type_code.
 

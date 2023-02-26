@@ -8,10 +8,10 @@ Get the `OUT[PUT]` parameters from the Stored Procedure.
 
 Args:
 
-* stored_procedure (str): The name of the stored procedure to execute.
+* stored_procedure (`str`): The name of the stored procedure to execute.
 * output (list[[OutParam](https://github.com/thecesrom/incendium/wiki/incendium.db.OutParam)]): A list containing all OUTPUT parameters as OutParam objects.
-* database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
-* transaction (str): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
+* database (`str`): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
+* transaction (`str`): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
 * params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
 
 Returns:
@@ -36,7 +36,7 @@ def check(stored_procedure, params=None):
     """Execute a stored procedure that returns a flag (TRUE or FALSE).
 
     Args:
-        stored_procedure (str): The name of the stored procedure
+        stored_procedure (`str`): The name of the stored procedure
         params (list[InParam]): A list containing all INPUT parameters
             as InParam objects. Optional.
 
@@ -64,7 +64,7 @@ def save(transaction_id=None):
     """Insert or Update data.
 
     Args:
-        transaction_id (str): A transaction identifier.
+        transaction_id (`str`): A transaction identifier.
     """
     # Initialize INPUT parameters.
     params = [

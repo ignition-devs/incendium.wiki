@@ -10,8 +10,8 @@ Internally it calls [`incendium.net.send_html_email`](https://github.com/thecesr
 
 Args:
 
-* subject (str): The subject line for the email.
-* body (str): The body text of the email.
+* subject (`str`): The subject line for the email.
+* body (`str`): The body text of the email.
 * to (list[str]): A list of email addresses to send to.
 
 ## Code Examples

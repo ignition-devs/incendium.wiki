@@ -8,7 +8,7 @@ TagError inherits from Exception.  This type of exception is to be raised whenev
 
 Args:
 
-* message (str): The error message.
+* message (`str`): The error message.
 
 ## Code Examples
 

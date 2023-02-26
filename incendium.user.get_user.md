@@ -8,8 +8,8 @@ Looks up the logged-in User in a User Source.
 
 Args:
 
-* user_source (str): The name of the User Source.
-* failover (str): The name of the Failover Source. Optional.
+* user_source (`str`): The name of the User Source.
+* failover (`str`): The name of the Failover Source. Optional.
 
 Returns:
 

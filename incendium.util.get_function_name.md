@@ -8,7 +8,7 @@ Get the name of the function last called.
 
 Returns:
 
-* str: Function's name.
+* `str`: Function's name.
 
 ## Recommendations
 

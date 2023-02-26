@@ -16,7 +16,7 @@ Returns:
 
 * tuple[bool, str]: A tuple containing:
     is_valid (bool): True if all validation tests have passed, False otherwise.
-    error_message (str): Error message in case any validation test has failed.
+    error_message (`str`): Error message in case any validation test has failed.
 
 ## Recommendations
 

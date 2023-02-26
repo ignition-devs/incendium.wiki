@@ -14,10 +14,10 @@ Args:
 
 * contact_info (list[[ContactInfo](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.20/com/inductiveautomation/ignition/common/user/ContactInfo.html)]): A sequence of ContactInfo objects.
 * email (list[str]): User's email address(es).
-* first_name (str): User's first name.
-* full_name (str): User's full name.
-* last_name (str): User's last name.
-* locale (str): User's preferred language.
+* first_name (`str`): User's first name.
+* full_name (`str`): User's full name.
+* last_name (`str`): User's last name.
+* locale (`str`): User's preferred language.
 * roles (list[str]): A list of roles for this User.
 
 ## Methods

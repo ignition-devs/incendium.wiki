@@ -10,7 +10,7 @@ This will swap from the current main screen window to the window specified.
 
 Args:
 
-* path (str): The full path or relative path of the window to swap to.
+* path (`str`): The full path or relative path of the window to swap to.
 * params (dict): A dictionary of parameters to pass into the window. The keys in the dictionary must match dynamic property names on the target window's root container. The values for each key will be used to set those properties. Optional.
 
 ## Recommendations

@@ -8,7 +8,7 @@ A disposable connection enables a database connection in Ignition and disables i
 
 Args:
 
-* database (str): The name of the database connection in Ignition.
+* database (`str`): The name of the database connection in Ignition.
 * retries (int): The number of additional times to retry enabling the connection. Optional.
 
 Returns:

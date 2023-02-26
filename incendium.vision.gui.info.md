@@ -8,9 +8,9 @@ Display an informational-style message popup box to the user.
 
 Args:
 
-* message (str): The message to display. This will be translated to the selected Locale.
-* title (str): A title for the message box. This will be translated to the selected Locale. Defaults to "Information". Optional.
-* detail (str): Additional text to display. This will be translated to the selected Locale. Optional.
+* message (`str`): The message to display. This will be translated to the selected Locale.
+* title (`str`): A title for the message box. This will be translated to the selected Locale. Defaults to "Information". Optional.
+* detail (`str`): Additional text to display. This will be translated to the selected Locale. Optional.
 
 ## Recommendations
 

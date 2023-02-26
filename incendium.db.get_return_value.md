@@ -8,10 +8,10 @@ Get the Return Value from the Stored Procedure.
 
 Args:
 
-* stored_procedure (str): The name of the stored procedure to execute.
+* stored_procedure (`str`): The name of the stored procedure to execute.
 * return_type_code (int): The Type Code of the Return Value.
-* database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
-* transaction (str): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
+* database (`str`): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
+* transaction (`str`): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
 * params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
 
 Returns:

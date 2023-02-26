@@ -10,12 +10,12 @@ This dialog box will show a prompt message, and allow the user to type in a stri
 
 Args:
 
-* message (str): The message to display. This will be translated to the selected Locale. Will accept html formatting.
-* title (str): A title for the input box. This will be translated to the selected Locale. Defaults to "Input". Optional.
+* message (`str`): The message to display. This will be translated to the selected Locale. Will accept html formatting.
+* title (`str`): A title for the input box. This will be translated to the selected Locale. Defaults to "Input". Optional.
 
 Returns:
 
-* str: The string value that was entered in the input box.
+* `str`: The string value that was entered in the input box.
 
 ## Recommendations
 

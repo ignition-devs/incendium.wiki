@@ -12,7 +12,7 @@ Args:
 
 Returns:
 
-* str: Time elapsed represented by a string in the following format: "hh:mm:ss".
+* `str`: Time elapsed represented by a string in the following format: "hh:mm:ss".
 
 ## Recommendations
 

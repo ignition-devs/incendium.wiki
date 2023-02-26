@@ -10,7 +10,7 @@ Note that this function will block until the read operation is complete or times
 
 Args:
 
-* tag_path (str): Reads from the given tag path. If no property is specified in the path, the Value property is assumed.
+* tag_path (`str`): Reads from the given tag path. If no property is specified in the path, the Value property is assumed.
 
 Returns:
 

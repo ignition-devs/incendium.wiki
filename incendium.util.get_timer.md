@@ -14,7 +14,7 @@ Args:
 
 Returns:
 
-* str: Time elapsed.
+* `str`: Time elapsed.
 
 ## Recommendations
 

@@ -8,9 +8,9 @@ ApplicationError inherits from Exception.  This type of exception is to be raise
 
 Args:
 
-* message (str): The error message.
+* message (`str`): The error message.
 * inner_exception (object): The inner Exception.
-* cause (str): The cause of the Exception. Optional. Defaults to None.
+* cause (`str`): The cause of the Exception. Optional. Defaults to None.
 
 ## Recommendations
 

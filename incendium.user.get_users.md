@@ -8,8 +8,8 @@ Get a list of PyUser objects from a User Source filtered by role.
 
 Args:
 
-* user_source (str): The name of the User Source. If not provided, the default User Source will be consulted. Optional.
-* filter_role (str): The name of the role. If provided, a list of PyUser objects for users that are assigned to a matching role will be retrieved, otherwise all users will be retrieved as PyUser objects. Optional.
+* user_source (`str`): The name of the User Source. If not provided, the default User Source will be consulted. Optional.
+* filter_role (`str`): The name of the role. If provided, a list of PyUser objects for users that are assigned to a matching role will be retrieved, otherwise all users will be retrieved as PyUser objects. Optional.
 
 Returns:
 

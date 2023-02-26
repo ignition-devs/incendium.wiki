@@ -8,8 +8,8 @@ Get data by executing a stored procedure.
 
 Args:
 
-* stored_procedure (str): The name of the stored procedure to call.
-* database (str): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
+* stored_procedure (`str`): The name of the stored procedure to call.
+* database (`str`): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
 * params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
 
 Returns:

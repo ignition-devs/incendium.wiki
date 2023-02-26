@@ -9,11 +9,11 @@ Return a string JSON representation of the Dataset.
 Args:
 
 * dataset ([Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.20/com/inductiveautomation/ignition/common/Dataset.html)): The input dataset.
-* root (str): The value of the root. Optional.
+* root (`str`): The value of the root. Optional.
 
 Returns:
 
-* str: The string JSON representation of the dataset.
+* `str`: The string JSON representation of the dataset.
 
 ## Recommendations
 

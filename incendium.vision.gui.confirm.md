@@ -10,13 +10,13 @@ This will present the user with "Yes", "No" and "Cancel" options, and a custom m
 
 Args:
 
-* message (str): The message to display. This will be translated to the selected Locale.
-* title (str): A title for the message box. This will be translated to the selected Locale. Defaults to "Confirm". Optional.
+* message (`str`): The message to display. This will be translated to the selected Locale.
+* title (`str`): A title for the message box. This will be translated to the selected Locale. Defaults to "Confirm". Optional.
 * show_cancel (bool): Show a cancel button in the dialog. Defaults to False. Optional.
 
 Returns:
 
-* bool: True if the user selected "Yes", False if the user selected "No", None if the user selected "Cancel".
+* `bool`: True if the user selected "Yes", False if the user selected "No", None if the user selected "Cancel".
 
 ## Code Examples
 

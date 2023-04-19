@@ -21,7 +21,41 @@ DisposableConnection is intended when a Database connection must be disabled imm
 
 ## Code Examples
 
-Passing parameters.
+Executing a query using `system.db`.
+
+```python
+import traceback
+
+import system.db
+from incendium import constants, util
+from incendium.db import DisposableConnection
+from incendium.exceptions import ApplicationError
+from java.lang import Exception as JavaException
+
+
+def some_function():
+    result = None
+    try:
+        with DisposableConnection("test") as conn:
+            result = system.db.runQuery("SELECT * FROM [table]", conn.database)
+    except IOError as exc:
+        message = constants.UNEXPECTED_ERROR.format(
+            util.get_function_name(),
+            "\n".join(traceback.format_exc().splitlines()),
+        )
+        raise ApplicationError(message, exc)
+    except JavaException as exc:
+        message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
+            util.get_function_name(),
+            "\n".join(traceback.format_exc().splitlines()),
+            exc.cause,
+        )
+        raise ApplicationError(message, exc, exc.cause)
+
+    return result
+```
+
+Calling a stored procedure using `incendium.db`.
 
 ```python
 import traceback

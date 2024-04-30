@@ -1,6 +1,9 @@
-# Description
+# Class TagError
 
-TagError inherits from Exception.  This type of exception is to be raised whenever a read or write operation upon a tag fails.
+- [exceptions.BaseException]
+  - [exceptions.Exception]
+    - [incendium.exceptions.Error]
+      - incendium.exceptions.TagError
 
 ## Syntax
 
@@ -8,7 +11,7 @@ TagError inherits from Exception.  This type of exception is to be raised whenev
 
 Args:
 
-* message (`str`): The error message.
+- message (`str`): The error message.
 
 ## Code Examples
 
@@ -31,3 +34,7 @@ def write_tags():
     if 0 in ret:
         raise TagError("Error writing to one or more tags.")
 ```
+
+[exceptions.BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
+[exceptions.Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
+[incendium.exceptions.Error]: ../incendium.exceptions.Error

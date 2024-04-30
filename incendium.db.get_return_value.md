@@ -8,19 +8,24 @@ Get the Return Value from the Stored Procedure.
 
 Args:
 
-* stored_procedure (`str`): The name of the stored procedure to execute.
-* return_type_code (int): The Type Code of the Return Value.
-* database (`str`): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
-* transaction (`str`): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
-* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
+- stored_procedure (`str`): The name of the stored procedure to execute.
+- return_type_code (`int`): The Type Code of the Return Value.
+- database (`str`): The name of the database connection to execute against. If
+  omitted or "", the project's default database connection will be used.
+  Optional.
+- transaction (`str`): A transaction identifier. If omitted, the call will be
+  executed in its own transaction. Optional.
+- params (`list`[[`InParam`]]): A list containing all INPUT parameters as InParam
+  objects. Optional.
 
 Returns:
 
-* int: The return value.
+- int: The return value.
 
 ## Recommendations
 
-For Microsoft SQL Server, the return type is `INT`. See: [Return Types](https://docs.microsoft.com/en-us/sql/t-sql/language-elements/return-transact-sql?view=sql-server-2017#return-types), and [Returning status codes](https://docs.microsoft.com/en-us/sql/t-sql/language-elements/return-transact-sql?view=sql-server-2017#b-returning-status-codes).
+For Microsoft SQL Server, the return type is `INT`. See: [Return Types], and
+[Returning status codes].
 
 ## Code Examples
 
@@ -59,3 +64,7 @@ def check_state():
         # TODO: Handle exception.
         print(repr(exc))
 ```
+
+[`InParam`]: ../incendium.db.InParam
+[Return Types]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/return-transact-sql?view=sql-server-2022#return-types
+[Returning status codes]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/return-transact-sql?view=sql-server-2022#b-returning-status-codes

@@ -8,14 +8,19 @@ Get data and OUTPUT parameters by executing a stored procedure.
 
 Args:
 
-* stored_procedure (`str`): The name of the stored procedure to call.
-* out_params (list[[OutParam](https://github.com/thecesrom/incendium/wiki/incendium.db.OutParam)]): A list containing all OUTPUT parameters as OutParam objects.
-* database (`str`): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
-* in_params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
+- stored_procedure (`str`): The name of the stored procedure to call.
+- out_params (`list`[[`OutParam`]]): A list containing all OUTPUT parameters as
+  OutParam objects.
+- database (`str`): The name of the database connection to execute against. If
+  omitted or "", the project's default database connection will be used.
+  Optional.
+- in_params (`list`[[`InParam`]]): A list containing all INPUT parameters as
+  InParam objects. Optional.
 
 Returns:
 
-* tuple: A tuple containing a [Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.26/com/inductiveautomation/ignition/common/Dataset.html) that is the resulting data of the stored procedure call, if any, and a Python dictionary of OUTPUT parameters.
+- `tuple`: A tuple containing a [`Dataset`] that is the resulting data of the
+  stored procedure call, if any, and a Python dictionary of OUTPUT parameters.
 
 ## Recommendations
 
@@ -41,9 +46,7 @@ def get(int_param):
         out_params = [OutParam("out_int_param", system.db.INTEGER)]
         # TODO: Do something with the result_set and output_params
         # returned by o_get_data
-        return db.o_get_data(
-            "schema.stored_procedure", out_params, in_params=in_params
-        )
+        return db.o_get_data("schema.stored_procedure", out_params, in_params=in_params)
     except JavaException as exc:
         # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
@@ -58,7 +61,7 @@ from __future__ import print_function
 import system.db
 from incendium import db
 from incendium.db import OutParam
-from java.lang import Exception as JException
+from java.lang import Exception as JavaException
 
 
 def get_all():
@@ -70,9 +73,13 @@ def get_all():
         # TODO: Do something with the result_set and output_params
         # returned by o_execute_non_query
         data = db.o_get_data("schema.stored_procedure", out_params)
-    except JException as exc:  # system.db functions throw java.lang.Exception
+    except JavaException as exc:  # system.db functions throw java.lang.Exception
         # TODO: Handle exception.
         print(repr(exc))
 
     return data
 ```
+
+[`Dataset`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.39/com/inductiveautomation/ignition/common/Dataset.html
+[`InParam`]: ../incendium.db.InParam
+[`OutParam`]: ../incendium.db.OutParam

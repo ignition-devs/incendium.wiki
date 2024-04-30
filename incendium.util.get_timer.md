@@ -1,5 +1,8 @@
 # Description
 
+> [!WARNING]
+> Deprecated.
+
 Get a timer with the time elapsed from value until now.
 
 This will be in the following format: hh:mm:ss.
@@ -10,19 +13,20 @@ This will be in the following format: hh:mm:ss.
 
 Args:
 
-* date ([Date](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Date.html)|long): A Date or a date represented in milliseconds.
+- date ([Date]|long): A Date or a date represented in milliseconds.
 
 Returns:
 
-* `str`: Time elapsed.
+- `str`: Time elapsed.
 
 ## Recommendations
 
-This can be called from a `runScript` Expression Function to display the elapsed time.
+Use [`incendium.time.get_timer`].
 
 ## Code Examples
 
-```text
-# Expression
-runScript("incendium.util.get_timer", 1000, {Starting Date})
-```
+See [code examples] in [`incendium.time.get_timer`].
+
+[code examples]: ../incendium.time.get_timer#code-examples
+[Date]: https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Date.html
+[`incendium.time.get_timer`]: ../incendium.time.get_timer

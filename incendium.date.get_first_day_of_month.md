@@ -8,11 +8,11 @@ Get first day of the month at midnight given the date.
 
 Args:
 
-* date(Date): The date.
+- date([`Date`]): The date.
 
 Returns:
 
-* Date: The date set to the first date of the month at midnight.
+- Date: The date set to the first date of the month at midnight.
 
 ## Recommendations
 
@@ -32,3 +32,5 @@ now = system.date.now()
 print(incendium.date.get_first_day_of_month(now))
 # Thu Sep 01 00:00:00 PDT 2022
 ```
+
+[`Date`]: https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Date.html

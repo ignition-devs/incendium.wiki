@@ -1,5 +1,8 @@
 # Description
 
+> [!WARNING]
+> Deprecated.
+
 Set the Locale to the user's default Language.
 
 If none is configured, the default will be English (US).
@@ -10,11 +13,11 @@ If none is configured, the default will be English (US).
 
 Args:
 
-* user ([IncendiumUser](https://github.com/thecesrom/incendium/wiki/incendium.user.IncendiumUser)): The User.
+- user ([`IncendiumUser`]): The User.
 
 ## Recommendations
 
-None.
+Use [`incendium.l10n.set_locale`].
 
 ## Code Examples
 
@@ -28,3 +31,6 @@ _user = user.get_user(user_source="AD-Internal_Auth", failover="DB_Auth")
 # Set locale.
 util.set_locale(_user)
 ```
+
+[`incendium.l10n.set_locale`]: ../incendium.l10n.set_locale
+[`IncendiumUser`](../incendium.user.IncendiumUser)

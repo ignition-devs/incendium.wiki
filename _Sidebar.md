@@ -1,19 +1,21 @@
 ### Wiki
 
-* [Home](https://github.com/thecesrom/incendium/wiki)
+- [Home](..)
 
 ### incendium Packages
 
-* [incendium.vision](https://github.com/thecesrom/incendium/wiki/incendium.vision)
+- [incendium.vision](../incendium.vision)
 
 ### incendium Modules
 
-* [incendium.constants](https://github.com/thecesrom/incendium/wiki/incendium.constants)
-* [incendium.dataset](https://github.com/thecesrom/incendium/wiki/incendium.dataset)
-* [incendium.date](https://github.com/thecesrom/incendium/wiki/incendium.date)
-* [incendium.db](https://github.com/thecesrom/incendium/wiki/incendium.db)
-* [incendium.exceptions](https://github.com/thecesrom/incendium/wiki/incendium.exceptions)
-* [incendium.net](https://github.com/thecesrom/incendium/wiki/incendium.net)
-* [incendium.tag](https://github.com/thecesrom/incendium/wiki/incendium.tag)
-* [incendium.user](https://github.com/thecesrom/incendium/wiki/incendium.user)
-* [incendium.util](https://github.com/thecesrom/incendium/wiki/incendium.util)
+- [incendium.constants](../incendium.constants)
+- [incendium.dataset](../incendium.dataset)
+- [incendium.date](../incendium.date)
+- [incendium.db](../incendium.db)
+- [incendium.exceptions](../incendium.exceptions)
+- [incendium.gui](../incendium.gui)
+- [incendium.l10n](../incendium.l10n)
+- [incendium.net](../incendium.net)
+- [incendium.tag](../incendium.tag)
+- [incendium.user](../incendium.user)
+- [incendium.util](../incendium.util)

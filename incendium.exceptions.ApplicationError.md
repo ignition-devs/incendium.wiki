@@ -1,38 +1,25 @@
-# Description
+# Class ApplicationError
 
-ApplicationError inherits from Exception.  This type of exception is to be raised whenever an exception must be wrapped.
+- [exceptions.BaseException]
+  - [exceptions.Exception]
+    - [incendium.exceptions.JavaError]
+      - incendium.exceptions.ApplicationError
 
 ## Syntax
 
-### ApplicationError(message, inner_exception, [cause])
+### ApplicationError(message, [inner_exception], [cause], [remove_substring])
 
 Args:
 
-* message (`str`): The error message.
-* inner_exception (object): The inner Exception.
-* cause (`str`): The cause of the Exception. Optional. Defaults to None.
+- message (`str`): The error message.
+- inner_exception ([`Throwable`]): The inner Exception. Optional. Defaults to `None`.
+- cause (`str`): The cause of the Exception. Optional. Defaults to `None`.
+- remove_substring (`str`): The substring to be removed from message. Optional.
+  Defaults to `None`.
 
 ## Recommendations
 
-[PEP8](https://www.python.org/dev/peps/pep-0008/#programming-recommendations) recommends the following:
-
-> When catching exceptions, mention specific exceptions whenever possible instead of using a bare except: clause.
->
-> For example, use:
->
-> ```python
-> try:
->     import platform_specific_module
-> except ImportError:
->     platform_specific_module = None
-> ```
->
-> A bare except: clause will catch SystemExit and KeyboardInterrupt exceptions, making it harder to interrupt a program with Control-C, and can disguise other problems. If you want to catch all exceptions that signal program errors, use except Exception: (bare except is equivalent to except BaseException:).
->
-> A good rule of thumb is to limit use of bare 'except' clauses to two cases:
->
-> If the exception handler will be printing out or logging the traceback; at least the user will be aware that an error has occurred.
-> If the code needs to do some cleanup work, but then lets the exception propagate upwards with raise. try...finally can be a better way to handle this case.
+See `incendium.exceptions` [recommendations].
 
 ## Code Examples
 
@@ -56,7 +43,7 @@ import traceback
 
 from incendium import constants, util
 from incendium.exceptions import ApplicationError
-from java.lang import Exception as JException
+from java.lang import Exception as JavaException
 
 
 def some_important_function():
@@ -64,7 +51,7 @@ def some_important_function():
     try:
         # TODO: Do something very important.
         pass
-    except JException as exc:
+    except JavaException as exc:
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
             util.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
@@ -78,3 +65,9 @@ def some_important_function():
         )
         raise ApplicationError(message, exc)
 ```
+
+[exceptions.BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
+[exceptions.Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
+[incendium.exceptions.JavaError]: ../incendium.exceptions.JavaError
+[recommendations]: ../incendium.exceptions#recommendations
+[`Throwable`]: https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html

@@ -8,17 +8,17 @@ Return a string XML representation of the Dataset.
 
 Args:
 
-* dataset ([Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.26/com/inductiveautomation/ignition/common/Dataset.html)): The input dataset.
-* root (`str`): The value of the root. If not provided, it defaults to "root". Optional.
-* element (`str`): The value of the row. If not provided, it defaults to "row". Optional.
+- dataset ([`Dataset`]): The input dataset.
+- root (`str`): The value of the root. If not provided, it defaults to "root". Optional.
+- element (`str`): The value of the row. If not provided, it defaults to "row". Optional.
 
 > **New in 2022.3.2**
 
-* indent (`str`): Current indentation. If not provided, it defaults to "\t". Optional.
+- indent (`str`): Current indentation. If not provided, it defaults to "\t". Optional.
 
 Returns:
 
-* `str`: The string XML representation of the dataset.
+- `str`: The string XML representation of the dataset.
 
 ## Recommendations
 
@@ -97,3 +97,5 @@ Output:
     </row>
 </root>
 ```
+
+[`Dataset`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.39/com/inductiveautomation/ignition/common/Dataset.html

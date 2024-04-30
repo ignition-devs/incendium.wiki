@@ -8,12 +8,15 @@ Get a list of email addresses from a User Source.
 
 Args:
 
-* user_source (`str`): The name of the User Source. If not provided, the default User Source will be consulted. Optional.
-* filter_role (`str`): The name of the role. If provided, a list of email addresses for users that are assigned to a matching role will be retrieved, otherwise all email addresses will be retrieved. Optional.
+- user_source (`str`): The name of the User Source. If not provided, the default
+  User Source will be consulted. Optional.
+- filter_role (`str`): The name of the role. If provided, a list of email
+  addresses for users that are assigned to a matching role will be retrieved,
+  otherwise all email addresses will be retrieved. Optional.
 
 Returns:
 
-* lis[str]: A list of User's email address(es).
+- lis[`str`]: A list of User's email address(es).
 
 ## Recommendations
 

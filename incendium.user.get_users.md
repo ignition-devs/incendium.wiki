@@ -8,12 +8,15 @@ Get a list of PyUser objects from a User Source filtered by role.
 
 Args:
 
-* user_source (`str`): The name of the User Source. If not provided, the default User Source will be consulted. Optional.
-* filter_role (`str`): The name of the role. If provided, a list of PyUser objects for users that are assigned to a matching role will be retrieved, otherwise all users will be retrieved as PyUser objects. Optional.
+- user_source (`str`): The name of the User Source. If not provided, the default
+  User Source will be consulted. Optional.
+- filter_role (`str`): The name of the role. If provided, a list of [`PyUser`]
+  objects for users that are assigned to a matching role will be retrieved,
+  otherwise all users will be retrieved as [`PyUser`] objects. Optional.
 
 Returns:
 
-* list[[PyUser](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.26/com/inductiveautomation/ignition/common/user/PyUser.html)]: A list of PyUser objects..
+- list[[`PyUser`]]: A list of PyUser objects..
 
 ## Recommendations
 
@@ -34,3 +37,5 @@ users = _user.get_users("User Source", "Failover Source")
 for user in users:
     print(user.Username)
 ```
+
+[`PyUser`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.39/com/inductiveautomation/ignition/common/user/PyUser.html

@@ -8,12 +8,12 @@ Looks up the logged-in User in a User Source.
 
 Args:
 
-* user_source (`str`): The name of the User Source.
-* failover (`str`): The name of the Failover Source. Optional.
+- user_source (`str`): The name of the User Source.
+- failover (`str`): The name of the Failover Source. Optional.
 
 Returns:
 
-* [IncendiumUser](https://github.com/thecesrom/incendium/wiki/incendium.user.IncendiumUser): An IncendiumUser object.
+- [`IncendiumUser`]: An IncendiumUser object.
 
 ## Recommendations
 
@@ -31,3 +31,5 @@ from incendium import util as _util
 current_user = _user.get_user("User Source", "Failover Source")
 _util.set_locale(current_user)
 ```
+
+[`IncendiumUser`]: ../incendium.user.IncendiumUser

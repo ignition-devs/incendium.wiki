@@ -10,19 +10,25 @@ Used for UPDATE, INSERT, and DELETE statements.
 
 Args:
 
-* stored_procedure (`str`): The name of the stored procedure to execute.
-* database (`str`): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
-* transaction (`str`): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
-* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
+- stored_procedure (`str`): The name of the stored procedure to execute.
+- database (`str`): The name of the database connection to execute against. If
+  omitted or "", the project's default database connection will be used.
+  Optional.
+- transaction (`str`): A transaction identifier. If omitted, the call will be
+  executed in its own transaction. Optional.
+- params (`list`[[`InParam`]]): A list containing all INPUT parameters as
+  `InParam` objects. Optional.
 
 Returns:
 
-* int: The number of rows modified by the stored procedure, or -1 if not applicable.
+- `int`: The number of rows modified by the stored procedure, or -1 if not
+  applicable.
 
 ## Recommendations
 
-We recommend using transactions for all DELETE, INSERT, and UPDATE statements, since in some situations you may be
-modifying more than one database table at a time.
+We recommend using transactions for all DELETE, INSERT, and UPDATE statements,
+since in some situations you may be modifying more than one database table at a
+time.
 
 ## Code Examples
 
@@ -64,9 +70,7 @@ def insert():
         # Get error message to raise ApplicationError.
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
             util.get_function_name(),  # Function's name.
-            "\n".join(
-                traceback.format_exc().splitlines()
-            ),  # Preserved traceback.
+            "\n".join(traceback.format_exc().splitlines()),  # Preserved traceback.
             exc.cause,
         )
         # Raise ApplicationError.
@@ -82,3 +86,5 @@ def insert():
 
     return update_count
 ```
+
+[`InParam`]: ../incendium.db.InParam

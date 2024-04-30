@@ -8,11 +8,11 @@ Safely convert a list of Python dictionaries into a Dataset.
 
 Args:
 
-* list_of_dicts (list[dict]): The list of dictionaries.
+- list_of_dicts (`list`[dict]): The list of dictionaries.
 
 Returns:
 
-* [Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.26/com/inductiveautomation/ignition/common/Dataset.html): A Dataset representation of the list of dictionaries.
+- [`Dataset`]: A Dataset representation of the list of dictionaries.
 
 ## Note
 
@@ -20,16 +20,26 @@ This is particular useful in Vision when retrieving JSON data from an REST API.
 
 ## Recommendations
 
-This can be called from a `runScript` Expression Function to bind the resulting Dataset int a component's `data` property.
+None.
 
 ## Code Examples
 
-```text
-runScript(
-    "incendium.dataset.from_list_of_dicts",
-    0,
-    runScript(
-        "fictitious_rest_api_call",
-    )
-)
+```python
+from __future__ import print_function
+
+import system.net
+import system.util
+
+import incendium.dataset
+
+raw_json = system.net.httpGet("https://jsonplaceholder.typicode.com/posts")
+json_data = system.util.jsonDecode(raw_json)
+
+posts = incendium.dataset.from_list_of_dicts(json_data)
+
+for row in range(posts.getRowCount()):
+    for col in range(posts.getColumnCount()):
+        print(posts.getValueAt(row, col))
 ```
+
+[`Dataset`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.39/com/inductiveautomation/ignition/common/Dataset.html

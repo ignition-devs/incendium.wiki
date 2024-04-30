@@ -8,12 +8,13 @@ Get the User's Email address(es).
 
 Args:
 
-* user_source (`str`): The name of the User Source. If not provided, the default User Source will be consulted. Optional.
-* failover (`str`): The name of the Fallback profile. Optional.
+- user_source (`str`): The name of the User Source. If not provided, the default
+  User Source will be consulted. Optional.
+- failover (`str`): The name of the Fallback profile. Optional.
 
 Returns:
 
-* list[str]: The User's Email address(es).
+- list[`str`]: The User's Email address(es).
 
 ## Recommendations
 

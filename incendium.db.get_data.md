@@ -8,13 +8,17 @@ Get data by executing a stored procedure.
 
 Args:
 
-* stored_procedure (`str`): The name of the stored procedure to call.
-* database (`str`): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
-* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
+- stored_procedure (`str`): The name of the stored procedure to call.
+- database (`str`): The name of the database connection to execute against. If
+  omitted or "", the project's default database connection will be used.
+  Optional.
+- params (`list`[[`InParam`]]): A list containing all INPUT parameters as InParam
+  objects. Optional.
 
 Returns:
 
-* [Dataset](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.26/com/inductiveautomation/ignition/common/Dataset.html): A Dataset that is the resulting data of the stored procedure call, if any.
+- [`Dataset`]: A Dataset that is the resulting data of the stored procedure
+  call, if any.
 
 ## Recommendations
 
@@ -70,3 +74,6 @@ def get_all():
 
     return data
 ```
+
+[`Dataset`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.39/com/inductiveautomation/ignition/common/Dataset.html
+[`InParam`]: ../incendium.db.InParam

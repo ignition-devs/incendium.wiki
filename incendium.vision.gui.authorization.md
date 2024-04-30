@@ -10,19 +10,23 @@ If "Cancel" is pressed, this function will return `False`.
 
 ## Syntax
 
-### incendium.vision.gui.authorization(role, [auth_profile], [title])
+### incendium.vision.gui.authorization(role, [auth_profile], [title], [username_label_text], [password_label_text])
 
 Args:
 
-* role (`str`): Required role.
-* auth_profile (`str`): The name of the authentication profile to run against.
+- role (`str`): Required role.
+- auth_profile (`str`): The name of the authentication profile to run against.
   Leaving this out will use the project's default profile. Optional.
-* title (`str`): A title for the input box. This will be translated to the
+- title (`str`): A title for the input box. This will be translated to the
   selected Locale. Defaults to "Authentication". Optional.
+- username_label_text (`str`): The text to display for the username label. This
+  will be translated to the selected Locale. Optional. Defaults to "Username".
+- password_label_text: The text to display for the password label. This will be
+  translated to the selected Locale. Optional. Defaults to "Password".
 
 Returns:
 
-* `bool`: `True` if the user was validated, `False` otherwise.
+- `bool`: `True` if the user was validated, `False` otherwise.
 
 ## Recommendations
 

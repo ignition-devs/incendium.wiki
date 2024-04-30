@@ -1,19 +1,18 @@
 # Description
 
-This is a package that extends and wraps some of [Ignition scripting API](https://docs.inductiveautomation.com/display/DOC81/System+Functions).
+This is a package that extends and wraps some of Ignition [System Functions].
 
-## Packages
+- [incendium.constants](../incendium.constants)
+- [incendium.dataset](../incendium.dataset)
+- [incendium.date](../incendium.date)
+- [incendium.db](../incendium.db)
+- [incendium.exceptions](../incendium.exceptions)
+- [incendium.gui](../incendium.gui)
+- [incendium.l10n](../incendium.l10n)
+- [incendium.net](../incendium.net)
+- [incendium.tag](../incendium.tag)
+- [incendium.user](../incendium.user)
+- [incendium.util](../incendium.util)
+- [incendium.vision](../incendium.vision)
 
-* [incendium.vision](https://github.com/thecesrom/incendium/wiki/incendium.vision)
-
-## Modules
-
-* [incendium.constants](https://github.com/thecesrom/incendium/wiki/incendium.constants)
-* [incendium.dataset](https://github.com/thecesrom/incendium/wiki/incendium.dataset)
-* [incendium.date](https://github.com/thecesrom/incendium/wiki/incendium.date)
-* [incendium.db](https://github.com/thecesrom/incendium/wiki/incendium.db)
-* [incendium.exceptions](https://github.com/thecesrom/incendium/wiki/incendium.exceptions)
-* [incendium.net](https://github.com/thecesrom/incendium/wiki/incendium.net)
-* [incendium.tag](https://github.com/thecesrom/incendium/wiki/incendium.tag)
-* [incendium.user](https://github.com/thecesrom/incendium/wiki/incendium.user)
-* [incendium.util](https://github.com/thecesrom/incendium/wiki/incendium.util)
+[System Functions]: https://docs.inductiveautomation.com/docs/8.1/appendix/scripting-functions

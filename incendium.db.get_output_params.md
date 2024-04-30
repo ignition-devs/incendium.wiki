@@ -8,15 +8,20 @@ Get the `OUT[PUT]` parameters from the Stored Procedure.
 
 Args:
 
-* stored_procedure (`str`): The name of the stored procedure to execute.
-* output (list[[OutParam](https://github.com/thecesrom/incendium/wiki/incendium.db.OutParam)]): A list containing all OUTPUT parameters as OutParam objects.
-* database (`str`): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
-* transaction (`str`): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
-* params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
+- stored_procedure (`str`): The name of the stored procedure to execute.
+- output (`list`[[`OutParam`]]): A list containing all OUTPUT parameters as
+  OutParam objects.
+- database (`str`): The name of the database connection to execute against. If
+  omitted or "", the project's default database connection will be used.
+  Optional.
+- transaction (`str`): A transaction identifier. If omitted, the call will be
+  executed in its own transaction. Optional.
+- params (`list`[[`InParam`]]): A list containing all INPUT parameters as InParam
+  objects. Optional.
 
 Returns:
 
-* dict: A Python dictionary of OUTPUT parameters.
+- `dict`: A Python dictionary of OUTPUT parameters.
 
 ## Recommendations
 
@@ -24,7 +29,7 @@ None.
 
 ## Code Examples
 
-The [`incendium.db.check`](https://github.com/thecesrom/incendium/wiki/incendium.db.check) function is the best example of usage.
+The [`incendium.db.check`](../incendium.db.check) function is the best example of usage.
 
 ```python
 import system.db
@@ -37,21 +42,21 @@ def check(stored_procedure, params=None):
 
     Args:
         stored_procedure (`str`): The name of the stored procedure
-        params (list[InParam]): A list containing all INPUT parameters
+        params (`list`[`InParam`]): A list containing all INPUT parameters
             as InParam objects. Optional.
 
     Returns:
         bool: The flag.
     """
     output = [OutParam("flag", system.db.BIT)]
-    output_params = db.get_output_params(
-        stored_procedure, output=output, params=params
-    )
+    output_params = db.get_output_params(stored_procedure, output=output, params=params)
 
     return output_params["flag"]
 ```
 
-Another option would be to retrieve a newly inserted identity where we don't care about the number of rows that were updated. For the latter, please check [`o_execute_non_query`](https://github.com/thecesrom/incendium/wiki/incendium.db.o_execute_non_query).
+Another option would be to retrieve a newly inserted identity where we don't
+care about the number of rows that were updated. For the latter, please check
+[`o_execute_non_query`].
 
 ```python
 import system.date
@@ -92,3 +97,7 @@ def save(transaction_id=None):
 
     return output_params["new_id"]
 ```
+
+[`InParam`]: ../incendium.db.InParam
+[`OutParam`]: ../incendium.db.OutParam
+[`o_execute_non_query`](../incendium.db.o_execute_non_query)

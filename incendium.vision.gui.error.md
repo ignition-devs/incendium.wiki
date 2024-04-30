@@ -8,9 +8,12 @@ Display an error-style message box to the user.
 
 Args:
 
-* message (`str`): The message to display in an error box. This will be translated to the selected Locale.
-* title (`str`): A title for the error box. This will be translated to the selected Locale. Defaults to "Error". Optional.
-* detail (`str`): Additional text to display. This will be translated to the selected Locale. Optional.
+- message (`str`): The message to display in an error box. This will be
+  translated to the selected Locale.
+- title (`str`): A title for the error box. This will be translated to the
+  selected Locale. Optional. Defaults to "Error".
+- detail (`str`): Additional text to display. This will be translated to the
+  selected Locale. Optional.
 
 ## Code Examples
 
@@ -26,7 +29,7 @@ system.util.setLocale("es_MX")
 gui.error("An error occurred!")
 
 # Assuming we have added translations for the provided terms
-# this would procude an Error message reading the following:
+# this would produce an Error message reading the following:
 # Title: Error
 # Message: ¡Ha ocurrido un error!
 ```

@@ -2,7 +2,8 @@
 
 Send a High Priority email.
 
-Internally it calls [`incendium.net.send_html_email`](https://github.com/thecesrom/incendium/wiki/incendium.net.send_html_email) with the `priority` parameter set to `"1"`.
+Internally it calls [`incendium.net.send_html_email`] with the `priority`
+parameter set to `"1"`.
 
 ## Syntax
 
@@ -10,9 +11,9 @@ Internally it calls [`incendium.net.send_html_email`](https://github.com/thecesr
 
 Args:
 
-* subject (`str`): The subject line for the email.
-* body (`str`): The body text of the email.
-* to (list[str]): A list of email addresses to send to.
+- subject (`str`): The subject line for the email.
+- body (`str`): The body text of the email.
+- to (`list`[`str`]): A list of email addresses to send to.
 
 ## Code Examples
 
@@ -31,3 +32,5 @@ def send_important_email():
 
 system.util.invokeAsynchronous(send_important_email)
 ```
+
+[`incendium.net.send_html_email`](../incendium.net.send_html_email)

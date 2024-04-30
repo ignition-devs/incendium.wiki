@@ -8,10 +8,11 @@ Send an email in HTML format.
 
 Args:
 
-* subject (`str`): The subject line for the email.
-* body (`str`): The body text of the email.
-* to (list[str]): A list of email addresses to send to.
-* priority (`str`): Priority of the message, from "1" to "5", with "1" being highest priority. Defaults to "3" (normal) priority. Optional.
+- subject (`str`): The subject line for the email.
+- body (`str`): The body text of the email.
+- to (`list`[`str`]): A list of email addresses to send to.
+- priority (`str`): Priority of the message, from "1" to "5", with "1" being
+  highest priority. Defaults to "3" (normal) priority. Optional.
 
 ## Code Examples
 

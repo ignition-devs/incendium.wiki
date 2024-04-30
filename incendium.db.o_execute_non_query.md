@@ -10,19 +10,28 @@ Used for UPDATE, INSERT, and DELETE statements.
 
 Args:
 
-* stored_procedure (`str`): The name of the stored procedure to execute.
-* out_params (list[[OutParam](https://github.com/thecesrom/incendium/wiki/incendium.db.OutParam)]): A list containing all OUTPUT parameters as OutParam objects.
-* database (`str`): The name of the database connection to execute against. If omitted or "", the project's default database connection will be used. Optional.
-* transaction (`str`): A transaction identifier. If omitted, the call will be executed in its own transaction. Optional.
-* in_params (list[[InParam](https://github.com/thecesrom/incendium/wiki/incendium.db.InParam)]): A list containing all INPUT parameters as InParam objects. Optional.
+- stored_procedure (`str`): The name of the stored procedure to execute.
+- out_params (`list`[[`OutParam`]]): A list containing all OUTPUT parameters as
+  OutParam objects.
+- database (`str`): The name of the database connection to execute against. If
+  omitted or "", the project's default database connection will be used.
+  Optional.
+- transaction (`str`): A transaction identifier. If omitted, the call will be
+  executed in its own transaction. Optional.
+- in_params (`list`[[`InParam`]]): A list containing all INPUT parameters as
+  InParam objects. Optional.
 
 Returns:
 
-* tuple: A tuple containing the number of rows modified by the stored procedure, or -1 if not applicable, and a Python dictionary of OUTPUT parameters.
+- `tuple`: A tuple containing the number of rows modified by the stored
+  procedure, or -1 if not applicable, and a Python dictionary of OUTPUT
+  parameters.
 
 ## Recommendations
 
-We recommend using transactions for all DELETE, INSERT, and UPDATE statements, since in some situations you may be modifying more than one database table at a time.
+We recommend using transactions for all DELETE, INSERT, and UPDATE statements,
+since in some situations you may be modifying more than one database table at a
+time.
 
 ## Code Examples
 
@@ -66,9 +75,7 @@ def insert():
         # Get error message to raise ApplicationError.
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
             util.get_function_name(),  # Function's name.
-            "\n".join(
-                traceback.format_exc().splitlines()
-            ),  # Preserved traceback.
+            "\n".join(traceback.format_exc().splitlines()),  # Preserved traceback.
             exc.cause,
         )
         # Raise ApplicationError.
@@ -84,3 +91,7 @@ def insert():
 
     return update_count, output_params
 ```
+
+
+[`InParam`]: ../incendium.db.InParam
+[`OutParam`]: ../incendium.db.OutParam

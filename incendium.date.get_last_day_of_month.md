@@ -8,11 +8,11 @@ Get last day of the month at 11:59:59 PM given the date.
 
 Args:
 
-* date(Date): The date.
+- date([`Date`]): The date.
 
 Returns:
 
-* Date: The date set to the last day of the month at 11:59:59 PM.
+- Date: The date set to the last day of the month at 11:59:59 PM.
 
 ## Recommendations
 
@@ -32,3 +32,5 @@ now = system.date.now()
 print(incendium.date.get_last_day_of_month(now))
 # Fri Sep 30 23:59:59 PDT 2022
 ```
+
+[`Date`]: https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Date.html

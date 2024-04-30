@@ -1,8 +1,8 @@
 # Description
 
-incendium Tag module.
+Tag module.
 
 ## Functions
 
-* [incendium.tag.read](https://github.com/thecesrom/incendium/wiki/incendium.tag.read)
-* [incendium.tag.write](https://github.com/thecesrom/incendium/wiki/incendium.tag.write)
+- [incendium.tag.read](../incendium.tag.read)
+- [incendium.tag.write](../incendium.tag.write)

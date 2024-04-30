@@ -1,16 +1,16 @@
 # Description
 
-incendium User module.
+User module.
 
 ## Classes
 
-* [IncendiumUser](https://github.com/thecesrom/incendium/wiki/incendium.user.IncendiumUser)
+- [`IncendiumUser`](../incendium.user.IncendiumUser)
 
 ## Functions
 
-* [incendium.user.get_emails](https://github.com/thecesrom/incendium/wiki/incendium.user.get_emails)
-* [incendium.user.get_user](https://github.com/thecesrom/incendium/wiki/incendium.user.get_user)
-* [incendium.user.get_user_email_address](https://github.com/thecesrom/incendium/wiki/incendium.user.get_user_email_address)
-* [incendium.user.get_user_first_name](https://github.com/thecesrom/incendium/wiki/incendium.user.get_user_first_name)
-* [incendium.user.get_user_full_name](https://github.com/thecesrom/incendium/wiki/incendium.user.get_user_full_name)
-* [incendium.user.get_users](https://github.com/thecesrom/incendium/wiki/incendium.user.get_users)
+- [incendium.user.get_emails](../incendium.user.get_emails)
+- [incendium.user.get_user](../incendium.user.get_user)
+- [incendium.user.get_user_email_address](../incendium.user.get_user_email_address)
+- [incendium.user.get_user_first_name](../incendium.user.get_user_first_name)
+- [incendium.user.get_user_full_name](../incendium.user.get_user_full_name)
+- [incendium.user.get_users](../incendium.user.get_users)

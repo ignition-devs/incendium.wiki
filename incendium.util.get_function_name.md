@@ -1,5 +1,8 @@
 # Description
 
+> [!WARNING]
+> Deprecated.
+
 Get the name of the function last called.
 
 ## Syntax
@@ -8,30 +11,15 @@ Get the name of the function last called.
 
 Returns:
 
-* `str`: Function's name.
+- `str`: Function's name.
 
 ## Recommendations
 
-None.
+Use [`incendium.exceptions.get_function_name`].
 
 ## Code Examples
 
-```python
-import traceback
+See [code examples] in [`incendium.exceptions.get_function_name`].
 
-from incendium import constants as _constants
-from incendium import util as _util
-from incendium.exceptions import ApplicationError
-
-
-def failed_function():
-    try:
-        raise ValueError("Value Error.")
-    except ValueError as exc:
-        # An error occurred.
-        message = _constants.UNEXPECTED_ERROR.format(
-            _util.get_function_name(),
-            "\n".join(traceback.format_exc().splitlines()),
-        )
-        raise ApplicationError(message, exc)
-```
+[code examples]: ../incendium.exceptions.get_function_name#code-examples
+[`incendium.exceptions.get_function_name`]: ../incendium.exceptions.get_function_name

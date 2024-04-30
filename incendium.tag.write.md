@@ -10,12 +10,12 @@ Note that this function will block until the write operation is complete or time
 
 Args:
 
-* tag_path (`str`): The path of the tag to write to.
-* value (object): The value to write.
+- tag_path (`str`): The path of the tag to write to.
+- value (`object`): The value to write.
 
 Returns:
 
-* int: 0 if the write failed immediately, 1 if it succeeded immediately, and 2 if it is pending.
+- int: 0 if the write failed immediately, 1 if it succeeded immediately, and 2 if it is pending.
 
 ## Code Examples
 
@@ -26,6 +26,6 @@ import incendium.tag
 # field to calculate and write a value to a tag.
 
 if event.propertyName == intValue:
-    calcValue = event.newValue * 2.5
+    calcValue = event.newValue - 2.5
     incendium.tag.write("Tanks/tankHiSP", calcValue)
 ```

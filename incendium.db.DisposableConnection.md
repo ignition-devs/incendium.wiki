@@ -1,6 +1,12 @@
-# Description
+# Class DisposableConnection
 
-A disposable connection enables a database connection in Ignition and disables it once the operation is completed to release resources.
+- [object]
+  - incendium.db.DisposableConnection
+
+## Description
+
+A disposable connection enables a database connection in Ignition and disables
+it once the operation is completed to release resources.
 
 ## Syntax
 
@@ -8,16 +14,18 @@ A disposable connection enables a database connection in Ignition and disables i
 
 Args:
 
-* database (`str`): The name of the database connection in Ignition.
-* retries (int): The number of additional times to retry enabling the connection. Optional.
+- database (`str`): The name of the database connection in Ignition.
+- retries (`int`): The number of additional times to retry enabling the
+  connection. Optional. Defaults to 3.
 
 Returns:
 
-* DisposableConnection: A DisposableConnection instance.
+- DisposableConnection: A DisposableConnection instance.
 
 ## Recommendations
 
-DisposableConnection is intended when a Database connection must be disabled immediately after usage.
+`DisposableConnection` is intended when a Database connection must be disabled
+immediately after usage.
 
 ## Code Examples
 
@@ -89,3 +97,5 @@ def some_function():
         )
         raise ApplicationError(message, exc, exc.cause)
 ```
+
+[object]: https://docs.python.org/2/reference/datamodel.html#index-0

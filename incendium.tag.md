@@ -4,5 +4,5 @@ Tag module.
 
 ## Functions
 
-- [incendium.tag.read](../incendium.tag.read)
-- [incendium.tag.write](../incendium.tag.write)
+- [incendium.tag.read](https://github.com/ignition-incendium/incendium/wiki/incendium.tag.read)
+- [incendium.tag.write](https://github.com/ignition-incendium/incendium/wiki/incendium.tag.write)

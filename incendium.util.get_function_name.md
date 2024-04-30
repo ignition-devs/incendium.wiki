@@ -21,5 +21,5 @@ Use [`incendium.exceptions.get_function_name`].
 
 See [code examples] in [`incendium.exceptions.get_function_name`].
 
-[code examples]: ../incendium.exceptions.get_function_name#code-examples
-[`incendium.exceptions.get_function_name`]: ../incendium.exceptions.get_function_name
+[code examples]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.get_function_name#code-examples
+[`incendium.exceptions.get_function_name`]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.get_function_name

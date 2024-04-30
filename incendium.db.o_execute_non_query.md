@@ -93,5 +93,5 @@ def insert():
 ```
 
 
-[`InParam`]: ../incendium.db.InParam
-[`OutParam`]: ../incendium.db.OutParam
+[`InParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.InParam
+[`OutParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.OutParam

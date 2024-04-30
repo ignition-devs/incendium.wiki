@@ -32,5 +32,5 @@ Use [`incendium.gui.validate_form`].
 
 See [code examples].
 
-[code examples]: ../incendium.gui.validate_form#code-examples
-[`incendium.gui.validate_form`]: ../incendium.gui.validate_form
+[code examples]: https://github.com/ignition-incendium/incendium/wiki/incendium.gui.validate_form#code-examples
+[`incendium.gui.validate_form`]: https://github.com/ignition-incendium/incendium/wiki/incendium.gui.validate_form

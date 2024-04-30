@@ -26,5 +26,5 @@ See [`incendium.db.get_output_params`].
 
 See [`incendium.db.execute_non_query`].
 
-[`incendium.db.get_output_params`]: ../incendium.db.get_output_params
-[incendium.db.Param]: ../incendium.db.Param
+[`incendium.db.get_output_params`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.get_output_params
+[incendium.db.Param]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.Param

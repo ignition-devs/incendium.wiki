@@ -27,6 +27,6 @@ Use [`incendium.time.get_timer`].
 
 See [code examples] in [`incendium.time.get_timer`].
 
-[code examples]: ../incendium.time.get_timer#code-examples
+[code examples]: https://github.com/ignition-incendium/incendium/wiki/incendium.time.get_timer#code-examples
 [Date]: https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Date.html
-[`incendium.time.get_timer`]: ../incendium.time.get_timer
+[`incendium.time.get_timer`]: https://github.com/ignition-incendium/incendium/wiki/incendium.time.get_timer

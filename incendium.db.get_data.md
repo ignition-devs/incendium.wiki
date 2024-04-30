@@ -76,4 +76,4 @@ def get_all():
 ```
 
 [`Dataset`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.39/com/inductiveautomation/ignition/common/Dataset.html
-[`InParam`]: ../incendium.db.InParam
+[`InParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.InParam

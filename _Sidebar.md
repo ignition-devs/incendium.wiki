@@ -1,21 +1,21 @@
 ### Wiki
 
-- [Home](..)
+- [Home](https://github.com/ignition-incendium/incendium/wiki)
 
 ### incendium Packages
 
-- [incendium.vision](../incendium.vision)
+- [incendium.vision](https://github.com/ignition-incendium/incendium/wiki/incendium.vision)
 
 ### incendium Modules
 
-- [incendium.constants](../incendium.constants)
-- [incendium.dataset](../incendium.dataset)
-- [incendium.date](../incendium.date)
-- [incendium.db](../incendium.db)
-- [incendium.exceptions](../incendium.exceptions)
-- [incendium.gui](../incendium.gui)
-- [incendium.l10n](../incendium.l10n)
-- [incendium.net](../incendium.net)
-- [incendium.tag](../incendium.tag)
-- [incendium.user](../incendium.user)
-- [incendium.util](../incendium.util)
+- [incendium.constants](https://github.com/ignition-incendium/incendium/wiki/incendium.constants)
+- [incendium.dataset](https://github.com/ignition-incendium/incendium/wiki/incendium.dataset)
+- [incendium.date](https://github.com/ignition-incendium/incendium/wiki/incendium.date)
+- [incendium.db](https://github.com/ignition-incendium/incendium/wiki/incendium.db)
+- [incendium.exceptions](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions)
+- [incendium.gui](https://github.com/ignition-incendium/incendium/wiki/incendium.gui)
+- [incendium.l10n](https://github.com/ignition-incendium/incendium/wiki/incendium.l10n)
+- [incendium.net](https://github.com/ignition-incendium/incendium/wiki/incendium.net)
+- [incendium.tag](https://github.com/ignition-incendium/incendium/wiki/incendium.tag)
+- [incendium.user](https://github.com/ignition-incendium/incendium/wiki/incendium.user)
+- [incendium.util](https://github.com/ignition-incendium/incendium/wiki/incendium.util)

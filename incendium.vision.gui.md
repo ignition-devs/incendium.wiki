@@ -21,10 +21,10 @@ incendium GUI module.
 
 ## Functions
 
-- [incendium.vision.gui.authentication](../incendium.vision.gui.authentication)
-- [incendium.vision.gui.authorization](../incendium.vision.gui.authorization)
-- [incendium.vision.gui.confirm](../incendium.vision.gui.confirm)
-- [incendium.vision.gui.error](../incendium.vision.gui.error)
-- [incendium.vision.gui.info](../incendium.vision.gui.info)
-- [incendium.vision.gui.input](../incendium.vision.gui.input)
-- [incendium.vision.gui.warning](../incendium.vision.gui.warning)
+- [incendium.vision.gui.authentication](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.authentication)
+- [incendium.vision.gui.authorization](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.authorization)
+- [incendium.vision.gui.confirm](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.confirm)
+- [incendium.vision.gui.error](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.error)
+- [incendium.vision.gui.info](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.info)
+- [incendium.vision.gui.input](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.input)
+- [incendium.vision.gui.warning](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.warning)

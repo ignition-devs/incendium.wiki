@@ -59,6 +59,6 @@ def some_important_function():
 
 [exceptions.BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
 [exceptions.Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
-[incendium.exceptions.JavaError]: ../incendium.exceptions.JavaError
-[recommendations]: ../incendium.exceptions#recommendations
+[incendium.exceptions.JavaError]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.JavaError
+[recommendations]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions#recommendations
 [`Throwable`]: https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html

@@ -32,5 +32,5 @@ from incendium.vision import nav
 # Current main screen (a.k.a. "Maximized window"): 'Path/To/From/Window'
 # To: "Path/To/Window"
 
-nav.swap_to("../Window")
+nav.swap_to("https://github.com/ignition-incendium/incendium/wiki/Window")
 ```

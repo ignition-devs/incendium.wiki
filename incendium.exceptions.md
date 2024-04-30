@@ -4,19 +4,19 @@ Exceptions module.
 
 ## Base Classes
 
-- [Error](../incendium.exceptions.Error)
-- [JavaError](../incendium.exceptions.JavaError)
+- [Error](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.Error)
+- [JavaError](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.JavaError)
 
 ## Classes
 
-- [ApplicationError](../incendium.exceptions.ApplicationError)
-- [GatewayError](../incendium.exceptions.GatewayError)
-- [MSSQLError](../incendium.exceptions.MSSQLError)
-- [TagError](../incendium.exceptions.TagError)
+- [ApplicationError](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.ApplicationError)
+- [GatewayError](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.GatewayError)
+- [MSSQLError](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.MSSQLError)
+- [TagError](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.TagError)
 
 ## Functions
 
-- [incendium.exceptions.get_function_name](../incendium.exceptions.get_function_name)
+- [incendium.exceptions.get_function_name](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.get_function_name)
 
 ## Recommendations
 

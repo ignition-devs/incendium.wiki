@@ -25,5 +25,5 @@ Use [`incendium.time.get_timestamp`].
 
 See [code examples] in [`incendium.time.get_timestamp`].
 
-[code examples]: ../incendium.time.get_timestamp#code-examples
-[`incendium.time.get_timestamp`]: ../incendium.time.get_timestamp
+[code examples]: https://github.com/ignition-incendium/incendium/wiki/incendium.time.get_timestamp#code-examples
+[`incendium.time.get_timestamp`]: https://github.com/ignition-incendium/incendium/wiki/incendium.time.get_timestamp

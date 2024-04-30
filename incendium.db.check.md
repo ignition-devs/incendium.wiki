@@ -53,4 +53,4 @@ def can_edit(id_):
     return flag
 ```
 
-[`InParam`]: ../incendium.db.InParam
+[`InParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.InParam

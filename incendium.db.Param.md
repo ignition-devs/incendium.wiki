@@ -17,5 +17,5 @@ Args:
 While `Param` is publicly available, you should use its derived classes:
 [`InParam`], and [`OutParam`].
 
-[`InParam`]: ../incendium.db.InParam
-[`OutParam`]: ../incendium.db.OutParam
+[`InParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.InParam
+[`OutParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.OutParam

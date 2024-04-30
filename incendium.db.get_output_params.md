@@ -29,7 +29,7 @@ None.
 
 ## Code Examples
 
-The [`incendium.db.check`](../incendium.db.check) function is the best example of usage.
+The [`incendium.db.check`](https://github.com/ignition-incendium/incendium/wiki/incendium.db.check) function is the best example of usage.
 
 ```python
 import system.db
@@ -98,6 +98,6 @@ def save(transaction_id=None):
     return output_params["new_id"]
 ```
 
-[`InParam`]: ../incendium.db.InParam
-[`OutParam`]: ../incendium.db.OutParam
-[`o_execute_non_query`](../incendium.db.o_execute_non_query)
+[`InParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.InParam
+[`OutParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.OutParam
+[`o_execute_non_query`](https://github.com/ignition-incendium/incendium/wiki/incendium.db.o_execute_non_query)

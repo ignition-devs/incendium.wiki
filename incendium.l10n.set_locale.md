@@ -10,7 +10,7 @@ If none is configured, the default will be English (US).
 
 Args:
 
-- user ([`IncendiumUser`](../incendium.user.IncendiumUser)): The User.
+- user ([`IncendiumUser`](https://github.com/ignition-incendium/incendium/wiki/incendium.user.IncendiumUser)): The User.
 
 ## Recommendations
 

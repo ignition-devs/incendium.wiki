@@ -1,7 +1,7 @@
 # Description
 
 > [!WARNING]
-> Deprecated.
+> Deprecated since version 2024.5.0.
 
 Set the Locale to the user's default Language.
 

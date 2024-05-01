@@ -1,7 +1,7 @@
 # Description
 
 > [!WARNING]
-> Deprecated.
+> Deprecated since version 2024.5.0.
 
 Get the name of the function last called.
 

@@ -33,4 +33,4 @@ util.set_locale(_user)
 ```
 
 [`incendium.l10n.set_locale`]: https://github.com/ignition-incendium/incendium/wiki/incendium.l10n.set_locale
-[`IncendiumUser`](https://github.com/ignition-incendium/incendium/wiki/incendium.user.IncendiumUser)
+[`IncendiumUser`]: https://github.com/ignition-incendium/incendium/wiki/incendium.user.IncendiumUser

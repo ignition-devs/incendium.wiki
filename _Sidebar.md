@@ -2,10 +2,6 @@
 
 - [Home](https://github.com/ignition-incendium/incendium/wiki)
 
-### incendium Packages
-
-- [incendium.vision](https://github.com/ignition-incendium/incendium/wiki/incendium.vision)
-
 ### incendium Modules
 
 - [incendium.constants](https://github.com/ignition-incendium/incendium/wiki/incendium.constants)
@@ -18,4 +14,6 @@
 - [incendium.net](https://github.com/ignition-incendium/incendium/wiki/incendium.net)
 - [incendium.tag](https://github.com/ignition-incendium/incendium/wiki/incendium.tag)
 - [incendium.user](https://github.com/ignition-incendium/incendium/wiki/incendium.user)
-- [incendium.util](https://github.com/ignition-incendium/incendium/wiki/incendium.util)
+- [incendium.vision](https://github.com/ignition-incendium/incendium/wiki/incendium.vision)
+  - [incendium.vision.gui](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui)
+  - [incendium.vision.nav](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.nav)

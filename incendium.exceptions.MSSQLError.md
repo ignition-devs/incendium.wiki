@@ -12,7 +12,7 @@
 Args:
 
 - message (`str`): The error message.
-- inner_exception (`object`): The inner Exception. Optional. Defaults to `None`.
+- inner_exception (`Exception`): The inner Exception. Optional. Defaults to `None`.
 - cause (`str`): The cause of the Exception. Optional. Defaults to `None`.
 
 ## Recommendations

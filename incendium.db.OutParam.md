@@ -13,7 +13,7 @@ Class used for declaring OUTPUT parameters.
 
 Args:
 
-- name_or_index (`object`): Index (int starting at 1, not 0), or name (`str`).
+- name_or_index (`int` | `AnyStr`): Index (int starting at 1, not 0), or name (`AnyStr`).
 - type_code (`int`): Type code constant from `system.db`.
 
 ## Recommendations

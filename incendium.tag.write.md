@@ -10,8 +10,8 @@ Note that this function will block until the write operation is complete or time
 
 Args:
 
-- tag_path (`str`): The path of the tag to write to.
-- value (`object`): The value to write.
+- tag_path (`str`| `unicode`): The path of the tag to write to.
+- value (`Any`): The value to write.
 
 Returns:
 

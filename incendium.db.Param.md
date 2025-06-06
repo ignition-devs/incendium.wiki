@@ -8,9 +8,9 @@ Base class used for defining [IN|OUT]PUT parameters.
 
 Args:
 
-- name_or_index (`object`): Parameter name or index.
+- name_or_index (`int` | `AnyStr`): Parameter name or index.
 - type_code (`int`): Type code constant.
-- value (`object`): Value of type type_code.
+- value (`Any`): Value of type type_code.
 
 ## Recommendations
 

@@ -38,4 +38,4 @@ for user in users:
     print(user.Username)
 ```
 
-[`PyUser`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.39/com/inductiveautomation/ignition/common/user/PyUser.html
+[`PyUser`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.48/com/inductiveautomation/ignition/common/user/PyUser.html

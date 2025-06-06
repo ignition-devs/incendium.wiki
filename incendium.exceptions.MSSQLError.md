@@ -1,9 +1,9 @@
 # Class MSSQLError
 
-- [exceptions.BaseException]
-  - [exceptions.Exception]
-    - [incendium.exceptions.JavaError]
-      - incendium.exceptions.MSSQLError
+- [BaseException]
+  - [Exception]
+    - [JavaError]
+      - MSSQLError
 
 ## Syntax
 
@@ -57,7 +57,7 @@ def some_important_function():
         raise exceptions.MSSQLError(message, exc, exc.cause)
 ```
 
-[exceptions.BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
-[exceptions.Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
-[incendium.exceptions.JavaError]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.JavaError
+[BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
+[Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
+[JavaError]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.JavaError
 [recommendations]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions#recommendations

@@ -1,8 +1,8 @@
 # Class Error
 
-- [exceptions.BaseException]
-  - [exceptions.Exception]
-    - incendium.exceptions.Error
+- [BaseException]
+  - [Exception]
+    - Error
 
 ## Syntax
 
@@ -12,5 +12,5 @@ Args:
 
 - message (`str`): The error message.
 
-[exceptions.BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
-[exceptions.Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
+[BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
+[Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception

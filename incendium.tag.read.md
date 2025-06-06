@@ -30,4 +30,4 @@ qv = _tag.read("[default]EastSection/ValveG/HOA_bit")
 _gui.info("The value is {}".format(qv.value))
 ```
 
-[`BasicQualifiedValue`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.39/com/inductiveautomation/ignition/common/model/values/BasicQualifiedValue.html
+[`BasicQualifiedValue`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.48/com/inductiveautomation/ignition/common/model/values/BasicQualifiedValue.html

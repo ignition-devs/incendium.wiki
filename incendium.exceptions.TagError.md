@@ -1,9 +1,9 @@
 # Class TagError
 
-- [exceptions.BaseException]
-  - [exceptions.Exception]
-    - [incendium.exceptions.Error]
-      - incendium.exceptions.TagError
+- [BaseException]
+  - [Exception]
+    - [Error]
+      - TagError
 
 ## Syntax
 
@@ -35,6 +35,6 @@ def write_tags():
         raise TagError("Error writing to one or more tags.")
 ```
 
-[exceptions.BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
-[exceptions.Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
-[incendium.exceptions.Error]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.Error
+[BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
+[Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
+[Error]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.Error

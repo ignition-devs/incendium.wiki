@@ -1,8 +1,8 @@
 # Class JavaError
 
-- [exceptions.BaseException]
-  - [exceptions.Exception]
-    - incendium.exceptions.JavaError
+- [BaseException]
+  - [Exception]
+    - JavaError
 
 ## Syntax
 
@@ -16,6 +16,6 @@ Args:
 - remove_substring (`str`): The substring to be removed from message. Optional.
   Defaults to `None`.
 
-[exceptions.BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
-[exceptions.Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
+[BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
+[Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
 [`Throwable`]: https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html

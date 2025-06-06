@@ -1,9 +1,9 @@
 # Class ApplicationError
 
-- [exceptions.BaseException]
-  - [exceptions.Exception]
-    - [incendium.exceptions.JavaError]
-      - incendium.exceptions.ApplicationError
+- [BaseException]
+  - [Exception]
+    - [JavaError]
+      - ApplicationError
 
 ## Syntax
 
@@ -66,8 +66,8 @@ def some_important_function():
         raise ApplicationError(message, exc)
 ```
 
-[exceptions.BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
-[exceptions.Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
-[incendium.exceptions.JavaError]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.JavaError
+[BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
+[Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
+[JavaError]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.JavaError
 [recommendations]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions#recommendations
 [`Throwable`]: https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html

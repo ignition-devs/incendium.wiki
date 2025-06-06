@@ -1,7 +1,7 @@
 # Class InParam
 
-- [incendium.db.Param]
-  - incendium.db.InParam
+- [Param]
+  - InParam
 
 ## Description
 
@@ -26,4 +26,4 @@ Create a `list` of `InParam` when calling `incendium.db` functions.
 See [`incendium.db.execute_non_query`].
 
 [`incendium.db.execute_non_query`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.execute_non_query
-[incendium.db.Param]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.Param
+[Param]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.Param

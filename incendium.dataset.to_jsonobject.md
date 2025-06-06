@@ -12,7 +12,7 @@ Args:
 
 Returns:
 
-- list[dict]: The Dataset as a Python object.
+- list[`dict`]: The Dataset as a Python object.
 
 ## Note
 
@@ -63,4 +63,4 @@ Output:
 [{u'Timezone': u'CST', u'Dataset': [{u'id_': 1, u'value': u'one'}, {u'id_': 2, u'value': u'two'}], u'City': u'\u5317\u4eac\u5e02', u'Population': 21542000, u'GMTOffset': 8}, {u'Timezone': u'CET', u'Dataset': None, u'City': u'\u010cern\xe1 Hora', u'Population': 2100, u'GMTOffset': 1}, {u'Timezone': u'BRT', u'Dataset': None, u'City': u'Jundia\xed', u'Population': 423006, u'GMTOffset': -3}, {u'Timezone': u'EST', u'Dataset': None, u'City': u'New York', u'Population': 8336817, u'GMTOffset': -5}, {u'Timezone': u'MST', u'Dataset': None, u'City': u'Mazatl\xe1n', u'Population': 502547, u'GMTOffset': -7}]
 ```
 
-[`Dataset`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.39/com/inductiveautomation/ignition/common/Dataset.html
+[`Dataset`]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.48/com/inductiveautomation/ignition/common/Dataset.html

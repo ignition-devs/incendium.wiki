@@ -10,7 +10,7 @@ If none is configured, the default will be English (US).
 
 Args:
 
-- user ([`IncendiumUser`](https://github.com/ignition-incendium/incendium/wiki/incendium.user.IncendiumUser)): The User.
+- user ([`IncendiumUser`]): The User.
 
 ## Recommendations
 
@@ -28,3 +28,5 @@ _user = user.get_user(user_source="AD-Internal_Auth", failover="DB_Auth")
 # Set locale.
 l10n.set_locale(_user)
 ```
+
+[`IncendiumUser`]: https://github.com/ignition-incendium/incendium/wiki/incendium.user.IncendiumUser

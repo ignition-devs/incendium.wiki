@@ -1,9 +1,9 @@
 # Class GatewayError
 
-- [exceptions.BaseException]
-  - [exceptions.Exception]
-    - [incendium.exceptions.JavaError]
-      - incendium.exceptions.GatewayError
+- [BaseException]
+  - [Exception]
+    - [JavaError]
+      - GatewayError
 
 ## Syntax
 
@@ -57,8 +57,8 @@ def some_important_function():
         raise exceptions.GatewayError(message, exc, exc.cause)
 ```
 
-[exceptions.BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
-[exceptions.Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
-[incendium.exceptions.JavaError]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.JavaError
+[BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
+[Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
+[JavaError]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.JavaError
 [recommendations]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions#recommendations
 [`Throwable`]: https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Throwable.html

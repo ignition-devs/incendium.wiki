@@ -92,6 +92,5 @@ def insert():
     return update_count, output_params
 ```
 
-
 [`InParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.InParam
 [`OutParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.OutParam

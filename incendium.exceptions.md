@@ -16,7 +16,7 @@ Exceptions module.
 
 ## Functions
 
-- [incendium.exceptions.get_function_name](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.get_function_name)
+- [get_function_name](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.get_function_name)
 
 ## Recommendations
 

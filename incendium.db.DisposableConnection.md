@@ -1,7 +1,7 @@
 # Class DisposableConnection
 
 - [object]
-  - incendium.db.DisposableConnection
+  - DisposableConnection
 
 ## Description
 

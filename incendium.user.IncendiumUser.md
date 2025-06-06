@@ -33,6 +33,6 @@ Args:
 - get_user_first_name
 - get_user_last_name
 
-[ContactInfo]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.39/com/inductiveautomation/ignition/common/user/ContactInfo.html
+[ContactInfo]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.48/com/inductiveautomation/ignition/common/user/ContactInfo.html
 [object]: https://docs.python.org/2/reference/datamodel.html#index-0
-[PyUser]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.39/com/inductiveautomation/ignition/common/user/PyUser.html
+[PyUser]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.48/com/inductiveautomation/ignition/common/user/PyUser.html

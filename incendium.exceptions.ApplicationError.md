@@ -41,7 +41,7 @@ And the `some_important_function` would look like this:
 ```python
 import traceback
 
-from incendium import constants, util
+from incendium import constants, exceptions
 from incendium.exceptions import ApplicationError
 from java.lang import Exception as JavaException
 
@@ -53,14 +53,14 @@ def some_important_function():
         pass
     except JavaException as exc:
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
-            util.get_function_name(),
+            exceptions.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
             exc.cause,
         )
         raise ApplicationError(message, exc, exc.cause)
     except (IndexError, KeyError) as exc:
         message = constants.UNEXPECTED_ERROR.format(
-            util.get_function_name(),
+            exceptions.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
         )
         raise ApplicationError(message, exc)

@@ -24,12 +24,11 @@ None.
 Client Startup Script
 
 ```python
-from incendium import user as _user
-from incendium import util as _util
+from incendium import l10n, user
 
 # Set Locale
-current_user = _user.get_user("User Source", "Failover Source")
-_util.set_locale(current_user)
+current_user = user.get_user("User Source", "Failover Source")
+l10n.set_locale(current_user)
 ```
 
 [`IncendiumUser`]: https://github.com/ignition-incendium/incendium/wiki/incendium.user.IncendiumUser

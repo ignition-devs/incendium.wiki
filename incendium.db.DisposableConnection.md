@@ -35,7 +35,7 @@ Executing a query using `system.db`.
 import traceback
 
 import system.db
-from incendium import constants, util
+from incendium import constants, exceptions
 from incendium.db import DisposableConnection
 from incendium.exceptions import ApplicationError
 from java.lang import Exception as JavaException
@@ -48,13 +48,13 @@ def some_function():
             result = system.db.runQuery("SELECT * FROM [table]", conn.database)
     except IOError as exc:
         message = constants.UNEXPECTED_ERROR.format(
-            util.get_function_name(),
+            exceptions.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
         )
         raise ApplicationError(message, exc)
     except JavaException as exc:
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
-            util.get_function_name(),
+            exceptions.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
             exc.cause,
         )
@@ -70,7 +70,7 @@ import traceback
 
 import incendium.db
 import system.db
-from incendium import constants, util
+from incendium import constants, exceptions
 from incendium.db import DisposableConnection, InParam
 from incendium.exceptions import ApplicationError
 from java.lang import Exception as JavaException
@@ -85,13 +85,13 @@ def some_function():
             )
     except IOError as exc:
         message = constants.UNEXPECTED_ERROR.format(
-            util.get_function_name(),
+            exceptions.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
         )
         raise ApplicationError(message, exc)
     except JavaException as exc:
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
-            util.get_function_name(),
+            exceptions.get_function_name(),
             "\n".join(traceback.format_exc().splitlines()),
             exc.cause,
         )

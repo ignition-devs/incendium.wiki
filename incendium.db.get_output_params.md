@@ -90,7 +90,7 @@ def save(transaction_id=None):
 
     output_params = db.get_output_params(
         "schema.stored_procedure",
-        transaction=transaction_id,
+        transaction_id=transaction_id,
         output=output,
         params=params,
     )

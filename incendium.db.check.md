@@ -27,7 +27,7 @@ Returns:
 import traceback
 
 import system.db
-from incendium import constants, db, util
+from incendium import constants, db, exceptions
 from incendium.db import InParam
 from incendium.vision import gui
 from java.lang import Exception as JavaException
@@ -41,10 +41,10 @@ def can_edit(id_):
         flag = db.check("schema.stored_procedure", params=params)
     except JavaException as exc:
         # system.db functions throw java.lang.Exception
-        # Display error message using incendium.util.error.
+        # Display error message using incendium.vision.gui.error.
         gui.error(
             constants.UNEXPECTED_ERROR_CAUSED_BY.format(
-                util.get_function_name(),  # Function's name.
+                exceptions.get_function_name(),  # Function's name.
                 "\n".join(traceback.format_exc().splitlines()),  # Preserved traceback.
                 exc.cause,
             )

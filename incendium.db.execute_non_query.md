@@ -37,15 +37,13 @@ import traceback
 
 import system.date
 import system.db
-from incendium import constants, db, exceptions, util
-from incendium.db import InParam
+from incendium import constants, db, exceptions
+from incendium.db import InParam, TransactionManager
+from incendium.exceptions import ApplicationError
 from java.lang import Exception as JavaException
 
 
 def insert():
-    # Initialize variables.
-    transaction_id = system.db.beginTransaction(timeout=30000)
-
     try:
         # Build params.
         params = [
@@ -58,33 +56,23 @@ def insert():
         # Call stored procedure.
         # TODO: Do something with the update_count value returned by
         # execute_non_query
-        update_count = db.execute_non_query(
-            "schema.stored_procedure",
-            transaction=transaction_id,
-            params=params,
-        )
+        with TransactionManager(timeout=3000) as tx:
+            update_count = db.execute_non_query(
+                "schema.stored_procedure",
+                transaction_id=tx.transaction_id,
+                params=params,
+            )
     except JavaException as exc:
         # system.db functions throw java.lang.Exception
-        # Rollback transaction.
-        system.db.rollbackTransaction(transaction_id)
         # Get error message to raise ApplicationError.
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
-            util.get_function_name(),  # Function's name.
+            exceptions.get_function_name(),  # Function's name.
             "\n".join(traceback.format_exc().splitlines()),  # Preserved traceback.
             exc.cause,
         )
         # Raise ApplicationError.
-        raise exceptions.ApplicationError(
-            message, exc, exc.cause
-        )  # Handle this at the event calling this function.
-    else:
-        # Commit transaction.
-        system.db.commitTransaction(transaction_id)
-    finally:
-        # Close transaction.
-        system.db.closeTransaction(transaction_id)
-
-    return update_count
+        # Handle this at the event calling this function.
+        raise ApplicationError(message, exc, exc.cause)
 ```
 
 [`InParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.InParam

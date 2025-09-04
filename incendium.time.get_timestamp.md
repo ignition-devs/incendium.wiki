@@ -7,7 +7,7 @@ Get timestamp in "hh:mm:ss" format.
 
 ## Syntax
 
-### incendium.util.get_timestamp(value)
+### incendium.time.get_timestamp(value)
 
 Args:
 
@@ -27,8 +27,8 @@ None.
 ```python
 from __future__ import print_function
 
-import incendium.util
+import incendium.time
 
-print(incendium.util.get_timestamp(10942))
+print(incendium.time.get_timestamp(10942))
 # This prints "03:02:22"
 ```

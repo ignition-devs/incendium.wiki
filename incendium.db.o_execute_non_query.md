@@ -40,7 +40,7 @@ import traceback
 
 import system.date
 import system.db
-from incendium import constants, db, exceptions, util
+from incendium import constants, db, exceptions
 from incendium.db import InParam, OutParam
 from java.lang import Exception as JavaException
 
@@ -65,7 +65,7 @@ def insert():
         update_count, output_params = db.o_execute_non_query(
             "schema.stored_procedure",
             out_params=out_params,
-            transaction=transaction_id,
+            transaction_id=transaction_id,
             in_params=in_params,
         )
     except JavaException as exc:
@@ -74,7 +74,7 @@ def insert():
         system.db.rollbackTransaction(transaction_id)
         # Get error message to raise ApplicationError.
         message = constants.UNEXPECTED_ERROR_CAUSED_BY.format(
-            util.get_function_name(),  # Function's name.
+            exceptions.get_function_name(),  # Function's name.
             "\n".join(traceback.format_exc().splitlines()),  # Preserved traceback.
             exc.cause,
         )

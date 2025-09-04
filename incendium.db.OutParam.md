@@ -1,6 +1,6 @@
 # Class OutParam
 
-- [_Param](https://github.com/ignition-incendium/incendium/wiki/incendium.db._Param)
+- [_Param]
   - OutParam
 
 ## Description
@@ -25,3 +25,4 @@ Create a `list` of `OutParam` when calling `incendium.db` functions.
 See [`incendium.db.get_output_params`].
 
 [`incendium.db.get_output_params`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.get_output_params
+[_Param]: https://github.com/ignition-incendium/incendium/wiki/incendium.db._Param

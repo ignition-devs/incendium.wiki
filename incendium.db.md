@@ -9,7 +9,6 @@ queries, and prepared statements, please refer to Ignition's
 - [DisposableConnection](https://github.com/ignition-incendium/incendium/wiki/incendium.db.DisposableConnection)
 - [InParam](https://github.com/ignition-incendium/incendium/wiki/incendium.db.InParam)
 - [OutParam](https://github.com/ignition-incendium/incendium/wiki/incendium.db.OutParam)
-- [Param](https://github.com/ignition-incendium/incendium/wiki/incendium.db.Param)
 
 ## Functions
 

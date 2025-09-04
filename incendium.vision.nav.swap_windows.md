@@ -31,5 +31,7 @@ from incendium.vision import nav
 # From: "Path/To/From/Window"
 # To: "Path/To/Window"
 
-nav.swap_windows("Path/To/From/Window", "https://github.com/ignition-incendium/incendium/wiki/Window")
+nav.swap_windows(
+    "Path/To/From/Window", "https://github.com/ignition-incendium/incendium/wiki/Window"
+)
 ```

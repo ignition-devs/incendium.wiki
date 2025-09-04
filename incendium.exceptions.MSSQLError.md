@@ -12,7 +12,7 @@
 Args:
 
 - message (`str`): The error message.
-- inner_exception (`Exception`): The inner Exception. Optional. Defaults to `None`.
+- inner_exception ([`InnerException`]): The inner Exception. Optional. Defaults to `None`.
 - cause (`str`): The cause of the Exception. Optional. Defaults to `None`.
 
 ## Recommendations
@@ -59,5 +59,6 @@ def some_important_function():
 
 [BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
 [Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
+[`InnerException`]: https://github.com/ignition-devs/incendium/wiki/incendium.helper.types#innerexception
 [JavaError]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.JavaError
 [recommendations]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions#recommendations

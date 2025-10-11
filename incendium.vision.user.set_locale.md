@@ -6,7 +6,7 @@ If none is configured, the default will be English (US).
 
 ## Syntax
 
-### incendium.l10n.set_locale(user)
+### incendium.vision.user.set_locale(user)
 
 Args:
 
@@ -21,12 +21,12 @@ None.
 Client Startup Script.
 
 ```python
-from incendium import l10n, user
+from incendium import user
 
 # Get user.
 _user = user.get_user(user_source="AD-Internal_Auth", failover="DB_Auth")
 # Set locale.
-l10n.set_locale(_user)
+user.set_locale(_user)
 ```
 
-[`IncendiumUser`]: https://github.com/ignition-incendium/incendium/wiki/incendium.user.IncendiumUser
+[`IncendiumUser`]: https://github.com/ignition-incendium/incendium/wiki/incendium.vision.user.IncendiumUser

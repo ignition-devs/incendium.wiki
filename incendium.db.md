@@ -21,4 +21,4 @@ queries, and prepared statements, please refer to Ignition's
 - [o_execute_non_query](https://github.com/ignition-incendium/incendium/wiki/incendium.db.o_execute_non_query)
 - [o_get_data](https://github.com/ignition-incendium/incendium/wiki/incendium.db.o_get_data)
 
-[Click here for details]: https://docs.inductiveautomation.com/docs/8.1/appendix/scripting-functions/system-db
+[Click here for details]: https://docs.inductiveautomation.com/docs/8.3/appendix/scripting-functions/system-db

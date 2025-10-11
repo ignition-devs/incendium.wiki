@@ -4,7 +4,7 @@ Get the User's Email address(es).
 
 ## Syntax
 
-### incendium.user.get_user_email_address([user_source], [failover])
+### incendium.vision.user.get_user_email_address([user_source], [failover])
 
 Args:
 

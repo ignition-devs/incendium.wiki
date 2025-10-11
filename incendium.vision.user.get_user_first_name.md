@@ -4,7 +4,7 @@ Get the User's first name.
 
 ## Syntax
 
-### incendium.user.get_user_first_name([user_source], [failover])
+### incendium.vision.user.get_user_first_name([user_source], [failover])
 
 Args:
 

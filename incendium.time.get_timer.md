@@ -44,4 +44,4 @@ runScript("app.time.get_timer", 1000, {Starting Date})
 ```
 
 [Date]: https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/time/Date.html
-[`runScript`]: https://docs.inductiveautomation.com/docs/8.1/appendix/expression-functions/advanced/runScript
+[`runScript`]: https://docs.inductiveautomation.com/docs/8.3/appendix/expression-functions/advanced/runScript

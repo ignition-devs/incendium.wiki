@@ -1,7 +1,7 @@
 # Class IncendiumUser
 
 - [object]
-  - incendium.user.IncendiumUser
+  - incendium.vision.user.IncendiumUser
 
 ## Description
 
@@ -24,6 +24,7 @@ Args:
 - last_name (`str`): User's last name.
 - locale (`str`): User's preferred language.
 - roles (`list`[`str`]): A list of roles for this User.
+- username (`str`): User's username.
 
 ## Methods
 

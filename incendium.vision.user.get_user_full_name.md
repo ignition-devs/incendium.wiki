@@ -4,7 +4,7 @@ Get the User's full name.
 
 ## Syntax
 
-### incendium.user.get_user_full_name([user_source], [failover])
+### incendium.vision.user.get_user_full_name([user_source], [failover])
 
 Args:
 

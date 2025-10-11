@@ -11,10 +11,9 @@ This is a package that extends and wraps some of Ignition [System Functions].
 - [exceptions](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions)
 - [gui](https://github.com/ignition-incendium/incendium/wiki/incendium.gui)
 - [helper.types](https://github.com/ignition-incendium/incendium/wiki/incendium.helper.types)
-- [l10n](https://github.com/ignition-incendium/incendium/wiki/incendium.l10n)
 - [net](https://github.com/ignition-incendium/incendium/wiki/incendium.net)
 - [tag](https://github.com/ignition-incendium/incendium/wiki/incendium.tag)
-- [user](https://github.com/ignition-incendium/incendium/wiki/incendium.user)
+- [time](https://github.com/ignition-incendium/incendium/wiki/incendium.time)
 - [vision](https://github.com/ignition-incendium/incendium/wiki/incendium.vision)
 
-[System Functions]: https://docs.inductiveautomation.com/docs/8.1/appendix/scripting-functions
+[System Functions]: https://docs.inductiveautomation.com/docs/8.3/appendix/scripting-functions

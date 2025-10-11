@@ -4,7 +4,7 @@ Get a list of email addresses from a User Source.
 
 ## Syntax
 
-### incendium.user.get_emails([user_source], [filter_role])
+### incendium.vision.user.get_emails([user_source], [filter_role])
 
 Args:
 

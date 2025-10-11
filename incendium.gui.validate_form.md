@@ -81,6 +81,6 @@ else:
     incendium.vision.gui.info(FORM_ERROR, ERROR_WINDOW_TITLE, error_message)
 ```
 
-[Table]: https://docs.inductiveautomation.com/docs/8.1/appendix/components/vision-components/tables/table
-[Power Table]: https://docs.inductiveautomation.com/docs/8.1/appendix/components/vision-components/tables/power-table
-[Container]: https://docs.inductiveautomation.com/docs/8.1/appendix/components/vision-components/containers/container
+[Table]: https://docs.inductiveautomation.com/docs/8.3/appendix/components/vision-components/tables/table
+[Power Table]: https://docs.inductiveautomation.com/docs/8.3/appendix/components/vision-components/tables/power-table
+[Container]: https://docs.inductiveautomation.com/docs/8.3/appendix/components/vision-components/containers/container

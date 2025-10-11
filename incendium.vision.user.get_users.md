@@ -4,7 +4,7 @@ Get a list of PyUser objects from a User Source filtered by role.
 
 ## Syntax
 
-### incendium.user.get_user(user_source, [failover])
+### incendium.vision.user.get_user(user_source, [failover])
 
 Args:
 

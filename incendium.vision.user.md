@@ -14,3 +14,4 @@ User module.
 - [get_user_first_name](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.user.get_user_first_name)
 - [get_user_full_name](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.user.get_user_full_name)
 - [get_users](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.user.get_users)
+- [set_locale](https://github.com/ignition-devs/incendium/wiki/incendium.vision.user.set_locale)

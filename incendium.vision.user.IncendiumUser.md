@@ -24,15 +24,7 @@ Args:
 - last_name (`str`): User's last name.
 - locale (`str`): User's preferred language.
 - roles (`list`[`str`]): A list of roles for this User.
-- username (`str`): User's username.
-
-## Methods
-
-- get_emails
-- get_user
-- get_user_email_address
-- get_user_first_name
-- get_user_last_name
+- username (`str`): User's
 
 [ContactInfo]: https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.48/com/inductiveautomation/ignition/common/user/ContactInfo.html
 [object]: https://docs.python.org/2/reference/datamodel.html#index-0

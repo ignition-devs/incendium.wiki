@@ -24,7 +24,7 @@ None.
 Client Startup Script
 
 ```python
-from incendium import user
+from incendium.vision import user
 
 # Set Locale
 current_user = user.get_user("User Source", "Failover Source")

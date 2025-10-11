@@ -29,7 +29,7 @@ Client Startup Script
 ```python
 from __future__ import print_function
 
-from incendium import user as _user
+from incendium.vision import user as _user
 
 # Print all users
 users = _user.get_users("User Source", "Failover Source")

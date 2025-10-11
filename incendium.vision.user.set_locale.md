@@ -21,7 +21,7 @@ None.
 Client Startup Script.
 
 ```python
-from incendium import user
+from incendium.vision import user
 
 # Get user.
 _user = user.get_user(user_source="AD-Internal_Auth", failover="DB_Auth")

@@ -25,7 +25,7 @@ None.
 ## Code Examples
 
 ```python
-from incendium import user as _user
+from incendium.vision import user as _user
 
 
 def get_supervisors_emails():

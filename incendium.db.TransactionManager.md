@@ -31,3 +31,4 @@ Args:
 See [`incendium.db.execute_non_query`].
 
 [`incendium.db.execute_non_query`]: incendium.db.execute_non_query#code-examples
+[object]: https://docs.python.org/2/reference/datamodel.html#index-0

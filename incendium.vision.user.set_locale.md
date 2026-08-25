@@ -29,4 +29,4 @@ _user = user.get_user(user_source="AD-Internal_Auth", failover="DB_Auth")
 user.set_locale(_user)
 ```
 
-[`IncendiumUser`]: https://github.com/ignition-incendium/incendium/wiki/incendium.vision.user.IncendiumUser
+[`IncendiumUser`]: incendium.vision.user.IncendiumUser

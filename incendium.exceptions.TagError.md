@@ -37,4 +37,4 @@ def write_tags():
 
 [BaseException]: https://docs.python.org/2/library/exceptions.html#exceptions.BaseException
 [Exception]: https://docs.python.org/2/library/exceptions.html#exceptions.Exception
-[Error]: https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions.Error
+[Error]: incendium.exceptions.Error

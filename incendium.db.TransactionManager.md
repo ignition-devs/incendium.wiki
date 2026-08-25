@@ -30,4 +30,4 @@ Args:
 
 See [`incendium.db.execute_non_query`].
 
-[`incendium.db.execute_non_query`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.execute_non_query#code-examples
+[`incendium.db.execute_non_query`]: incendium.db.execute_non_query#code-examples

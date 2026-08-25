@@ -31,4 +31,4 @@ current_user = user.get_user("User Source", "Failover Source")
 user.set_locale(current_user)
 ```
 
-[`IncendiumUser`]: https://github.com/ignition-incendium/incendium/wiki/incendium.vision.user.IncendiumUser
+[`IncendiumUser`]: incendium.vision.user.IncendiumUser

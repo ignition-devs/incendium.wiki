@@ -25,5 +25,5 @@ Create a `list` of `InParam` when calling `incendium.db` functions.
 
 See [`incendium.db.execute_non_query`].
 
-[`incendium.db.execute_non_query`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.execute_non_query
+[`incendium.db.execute_non_query`]: incendium.db.execute_non_query
 [object]: https://docs.python.org/2/reference/datamodel.html#index-0

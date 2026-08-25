@@ -1,8 +1,8 @@
 # Description
 
-Time module.
+Timer and timestamp utilities for performance measurement and logging.
 
 ## Functions
 
-- [get_timer](https://github.com/ignition-incendium/incendium/wiki/incendium.time.get_timer)
-- [get_timestamp](https://github.com/ignition-incendium/incendium/wiki/incendium.time.get_timestamp)
+- [get_timer](incendium.time.get_timer)
+- [get_timestamp](incendium.time.get_timestamp)

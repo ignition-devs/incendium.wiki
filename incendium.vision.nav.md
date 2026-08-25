@@ -1,8 +1,8 @@
 # Description
 
-incendium Navigation module.
+Window navigation utilities for swapping between Vision windows.
 
 ## Functions
 
-- [swap_to](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.nav.swap_to)
-- [swap_windows](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.nav.swap_windows)
+- [swap_to](incendium.vision.nav.swap_to)
+- [swap_windows](incendium.vision.nav.swap_windows)

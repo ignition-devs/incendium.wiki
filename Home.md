@@ -1,19 +1,56 @@
-# Description
+# incendium
 
-This is a package that extends and wraps some of Ignition [System Functions].
+A Python package that extends and wraps [Ignition System Functions][System Functions].
+
+## Getting Started
+
+Install `incendium` via pip using Python 2 or Jython:
+
+1. Run `python2 -m pip install incendium` or `jython -m pip install incendium`
+1. Copy the incendium directory and typing.py from `$JYTHON_OR_PYTHON2_HOME/Lib/site-packages` to `$IGNITION_DIR/user-lib/pylib/site-packages`
+1. Done
+
+Then import the module you need:
+
+```python
+from incendium import db, tag, time
+```
 
 ## Modules
 
-- [constants](https://github.com/ignition-incendium/incendium/wiki/incendium.constants)
-- [dataset](https://github.com/ignition-incendium/incendium/wiki/incendium.dataset)
-- [date](https://github.com/ignition-incendium/incendium/wiki/incendium.date)
-- [db](https://github.com/ignition-incendium/incendium/wiki/incendium.db)
-- [exceptions](https://github.com/ignition-incendium/incendium/wiki/incendium.exceptions)
-- [gui](https://github.com/ignition-incendium/incendium/wiki/incendium.gui)
-- [helper.types](https://github.com/ignition-incendium/incendium/wiki/incendium.helper.types)
-- [net](https://github.com/ignition-incendium/incendium/wiki/incendium.net)
-- [tag](https://github.com/ignition-incendium/incendium/wiki/incendium.tag)
-- [time](https://github.com/ignition-incendium/incendium/wiki/incendium.time)
-- [vision](https://github.com/ignition-incendium/incendium/wiki/incendium.vision)
+### Database & Data
+
+- [db](incendium.db) - Stored procedure execution and database utilities
+- [dataset](incendium.dataset) - Dataset conversion (JSON, XML, dicts)
+
+### Tag
+
+- [tag](incendium.tag) - Tag read/write helpers
+
+### Time & Date
+
+- [date](incendium.date) - Date comparison and month boundary helpers
+- [time](incendium.time) - Timer and timestamp utilities
+
+### Vision
+
+- [vision](incendium.vision) - SCADA visualization module
+  - [gui](incendium.vision.gui) - Dialogs, authentication, and cursor constants
+  - [nav](incendium.vision.nav) - Window navigation and swapping
+  - [user](incendium.vision.user) - User queries and session management
+
+### UI
+
+- [gui](incendium.gui) - Shared form validation utilities
+
+### Communication
+
+- [net](incendium.net) - Email helpers
+
+### Core
+
+- [constants](incendium.constants) - String literals and package constants
+- [exceptions](incendium.exceptions) - Custom exception classes
+- [helper.types](incendium.helper.types) - Type aliases for annotations
 
 [System Functions]: https://docs.inductiveautomation.com/docs/8.3/appendix/scripting-functions

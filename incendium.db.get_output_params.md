@@ -98,7 +98,7 @@ def save(transaction_id=None):
     return output_params["new_id"]
 ```
 
-[`InParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.InParam
-[`OutParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.OutParam
-[`incendium.db.check`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.check
-[`o_execute_non_query`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.o_execute_non_query
+[`InParam`]: incendium.db.InParam
+[`OutParam`]: incendium.db.OutParam
+[`incendium.db.check`]: incendium.db.check
+[`o_execute_non_query`]: incendium.db.o_execute_non_query

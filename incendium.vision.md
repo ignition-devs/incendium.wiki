@@ -5,6 +5,6 @@ access to real-time and historical data on your HMIs and dashboard screens.
 
 ## Submodules
 
-- [gui](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui)
-- [nav](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.nav)
-- [user](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.user)
+- [gui](incendium.vision.gui)
+- [nav](incendium.vision.nav)
+- [user](incendium.vision.user)

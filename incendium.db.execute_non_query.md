@@ -75,4 +75,4 @@ def insert():
         raise ApplicationError(message, exc, exc.cause)
 ```
 
-[`InParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.InParam
+[`InParam`]: incendium.db.InParam

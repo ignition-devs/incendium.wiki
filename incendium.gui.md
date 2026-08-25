@@ -1,7 +1,7 @@
 # Description
 
-GUI module.
+Shared GUI utilities for form validation across Vision and Perspective projects.
 
 ## Functions
 
-- [validate_form](https://github.com/ignition-incendium/incendium/wiki/incendium.gui.validate_form)
+- [validate_form](incendium.gui.validate_form)

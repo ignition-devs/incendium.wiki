@@ -24,5 +24,5 @@ Create a `list` of `OutParam` when calling `incendium.db` functions.
 
 See [`incendium.db.get_output_params`].
 
-[`incendium.db.get_output_params`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.get_output_params
+[`incendium.db.get_output_params`]: incendium.db.get_output_params
 [object]: https://docs.python.org/2/reference/datamodel.html#index-0

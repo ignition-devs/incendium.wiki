@@ -1,6 +1,6 @@
 # Description
 
-incendium GUI module.
+Vision-specific GUI helpers for dialogs, authentication, and cursor management.
 
 ## Constants
 
@@ -21,10 +21,10 @@ incendium GUI module.
 
 ## Functions
 
-- [authentication](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.authentication)
-- [authorization](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.authorization)
-- [confirm](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.confirm)
-- [error](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.error)
-- [info](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.info)
-- [input](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.input)
-- [warning](https://github.com/ignition-incendium/incendium/wiki/incendium.vision.gui.warning)
+- [authentication](incendium.vision.gui.authentication)
+- [authorization](incendium.vision.gui.authorization)
+- [confirm](incendium.vision.gui.confirm)
+- [error](incendium.vision.gui.error)
+- [info](incendium.vision.gui.info)
+- [input](incendium.vision.gui.input)
+- [warning](incendium.vision.gui.warning)

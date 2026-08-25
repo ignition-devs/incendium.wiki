@@ -1,9 +1,9 @@
 # Description
 
-Date module.
+Date manipulation utilities for comparing dates and extracting month boundaries.
 
 ## Functions
 
-- [compare](https://github.com/ignition-incendium/incendium/wiki/incendium.date.compare)
-- [get_first_day_of_month](https://github.com/ignition-incendium/incendium/wiki/incendium.date.get_first_day_of_month)
-- [get_last_day_of_month](https://github.com/ignition-incendium/incendium/wiki/incendium.date.get_last_day_of_month)
+- [compare](incendium.date.compare)
+- [get_first_day_of_month](incendium.date.get_first_day_of_month)
+- [get_last_day_of_month](incendium.date.get_last_day_of_month)

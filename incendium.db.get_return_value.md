@@ -65,6 +65,6 @@ def check_state():
         print(repr(exc))
 ```
 
-[`InParam`]: https://github.com/ignition-incendium/incendium/wiki/incendium.db.InParam
+[`InParam`]: incendium.db.InParam
 [Return Types]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/return-transact-sql?view=sql-server-2022#return-types
 [Returning status codes]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/return-transact-sql?view=sql-server-2022#b-returning-status-codes

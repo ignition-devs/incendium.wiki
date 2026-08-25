@@ -1,8 +1,8 @@
 # Description
 
-Tag module.
+Tag read and write helpers that extend Ignition's built-in `system.tag` functions.
 
 ## Functions
 
-- [read](https://github.com/ignition-incendium/incendium/wiki/incendium.tag.read)
-- [write](https://github.com/ignition-incendium/incendium/wiki/incendium.tag.write)
+- [read](incendium.tag.read)
+- [write](incendium.tag.write)

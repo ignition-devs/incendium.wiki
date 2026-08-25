@@ -1,5 +1,3 @@
 # Description
 
-incendium Constants module.
-
-The main purpose of this module is to hold all string literals, and constants used.
+String literals and constants used throughout the incendium package.

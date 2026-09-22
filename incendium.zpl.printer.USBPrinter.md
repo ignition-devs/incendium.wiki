@@ -1,0 +1,36 @@
+# Class USBPrinter
+
+- [object]
+  - [Printer]
+    - [FilePrinter]
+      - USBPrinter
+
+## Description
+
+A printer connected over USB.
+
+The [ZPL II job] is written to the configured port using a
+`java.io.PrintStream` wrapping a `java.io.FileOutputStream`, and the stream is
+always closed afterward.
+
+## Syntax
+
+### USBPrinter([port])
+
+Args:
+
+- port (`str`): The USB/COM port name. Defaults to `COM1`.
+
+## Code Examples
+
+```python
+from incendium.zpl import printer
+
+usb_printer = printer.USBPrinter("USB001")
+usb_printer.send_job(zpl_code)
+```
+
+[FilePrinter]: incendium.zpl.printer.FilePrinter
+[Printer]: incendium.zpl.printer.Printer
+[ZPL II job]: https://en.wikipedia.org/wiki/ZPL_(Zebra_Programming_Language)
+[object]: https://docs.python.org/2/reference/datamodel.html#index-0

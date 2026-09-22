@@ -18,6 +18,16 @@ from incendium import db, tag, time
 
 ## Modules
 
+### Core
+
+- [constants](incendium.constants) - String literals and package constants
+- [exceptions](incendium.exceptions) - Custom exception classes
+- [helper.types](incendium.helper.types) - Type aliases for annotations
+
+### Communication
+
+- [net](incendium.net) - Email helpers
+
 ### Database & Data
 
 - [db](incendium.db) - Stored procedure execution and database utilities
@@ -32,6 +42,10 @@ from incendium import db, tag, time
 - [date](incendium.date) - Date comparison and month boundary helpers
 - [time](incendium.time) - Timer and timestamp utilities
 
+### UI
+
+- [gui](incendium.gui) - Shared form validation utilities
+
 ### Vision
 
 - [vision](incendium.vision) - SCADA visualization module
@@ -39,18 +53,10 @@ from incendium import db, tag, time
   - [nav](incendium.vision.nav) - Window navigation and swapping
   - [user](incendium.vision.user) - User queries and session management
 
-### UI
+### ZPL
 
-- [gui](incendium.gui) - Shared form validation utilities
-
-### Communication
-
-- [net](incendium.net) - Email helpers
-
-### Core
-
-- [constants](incendium.constants) - String literals and package constants
-- [exceptions](incendium.exceptions) - Custom exception classes
-- [helper.types](incendium.helper.types) - Type aliases for annotations
+- [zpl](incendium.zpl) - ZPL II label printing utilities
+  - [label](incendium.zpl.label) - Label builder for ZPL II printer command language
+  - [printer](incendium.zpl.printer) - Helpers for sending ZPL II jobs to label printers
 
 [System Functions]: https://docs.inductiveautomation.com/docs/8.3/appendix/scripting-functions

@@ -1,6 +1,11 @@
 # Description
 
-Vision-specific GUI helpers for dialogs, authentication, and cursor management.
+Vision dialogs and popups.
+
+This module wraps `JOptionPane`-based dialogs with simple helpers for
+authentication, authorization, and the standard confirm, error, info,
+warning, and text-input popups, along with the cursor code constants
+used to set pointer styles on components.
 
 ## Constants
 

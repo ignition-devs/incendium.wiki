@@ -1,8 +1,17 @@
 # Description
 
-Database utilities focused on executing stored procedures. For running queries
-and prepared statements, refer to Ignition's `system.db.run*` functions.
-[Click here for details]
+Stored procedure helpers for Ignition databases.
+
+This module wraps the `system.db` stored procedure functions behind a
+small, uniform API for checking flags, running non-query statements,
+fetching result sets, OUTPUT parameters, and return values. It also
+provides the `InParam` and `OutParam` parameter descriptors, the
+`DisposableConnection` context manager for enabling and disabling a
+connection, and the `TransactionManager` for wrapping work in a database
+transaction.
+
+For running queries and prepared statements, refer to Ignition's
+`system.db.run*` functions. [Click here for details].
 
 ## Classes
 

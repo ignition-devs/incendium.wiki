@@ -1,7 +1,9 @@
 # Description
 
-This module provides type aliases to simplify type annotations throughout the
-`incendium` codebase.
+Internal helpers shared across the incendium package.
+
+This subpackage currently exposes the shared type aliases defined in the
+`types` module.
 
 ## Type Aliases
 

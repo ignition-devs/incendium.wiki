@@ -17,7 +17,8 @@ Returns:
 
 ## Recommendations
 
-In order to properly output non-ASCII characters, prepend your strings with a `u`, i.e. `u"Černá Hora"`, or import `unicode_literals` from `__future__`.
+In order to properly output non-ASCII characters, prepend your strings with a
+`u`, i.e. `u"Černá Hora"`, or import `unicode_literals` from `__future__`.
 
 ## Code Examples
 

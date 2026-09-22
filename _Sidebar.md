@@ -39,6 +39,6 @@
 
 ### ZPL
 
-- [zpl](incendium.zpl) - ZPL II label printing utilities
-  - [label](incendium.zpl.label) - Label builder for ZPL II printer command language
-  - [printer](incendium.zpl.printer) - Helpers for sending ZPL II jobs to label printers
+- [zpl](incendium.zpl)
+  - [label](incendium.zpl.label)
+  - [printer](incendium.zpl.printer)
